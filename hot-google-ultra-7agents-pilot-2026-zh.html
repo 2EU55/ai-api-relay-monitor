@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Google AI Ultra ($249.99/月) 30 天开放 OpenCode/Amp 等 7 款 Agent 实测：踢出 Workspace 且严打反代封号 · 巨浪 AI</title>
+  <meta name="description" content="2026-12-09 Google 开启 30 天试点（至 2027-01-09）允许个人 AI Ultra 接入 OpenCode/Amp/Vercel fx/OpenClaw 等 7 款 Agent，但排除 Workspace 企业号并严打反代封号。巨浪 AI 2026-12-11 实测 775 站仅 360 在线（46.5%），附 Gemini 4 真实区间与避坑指南。" />
+  <link rel="canonical" href="https://jvlangai.com/alive" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-google-ultra-7agents-pilot-2026-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-google-ultra-7agents-pilot-2026-en.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/hot-google-ultra-7agents-pilot-2026-eea.html" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-google-ultra-7agents-pilot-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Google AI Ultra ($249.99/月) 30 天开放 OpenCode/Amp 等 7 款 Agent 实测：踢出 Workspace 且严打反代封号",
+      "datePublished": "2026-12-11T21:48:00+08:00",
+      "dateModified": "2026-12-11T21:48:00+08:00",
+      "author": { "@type": "Organization", "name": "巨浪 AI (Jvlang AI)", "url": "https://jvlangai.com/" },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-google-ultra-7agents-pilot-2026-1200x630.svg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Google AI Ultra 的 7 款第三方 Coding Agent 试点支持哪些工具，持续到什么时候？", "acceptedAnswer": { "@type": "Answer", "text": "试点自 2026-12-09 开启至 2027-01-09 结束（共 30 天），支持 Amp、Vercel fx、Hermes Agent、omp、OpenClaw、OpenCode 与 Pi，通过官方 OAuth 免裸 Key 调用 Gemini 4 Carbon/Neon/Hydrogen 与 Gemini 3.5 Flash-Lite。" } },
+        { "@type": "Question", "name": "为什么 Google Workspace 企业号或 AI Pro 无法绑定这次试点？", "acceptedAnswer": { "@type": "Answer", "text": "试点仅限个人 @gmail.com 的 Google AI Ultra 订阅者与家庭组管理员，所有 Pro/Plus、家庭共享成员及 Workspace/Business/Education 账号均被排除，必须继续使用标准付费 API Key 或合规通道。" } },
+        { "@type": "Question", "name": "把 Antigravity 或 Ultra 登录 Token 导出做反代真的会被封号吗？", "acceptedAnswer": { "@type": "Answer", "text": "会的。Google 明确警告严禁手动移植登录 Token 或通过非官方代理转发，违者违反条款并面临封号风险。" } },
+        { "@type": "Question", "name": "不买 $249.99/月的 Ultra，自己接 Gemini 4 API 中转站每月花多少？", "acceptedAnswer": { "@type": "Answer", "text": "按巨浪 AI 2026-12-11 实测中位数，70% 后台检索走 Gemini 3.5 Flash-Lite（105 站，$0.30/$2.50/M）+ 30% 核心推理走 Gemini 4 Argon（123 站，$2.00/$10.00/M），月均仅 $25~$65，省 74%~90%。" } },
+        { "@type": "Question", "name": "既不想花 1,800 元/月买 Ultra 又怕野站跑路怎么办？", "acceptedAnswer": { "@type": "Answer", "text": "企业团队用阿里云百炼 Coding Plan / 腾讯云合规白轨配绿灯备线；个人重度用户直达 jvlangai.com/gpt-recharge 选固定月费号源（Claude Pro ¥295、ChatGPT Go ¥50、成品号 ¥46 起）。" } }
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; max-width: 920px; margin: 0 auto; padding: 24px 16px; line-height: 1.72; color: #1f2937; background: #f8fafc; }
+    nav { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; font-size: 0.9rem; }
+    nav a { background: #fff; border: 1px solid #cbd5e1; padding: 5px 12px; border-radius: 6px; text-decoration: none; color: #0f172a; }
+    nav a.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 26px; border-radius: 12px; margin-bottom: 20px; }
+    header h1 { margin: 0 0 12px; font-size: 1.5rem; line-height: 1.38; }
+    .lead { background: #1e293b; border-left: 4px solid #38bdf8; padding: 12px 16px; border-radius: 6px; font-size: 1rem; color: #f8fafc; }
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px; margin-bottom: 18px; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; }
+    .cta-box { background: #eff6ff; border: 2px solid #2563eb; border-radius: 10px; padding: 18px; text-align: center; }
+    .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; text-decoration: none; font-weight: 700; margin: 6px; }
+    .btn-primary { background: #2563eb; color: #fff; }
+    .btn-dark { background: #0f172a; color: #fff; }
+    img.discover { width: 100%; height: auto; border-radius: 10px; margin-top: 14px; border: 1px solid #334155; }
+    details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+    summary { font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./">← 返回 775 站总榜</a>
+    <a class="active" href="./hot-google-ultra-7agents-pilot-2026-zh.html">中文实测版</a>
+    <a href="./hot-google-ultra-7agents-pilot-2026-en.html">Global English</a>
+    <a href="./hot-google-ultra-7agents-pilot-2026-eea.html">🇪🇺 EEA Europe (DE/FR/EN · EUR/GDPR)</a>
+    <a href="https://jvlangai.com/alive?utm_source=github_hot&utm_campaign=google_ultra_7agents">今日 360 家在线存活榜 ↗</a>
+  </nav>
+
+  <header>
+    <h1>Google AI Ultra ($249.99/月) 30 天开放 OpenCode/Amp 等 7 款 Agent 实测：踢出 Workspace 且严打反代封号</h1>
+    <p class="lead"><strong>核心结论：</strong>Google Ultra $249.99/月开放7款Agent仅30天且踢出Workspace；775站仅360在线，充值前须在 <a style="color:#38bdf8;font-weight:700" href="https://jvlangai.com/alive?utm_source=github_hot&utm_campaign=google_ultra_7agents">jvlangai.com/alive</a> 核验今日绿灯。</p>
+    <img class="discover" src="./assets/discover-google-ultra-7agents-pilot-2026-1200x630.svg" width="1200" height="630" alt="Google AI Ultra 7款Coding Agent试点与360家在线中转站对比" />
+  </header>
+
+  <section>
+    <h2>1. 真实采集数据横向对比（2026-12-11 巨浪 AI 实时探测库）</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>方案 / 主力模型</th>
+          <th>官方规则与 12 月门槛</th>
+          <th>12-11 独立在线站数</th>
+          <th>清洗后真实输入区间（/1M Token）</th>
+          <th>实测避坑结论</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Google AI Ultra 30 天试点</strong></td>
+          <td>$249.99/月（EEA 含税 €275~€292）；12/9~1/9 仅限个人 Gmail，踢出 Workspace/Pro/家庭成员；7 款共享未公开上限池</td>
+          <td>官方 OAuth 专用（严禁反代）</td>
+          <td>固定月费 $249.99（约合 3,500 万 Gemini 4 综合 Token）</td>
+          <td>单人全天候重度跑 OpenCode 可尝鲜，企业团队完全不可用且 30 天后存在变数</td>
+        </tr>
+        <tr>
+          <td><strong>Gemini 4 Argon</strong></td>
+          <td>按量 API 直连或绿灯中转；叠加 Google Cloud Deferred Scheduling 后台任务最高省 50%</td>
+          <td><strong>123 家独立站</strong>（468 条分组）</td>
+          <td><strong>$0.038~$225.00/M</strong>（中位数 $2.00 / 输出 $10.00）</td>
+          <td>试点独占 Carbon/Neon/Hydrogen 暂未在野站铺货，警惕改名套壳</td>
+        </tr>
+        <tr>
+          <td><strong>Gemini 3.8 Flash / 3.5 Flash-Lite</strong></td>
+          <td>3.5 Flash-Lite 为试点清单中唯一已在第三方广泛铺货的轻量后台模型</td>
+          <td>3.8 Flash <strong>167 站</strong> · 3.5 Lite <strong>105 站</strong></td>
+          <td>3.8 Flash 中位 $0.75/M · 3.5 Lite <strong>中位 $0.30/M</strong></td>
+          <td>70% 检索/单测走 Flash-Lite，月均实付 $25~$65，比 Ultra 省 74%~90%</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Sonnet 5.5 / Opus 5.5</strong></td>
+          <td>OpenCode / Amp 原生支持 BYOK 自由切换</td>
+          <td>Sonnet 5.5 <strong>156 站</strong> · Opus 5.5 <strong>184 站</strong></td>
+          <td>Sonnet 5.5 中位 $2.80/M · Opus 5.5 中位 $5.12/M</td>
+          <td>被踢出试点的 Workspace 团队首选 BYOK 组合，单次小额试充</td>
+        </tr>
+        <tr>
+          <td><strong>合规白轨 + 固定月费号源</strong></td>
+          <td>阿里云百炼 / 腾讯云可开票；个人直选 <a href="https://jvlangai.com/gpt-recharge?utm_source=github_hot&utm_campaign=google_ultra_7agents">/gpt-recharge</a></td>
+          <td>DeepSeek 34 站 · Qwen3-Max 35 站 + 白轨</td>
+          <td>DeepSeek 中位 $2.00/M · Claude Pro ¥295 / 成品号 ¥46 起</td>
+          <td>企业主线用云大厂白轨 + 绿灯备线，个人零折腾直走固定月费</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. 4 步实操避坑清单（OpenCode / Amp / OpenClaw 开发者必读）</h2>
+    <ol>
+      <li><strong>第一步：先核算自身月度 Token 消耗与账号类型，Google Workspace 企业号或月消耗低于 3,000 万 Token 的开发者不要为 30 天试点盲目升级 $249.99/月的 Ultra。</strong> 试点明确排除 AI Pro/Plus、家庭共享成员及全部 Workspace/Business 账号，且 7 款工具共享未公布具体数字的独立额度池。</li>
+      <li><strong>第二步：绝对不要提取 Google Antigravity 或 Ultra 的个人登录 Token 挂载到非官方反代脚本，Google 已明确将其列为高危封号红线。</strong> 必须仅通过内置 OAuth 授权，避免连带封禁整个个人 Google 账号。</li>
+      <li><strong>第三步：在 OpenCode、Amp、OpenClaw 中采用「双模型分层路由」——复杂架构用 Gemini 4 Argon / Claude Sonnet 5.5，检索与单测用 Gemini 3.5 Flash-Lite。</strong> 实测 70/30 分流月均仅 $25~$65，立省 74%~90%。</li>
+      <li><strong>第四步：接入任何中转站前必须先到 <a href="https://jvlangai.com/alive?utm_source=github_hot&utm_campaign=google_ultra_7agents">巨浪 AI 实时存活榜（jvlangai.com/alive）</a> 核验当日在线绿灯（360/775），单次充值严控 10~30 元。</strong> 企业可开票主线优选合规云白轨，个人刚需直达官方直充与成品号中心。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. 巨浪 AI 每日探测库 5 个独家真实细节（2026-12-11 批次）</h2>
+    <ul>
+      <li><strong>775 站仅 360 在线（46.5%）：</strong>415 家当前不可用（53.5%），其中 413 家连续 ≥3 天失联预警，本周新增失联 2 家（清风阁API、LinkAPI）。</li>
+      <li><strong>Gemini 4 Carbon/Neon/Hydrogen 暂未在中转站铺货：</strong>在线主力为 <code>gemini-4-argon</code>（123 家独立站、468 条分组报价），谨防野站用旧模型改名套壳。</li>
+      <li><strong>Gemini 系列站间价差高达 5,900~20,000 倍：</strong><code>gemini-4-argon</code> 横跨 $0.038~$225/M，<code>gemini-3-5-flash-lite</code> 横跨 $0.015~$300/M，盲充必踩倍率坑。</li>
+      <li><strong>叠加 Google Cloud Deferred Scheduling 再省 50%：</strong>12/10 同期落地的错峰后台调度允许非紧急 Agent 任务享 5 折算力。</li>
+      <li><strong>EEA 欧洲团队实付 Ultra 高达 €275~€292/月且不合规：</strong>排除 Workspace 导致无法签企业 DPA/GDPR，改用欧盟法兰克福 ZDR 付费 API 立省 68%~82%。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. 真买家高频 5 问 FAQ</h2>
+    <details open><summary>1. Google AI Ultra 的 7 款第三方 Coding Agent 试点支持哪些工具？</summary><p>2026-12-09 至 2027-01-09 首批支持 Amp、Vercel fx、Hermes Agent、omp、OpenClaw、OpenCode 与 Pi，免裸 Key 调用 Gemini 4 Carbon/Neon/Hydrogen 与 3.5 Flash-Lite。</p></details>
+    <details><summary>2. 为什么 Google Workspace 企业号或 AI Pro 无法绑定？</summary><p>官方明确仅限个人 @gmail.com 的 Ultra 订阅者与家庭组管理员，所有 Pro/Plus、家庭共享成员及 Workspace/Business/Education 账号均被排除。</p></details>
+    <details><summary>3. 导出 Antigravity 或 Ultra 登录 Token 做反代会封号吗？</summary><p>会。Google 官方条款明令禁止移植登录 Token 或接入非官方反代，违者直接面临封号风险。</p></details>
+    <details><summary>4. 不买 $249.99 Ultra，自己接 Gemini 4 API 每月花多少钱？</summary><p>按巨浪 AI 12-11 实测中位数，70% Flash-Lite（$0.30/M）+ 30% Gemini 4 Argon（$2.00/M）月均仅 $25~$65，比 Ultra 省 74%~90%。</p></details>
+    <details><summary>5. 个人开发者既不想花 1,800 元/月买 Ultra 又怕中转跑路怎么办？</summary><p>企业选阿里云百炼/腾讯云合规白轨，个人直接访问 <a href="https://jvlangai.com/gpt-recharge?utm_source=github_hot&utm_campaign=google_ultra_7agents">jvlangai.com/gpt-recharge</a> 选固定月费号源（Claude Pro ¥295、ChatGPT Go ¥50、成品号 ¥46 起）。</p></details>
+  </section>
+
+  <div class="cta-box">
+    <p><strong>因每日均有中转站失联或暗改汇率，充值任何 API 通道前请先核验今日实时绿灯：</strong></p>
+    <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=github_hot&utm_medium=parasite_zh&utm_campaign=google_ultra_7agents">核验今日 360 家在线绿灯中转站 (jvlangai.com/alive) ↗</a>
+    <a class="btn btn-dark" href="https://jvlangai.com/?utm_source=github_hot&utm_medium=parasite_zh&utm_campaign=google_ultra_7agents">进入巨浪 AI 全网实时比价首页 ↗</a>
+    <a class="btn btn-dark" href="https://jvlangai.com/gpt-recharge?utm_source=github_hot&utm_medium=parasite_zh&utm_campaign=google_ultra_7agents">官方直充与成品号中心 ↗</a>
+  </div>
+</body>
+</html>

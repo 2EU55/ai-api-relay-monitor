@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#111b33"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="44" y="38" width="290" height="36" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="64" y="62" fill="#38bdf8" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">JVLANG AI · 2026-12-11 LIVE AUDIT</text>
+  <text x="44" y="128" fill="#f8fafc" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="38" font-weight="800">Google AI Ultra ($249.99/mo) 7-Agent Pilot vs 360 Live Relays</text>
+  <text x="44" y="168" fill="#cbd5e1" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="22">OpenCode / Amp / Vercel fx / OpenClaw 30-Day Pilot Excludes Workspace &amp; Bans Token Proxies</text>
+  <rect x="44" y="194" width="1112" height="3" fill="url(#accent)" opacity="0.8"/>
+
+  <!-- Metric Cards -->
+  <rect x="44" y="220" width="262" height="145" rx="14" fill="#0f172a" stroke="#ef4444" stroke-width="2"/>
+  <text x="64" y="256" fill="#fca5a5" font-family="Segoe UI, PingFang SC, sans-serif" font-size="17" font-weight="700">ULTRA SUBSCRIPTION</text>
+  <text x="64" y="306" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="40" font-weight="800">$249.99</text>
+  <text x="64" y="342" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="16">EEA VAT: €275–€292/mo · No Workspace</text>
+
+  <rect x="328" y="220" width="262" height="145" rx="14" fill="#0f172a" stroke="#22c55e" stroke-width="2"/>
+  <text x="348" y="256" fill="#86efac" font-family="Segoe UI, PingFang SC, sans-serif" font-size="17" font-weight="700">775-RELAY UPTIME</text>
+  <text x="348" y="306" fill="#4ade80" font-family="Segoe UI, sans-serif" font-size="40" font-weight="800">360 / 775</text>
+  <text x="348" y="342" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="16">46.5% Alive · 415 Down (413 >=3d)</text>
+
+  <rect x="612" y="220" width="262" height="145" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="632" y="256" fill="#7dd3fc" font-family="Segoe UI, PingFang SC, sans-serif" font-size="17" font-weight="700">GEMINI 4 ARGON LIVE</text>
+  <text x="632" y="306" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="40" font-weight="800">123 Sites</text>
+  <text x="632" y="342" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="16">Median $2.00 / $10.00 per 1M Tokens</text>
+
+  <rect x="896" y="220" width="260" height="145" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+  <text x="916" y="256" fill="#fcd34d" font-family="Segoe UI, PingFang SC, sans-serif" font-size="17" font-weight="700">BYOK 70/30 SAVINGS</text>
+  <text x="916" y="306" fill="#fbbf24" font-family="Segoe UI, sans-serif" font-size="40" font-weight="800">-74%~90%</text>
+  <text x="916" y="342" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="16">3.5 Flash-Lite 105 Sites ($0.30/M)</text>
+
+  <!-- Comparison Table -->
+  <rect x="44" y="390" width="1112" height="162" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="68" y="426" fill="#38bdf8" font-family="Segoe UI, PingFang SC, sans-serif" font-size="18" font-weight="700">Route / Model (2026-12-11 Live Probe)</text>
+  <text x="470" y="426" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Online Relays</text>
+  <text x="660" y="426" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Real Input / Output Median</text>
+  <text x="960" y="426" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Monthly Cost</text>
+  <line x1="64" y1="440" x2="1136" y2="440" stroke="#334155" stroke-width="1"/>
+  <text x="68" y="472" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="17">Google AI Ultra 30d Pilot (Personal Gmail Only)</text>
+  <text x="470" y="472" fill="#fca5a5" font-family="Segoe UI, sans-serif" font-size="17">OAuth Only</text>
+  <text x="660" y="472" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="17">Undisclosed Shared Cap (Ends Jan 9)</text>
+  <text x="960" y="472" fill="#f87171" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">$249.99 / €285</text>
+  <text x="68" y="504" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="17">Gemini 4 Argon + 3.5 Flash-Lite (70/30 BYOK)</text>
+  <text x="470" y="504" fill="#4ade80" font-family="Segoe UI, sans-serif" font-size="17">123 / 105 Sites</text>
+  <text x="660" y="504" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="17">$2.00/$10.00 · Lite $0.30/$2.50/M</text>
+  <text x="960" y="504" fill="#4ade80" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">$25–$65/mo</text>
+  <text x="68" y="536" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="17">Claude Sonnet 5.5 + Aliyun / Tencent White-Track</text>
+  <text x="470" y="536" fill="#4ade80" font-family="Segoe UI, sans-serif" font-size="17">156 Sites + Cloud</text>
+  <text x="660" y="536" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="17">Sonnet 5.5 $2.80/$13.00 · Invoiceable</text>
+  <text x="960" y="536" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">GDPR / Enterprise</text>
+
+  <!-- Footer CTA -->
+  <text x="44" y="596" fill="#94a3b8" font-family="Segoe UI, PingFang SC, sans-serif" font-size="19">Live Uptime &amp; Real Pricing Verification: </text>
+  <text x="390" y="596" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="20" font-weight="800">https://jvlangai.com/alive</text>
+  <text x="865" y="596" fill="#fbbf24" font-family="Segoe UI, PingFang SC, sans-serif" font-size="18" font-weight="700">CC BY 4.0 · 巨浪 AI 实时监测</text>
+</svg>
