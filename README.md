@@ -91,3 +91,5 @@
 
 - 全部监测数据来自 **[巨浪 AI (https://jvlangai.com)](https://jvlangai.com/?utm_campaign=g1030-20)** 每日自动化巡检，结构化快照存档见 [`data/snapshot-2026-12-11.json`](./data/snapshot-2026-12-11.json)。
 - 如果你是中转站维护者，欢迎通过 [巨浪 AI 免费收录入口](https://jvlangai.com/submit?utm_campaign=g1030-20) 提交你的站点（支持标准 New-API / One-API `/api/pricing` 接口自动采集）。
+
+- **11. ccusage 本地账单省钱体检仪（100% 零上传 JSONL + EEA 四语 EU VAT）**：https://2eu55.github.io/ccusage-savings-calculator/ | [EEA 欧版](https://2eu55.github.io/ccusage-savings-calculator/eea-eu.html)
