@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg2)"/>
+  <rect x="48" y="42" width="1104" height="546" rx="22" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="78" y="72" width="360" height="36" rx="18" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="258" y="96" text-anchor="middle" fill="#34d399" font-family="Segoe UI,system-ui,sans-serif" font-size="16" font-weight="700">CODING FLAGSHIP COST AUDIT · 2026-12-12</text>
+  <text x="78" y="160" fill="#f8fafc" font-family="Segoe UI,system-ui,sans-serif" font-size="38" font-weight="800">Claude Fable / Mythos 5.2 vs GLM 5.4 · MiniMax M4 · Qwen4 Max</text>
+  <text x="78" y="200" fill="#94a3b8" font-family="Segoe UI,system-ui,sans-serif" font-size="22">Save 64%–89% on Coding Agents via Hybrid Routing · 361 / 776 Live Relays Verified</text>
+
+  <g font-family="Segoe UI,system-ui,sans-serif">
+    <rect x="78" y="232" width="246" height="150" rx="14" fill="#1e293b" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="96" y="266" fill="#f472b6" font-size="17" font-weight="700">Claude Fable / Mythos 5.2</text>
+    <text x="96" y="302" fill="#f8fafc" font-size="26" font-weight="800">$8.00 / $40.00</text>
+    <text x="96" y="334" fill="#cbd5e1" font-size="15">Fable: 135 relays (493)</text>
+    <text x="96" y="360" fill="#cbd5e1" font-size="15">Opus 5.5: $4/$20 (263)</text>
+
+    <rect x="344" y="232" width="246" height="150" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+    <text x="362" y="266" fill="#34d399" font-size="17" font-weight="700">GLM 5.4 (Dec 2, 2026)</text>
+    <text x="362" y="302" fill="#f8fafc" font-size="26" font-weight="800">$1.40 / $4.40</text>
+    <text x="362" y="334" fill="#cbd5e1" font-size="15">60 relays · 111 quotes</text>
+    <text x="362" y="360" fill="#4ade80" font-size="15">-89% vs Fable 5.2 output</text>
+
+    <rect x="610" y="232" width="246" height="150" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="628" y="266" fill="#38bdf8" font-size="17" font-weight="700">MiniMax M4 (Dec 3)</text>
+    <text x="628" y="302" fill="#f8fafc" font-size="26" font-weight="800">$0.80 / $3.10</text>
+    <text x="628" y="334" fill="#cbd5e1" font-size="15">52 relays · 106 quotes</text>
+    <text x="628" y="360" fill="#38bdf8" font-size="15">1M Context · Ultra-Low Cost</text>
+
+    <rect x="876" y="232" width="246" height="150" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="894" y="266" fill="#fbbf24" font-size="17" font-weight="700">Qwen4 Max / Kimi K3.1</text>
+    <text x="894" y="302" fill="#f8fafc" font-size="24" font-weight="800">$1.43/$4.28 · $0.25/$8.1</text>
+    <text x="894" y="334" fill="#cbd5e1" font-size="15">Qwen4: 37 relays (110)</text>
+    <text x="894" y="360" fill="#cbd5e1" font-size="15">Kimi K3.1: 102 relays (272)</text>
+  </g>
+
+  <rect x="78" y="408" width="1044" height="84" rx="14" fill="#111827" stroke="#334155"/>
+  <text x="104" y="442" fill="#f8fafc" font-family="Segoe UI,system-ui,sans-serif" font-size="20" font-weight="700">Hybrid Coding Plan: Claude Opus 5.5 / Fable 5.2 for Architecture + MiniMax M4 / GLM 5.4 for Edits</text>
+  <text x="104" y="472" fill="#94a3b8" font-family="Segoe UI,system-ui,sans-serif" font-size="18">Zero-upload config generator &amp; verified relay green-light check updated daily at jvlangai.com</text>
+
+  <rect x="78" y="514" width="1044" height="44" rx="10" fill="url(#accent2)"/>
+  <text x="600" y="543" text-anchor="middle" fill="#0b1220" font-family="Segoe UI,system-ui,sans-serif" font-size="20" font-weight="800">jvlangai.com/models/claude-fable-5-2 · /models/glm-5-4 · /models/minimax-m4 · /gpt-recharge</text>
+</svg>
