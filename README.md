@@ -94,3 +94,4 @@
 
 - **11. ccusage 本地账单省钱体检仪（100% 零上传 JSONL + EEA 四语 EU VAT）**：https://2eu55.github.io/ccusage-savings-calculator/ | [EEA 欧版](https://2eu55.github.io/ccusage-savings-calculator/eea-eu.html)
 - **12. OpenCode / Zed IDE / Kilo Code 接入指南 & 按量 vs 包月回本计算器（1M 平价打假 + EEA 四语 EU VAT）**：https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/ | [EEA 欧版](https://2eu55.github.io/opencode-zed-kilocode-llm-relay-guide/eea-eu.html)
+- **13. 企业 Claude API 开发票合规选型 + Dify/n8n/Trae 报错急救与 curl 转换器 + Go CLI (`pkg.go.dev` DR 91) & Homebrew Tap**：https://2eu55.github.io/jvlang-relay-go/ | [EEA 欧版](https://2eu55.github.io/jvlang-relay-go/eea-eu.html) | [pkg.go.dev](https://pkg.go.dev/github.com/2EU55/jvlang-relay-go) | [Homebrew Tap](https://github.com/2EU55/homebrew-tap)
