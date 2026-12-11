@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="44" y="38" width="290" height="36" rx="18" fill="url(#accent)"/>
+  <text x="189" y="62" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">2026-12-11 HARD CUTOFF · LIVE AUDIT</text>
+  <text x="1156" y="62" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#93c5fd" text-anchor="end">jvlangai.com · 2026-12-12 03:11 CST</text>
+
+  <text x="44" y="128" font-family="Arial, Microsoft YaHei, sans-serif" font-size="38" font-weight="800" fill="#ffffff">OpenAI GPT-5 &amp; o3 Officially Retired</text>
+  <text x="44" y="172" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#cbd5e1">gpt-5-mini → gpt-6.1-terra: Input Jumps 4x (+300%) · 776 Relays Audited</text>
+
+  <!-- 4 Metric Cards -->
+  <rect x="44" y="210" width="266" height="145" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="244" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8">gpt-5-mini → gpt-6.1-terra</text>
+  <text x="64" y="300" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="#f87171">+300%</text>
+  <text x="64" y="334" font-family="Arial, sans-serif" font-size="15" fill="#cbd5e1">$0.25 → $1.00 / 1M in</text>
+
+  <rect x="326" y="210" width="266" height="145" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="346" y="244" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8">gpt-5 → gpt-6.2-sol</text>
+  <text x="346" y="300" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="#fbbf24">+60%</text>
+  <text x="346" y="334" font-family="Arial, sans-serif" font-size="15" fill="#cbd5e1">$1.25 → $2.00 / 1M in</text>
+
+  <rect x="608" y="210" width="266" height="145" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="628" y="244" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8">Relay Survival (776 Tracked)</text>
+  <text x="628" y="300" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="#34d399">46.5%</text>
+  <text x="628" y="334" font-family="Arial, sans-serif" font-size="15" fill="#cbd5e1">361 Online · 413 Offline</text>
+
+  <rect x="890" y="210" width="266" height="145" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="910" y="244" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8">GPT-6.2 Sol vs Sonnet 5.5</text>
+  <text x="910" y="300" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="#38bdf8">91 vs 235</text>
+  <text x="910" y="334" font-family="Arial, sans-serif" font-size="15" fill="#cbd5e1">Live Relays (Same $2/$10)</text>
+
+  <!-- Bottom Comparison Strip -->
+  <rect x="44" y="382" width="1112" height="162" rx="14" fill="#0f172a" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="68" y="418" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#60a5fa">Low-Cost Migration Paths &amp; Dec 15 Gemini 4 Argon Alert</text>
+  <text x="68" y="454" font-family="Arial, Microsoft YaHei, sans-serif" font-size="17" fill="#e2e8f0">• DeepSeek V4.1 Flash ($0.05/$0.48 · 144 relays) saves 95% vs gpt-6.1-terra ($1/$5)</text>
+  <text x="68" y="488" font-family="Arial, Microsoft YaHei, sans-serif" font-size="17" fill="#e2e8f0">• Gemini 4 Hydrogen ($1.5/$7.5 · 127 relays) saves 62.5% vs Dec 15 Argon→Carbon ($4/$20)</text>
+  <text x="68" y="522" font-family="Arial, Microsoft YaHei, sans-serif" font-size="17" fill="#fde047">• Verify green-light status before top-up: https://jvlangai.com/alive  |  WeChat: 2EU5</text>
+
+  <text x="44" y="592" font-family="Arial, sans-serif" font-size="15" fill="#64748b">Source: Jvlang AI Automated Probe (2026-12-12) &amp; OpenRouter Live Catalog (317 models) · ZH / EN / EEA (DE 19% MwSt · FR 20% TVA)</text>
+</svg>

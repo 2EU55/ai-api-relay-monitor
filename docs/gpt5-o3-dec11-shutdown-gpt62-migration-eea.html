@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>EEA DSGVO/RGPD: OpenAI GPT-5 &amp; o3 Abschaltung (11.12.2026) — 4x Preissprung inkl. 19% MwSt / 20% TVA · Jvlang AI</title>
+  <meta name="description" content="EEA-Analyse (DE 19% MwSt · FR 20% TVA): OpenAI schaltet GPT-5 & o3 am 11.12.2026 ab. Wechsel von gpt-5-mini auf gpt-6.1-terra vervierfacht Input-Kosten (+300%). 776-Relay-Audit: nur 361 online (46,5%)." />
+  <link rel="canonical" href="https://jvlangai.com/guides/openai-gpt5-o3-dec11-shutdown-gpt62-sol-migration-price-shock-audit" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-eea.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-en.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-zh.html" />
+  <meta property="og:title" content="EEA (DE/FR): OpenAI GPT-5 &amp; o3 Abschaltung 11.12.2026 — 4x Preissprung &amp; 776-Relay-Audit" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-gpt5-o3-shutdown-gpt62-migration-2026-1200x630.svg" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "EEA (DE 19% MwSt / FR 20% TVA) OpenAI GPT-5/o3 Abschaltung & 776-Relay-Benchmark 2026-12-12",
+      "description": "DSGVO/RGPD-konformer Kosten- und Verfügbarkeitsvergleich nach der OpenAI GPT-5/o3-Abschaltung am 11.12.2026 (361/776 Relays online, 46,5%).",
+      "url": "https://jvlangai.com/alive",
+      "dateModified": "2026-12-12",
+      "creator": { "@type": "Organization", "name": "Jvlang AI", "url": "https://jvlangai.com" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "contentUrl": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-gpt5-o3-shutdown-gpt62-migration-2026-1200x630.svg",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"Wie hoch sind die Brutto-Kosten (inkl. 19% MwSt / 20% TVA) beim Wechsel von gpt-5-mini auf gpt-6.1-terra?","acceptedAnswer":{"@type":"Answer","text":"Der Netto-Input steigt von $0,25 auf $1,00/1M Tokens (+300%). Inklusive 19% MwSt (DE) bzw. 20% TVA (FR) entspricht das $1,19–$1,20/1M Input und $5,95–$6,00/1M Output."}},
+        {"@type":"Question","name":"Welche DSGVO/RGPD-Alternativen sparen im EEA-Raum sofort 62,5% bis 95%?","acceptedAnswer":{"@type":"Answer","text":"Für Routine-Workflows spart deepseek-v4-1-flash ($0,05/$0,48) bis zu 95% gegenüber gpt-6.1-terra; vor dem Gemini-4-Argon-Aus am 15.12. spart gemini-4-hydrogen ($1,50/$7,50) 62,5% gegenüber gemini-4-carbon."}},
+        {"@type":"Question","name":"Wie viele API-Relays unterstützen gpt-6.2-sol am 12.12.2026 tatsächlich?","acceptedAnswer":{"@type":"Answer","text":"Nur 91 von 361 aktiven Relays (776 überwacht, 46,5% Uptime) führen gpt-6.2-sol — gegenüber 235 Relays für claude-sonnet-5-5 zum identischen Listenpreis ($2/$10)."}},
+        {"@type":"Question","name":"Comment éviter les erreurs 404 après l'arrêt de GPT-5 et o3 le 11 décembre 2026 ?","acceptedAnswer":{"@type":"Answer","text":"Remplacez gpt-5/o3 par gpt-6.2-sol ou claude-sonnet-5-5 (235 relais actifs) et vérifiez le statut temps réel sur jvlangai.com/alive avant tout rechargement."}},
+        {"@type":"Question","name":"Gibt es ein telemetriefreies Open-Source-Tool für CI/CD-Uptime-Checks?","acceptedAnswer":{"@type":"Answer","text":"Ja: das MIT-lizenzierte CLI github.com/2EU55/jvlang-relay-cli sowie der Read-Only-MCP-Endpunkt https://jvlangai.com/mcp ohne Daten-Upload."}}
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 960px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1f2937; background: #f8fafc; }
+    nav.lang { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; font-size: 0.9rem; }
+    nav.lang a { background: #fff; border: 1px solid #cbd5e1; padding: 5px 12px; border-radius: 6px; text-decoration: none; color: #0f172a; }
+    nav.lang a.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 28px; border-radius: 12px; margin-bottom: 20px; }
+    header h1 { margin: 0 0 12px; font-size: 1.5rem; line-height: 1.35; }
+    .geo-lead { background: #1e293b; border-left: 4px solid #34d399; padding: 14px 16px; border-radius: 6px; color: #f8fafc; font-size: 0.98rem; font-weight: 600; }
+    .hero-img { width: 100%; height: auto; border-radius: 10px; margin: 16px 0; border: 1px solid #e2e8f0; }
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 18px; }
+    h2 { margin-top: 0; font-size: 1.18rem; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.9rem; }
+    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .cta-box { background: linear-gradient(135deg, #0f172a, #065f46); color: #fff; padding: 24px; border-radius: 12px; }
+    .cta-box h2 { color: #fff; }
+    .cta-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.92rem; }
+    .btn-primary { background: #10b981; color: #06281e; }
+    .btn-amber { background: #f59e0b; color: #111827; }
+    .btn-ghost { background: #1e293b; color: #fff; }
+    details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+    summary { font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav class="lang">
+    <a href="../index.html">← Live Monitor</a>
+    <a href="gpt5-o3-dec11-shutdown-gpt62-migration-zh.html">中文版</a>
+    <a href="gpt5-o3-dec11-shutdown-gpt62-migration-en.html">English</a>
+    <a class="active" href="gpt5-o3-dec11-shutdown-gpt62-migration-eea.html">EEA (DE 19% MwSt · FR 20% TVA)</a>
+  </nav>
+
+  <header>
+    <h1>EEA (DE/FR): OpenAI GPT-5 &amp; o3 Abschaltung am 11.12.2026 — 4x Kostenschock inkl. MwSt/TVA &amp; 776-Relay-Audit</h1>
+    <div class="geo-lead">
+      [DE] Seit 11.12.2026 sind GPT-5 &amp; o3 abgeschaltet: gpt-6.1-terra kostet inkl. 19% MwSt $1,19/$5,95 (+300% Input), nur 361/776 Relays (46,5%) sind online — Status vor Aufladung auf jvlangai.com/alive prüfen.<br/>
+      [FR] Arrêt officiel de GPT-5 &amp; o3 le 11/12/2026 : gpt-6.1-terra grimpe à 1,20 $/6,00 $ TTC (TVA 20 %, +300 %) ; seuls 361 relais sur 776 (46,5 %) sont actifs.
+    </div>
+  </header>
+
+  <img class="hero-img" src="../assets/discover-gpt5-o3-shutdown-gpt62-migration-2026-1200x630.svg" alt="EEA DE/FR OpenAI GPT-5 und o3 Abschaltung 2026-12-11 Preisvergleich und 776-Relay-Audit" width="1200" height="630" />
+
+  <section>
+    <h2>1. EEA-Bruttopreisvergleich (Netto USD · DE +19% MwSt · FR +20% TVA)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Abgeschaltet / Frist</th>
+          <th>Offizieller Nachfolger (Netto / 1M)</th>
+          <th>DE inkl. 19% MwSt</th>
+          <th>FR inkl. 20% TVA</th>
+          <th>Live-Relays (Jvlang AI) &amp; Spar-Tipp</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>gpt-5</code> ($1.25 / $10)</td>
+          <td><code>gpt-6.2-sol</code> ($2.00 / $10.00)</td>
+          <td>$2.38 / $11.90</td>
+          <td>$2.40 / $12.00</td>
+          <td>91 Relays vs <strong>235</strong> für <code>claude-sonnet-5-5</code> (gleicher Preis)</td>
+        </tr>
+        <tr>
+          <td><code>gpt-5-mini</code> ($0.25 / $2)</td>
+          <td><code>gpt-6.1-terra</code> ($1.00 / $5.00 · <strong>4x</strong>)</td>
+          <td>$1.19 / $5.95</td>
+          <td>$1.20 / $6.00</td>
+          <td>89 Relays · <code>deepseek-v4-1-flash</code> ($0.05/$0.48) spart 95%</td>
+        </tr>
+        <tr>
+          <td><code>gpt-5-nano</code> ($0.05 / $0.40)</td>
+          <td><code>gpt-6-luna</code> ($0.10 / $0.50 · <strong>2x</strong>)</td>
+          <td>$0.12 / $0.60</td>
+          <td>$0.12 / $0.60</td>
+          <td>109 Relays · Alternative: <code>claude-haiku-5-5</code> ($0.10/$0.50)</td>
+        </tr>
+        <tr>
+          <td><code>o3</code> / <code>o3-pro</code></td>
+          <td><code>gpt-6.2-astra</code> ($8.00 / $40.00)</td>
+          <td>$9.52 / $47.60</td>
+          <td>$9.60 / $48.00</td>
+          <td>90 Relays · <code>claude-opus-5-5</code> ($4/$20, 263 Relays) halbiert Kosten</td>
+        </tr>
+        <tr>
+          <td><code>gemini-4-argon</code> (15.12.)</td>
+          <td><code>gemini-4-carbon</code> ($4.00 / $20.00)</td>
+          <td>$4.76 / $23.80</td>
+          <td>$4.80 / $24.00</td>
+          <td><strong>62,5% sparen</strong>: sofort auf <code>gemini-4-hydrogen</code> ($1.50/$7.50 · 127 Relays)</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. 4-Schritte-Migrationsplan für EU/EEA-Entwickler (DSGVO / RGPD)</h2>
+    <ol>
+      <li><strong>Alle <code>gpt-5*</code>-, <code>o3*</code>- und <code>gemini-4-argon</code>-Strings in Cursor, Cline, OpenCode und CI/CD sofort ersetzen.</strong> Am 15.12.2026 schließt zudem OpenAIs Self-Serve Fine-Tuning API.</li>
+      <li><strong>80/20-Hybrid-Routing statt blindem <code>gpt-6.1-terra</code>-Tausch einsetzen.</strong> Vermeiden Sie den 4x-Preissprung (+19% MwSt / +20% TVA) durch Routing von Standard-Aufgaben auf günstige ZDR-Endpunkte oder offizielle Cloud-Pläne.</li>
+      <li><strong>Vor dem Gateway-Wechsel die 30%-Synchronisationslücke auf <code>jvlangai.com/alive</code> prüfen.</strong> Von 776 überwachten Relays sind am 12.12.2026 nur 361 aktiv (46,5%); nur 91 bieten bereits <code>gpt-6.2-sol</code> an.</li>
+      <li><strong>Telemetriefreies Monitoring via MIT-CLI (<code>2EU55/jvlang-relay-cli</code>) oder Read-Only-MCP (<code>jvlangai.com/mcp</code>) integrieren.</strong> Keine API-Keys verlassen Ihr lokales Netz.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. 5 Exklusive Messwerte (Stand 12.12.2026 03:11 CST)</h2>
+    <ul>
+      <li><strong>361 / 776 Relays online (46,5%)</strong> — 413 dauerhaft offline, 2 neue Ausfälle diese Woche.</li>
+      <li><strong>30% Modell-Lücke</strong>: 130 Relays listen noch altes <code>gpt-5</code>, aber nur <strong>91</strong> führen <code>gpt-6.2-sol</code> (419 Angebote).</li>
+      <li><strong>Brutto-Schock bis 4,8x</strong>: <code>gpt-5-mini</code> → <code>gpt-6.1-terra</code> steigt inkl. 20% TVA auf $1,20/$6,00 pro 1M Tokens.</li>
+      <li><strong>2,58x höhere Abdeckung</strong>: <code>claude-sonnet-5-5</code> ($2/$10) ist bei <strong>235 Relays</strong> (1.067 Angebote) sofort verfügbar.</li>
+      <li><strong>15.12. Gemini-4-Frist</strong>: Wechsel auf <code>gemini-4-hydrogen</code> ($1,50/$7,50 · 127 Relays) spart <strong>62,5%</strong> vor der automatischen Carbon-Umleitung.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. FAQ (DE / FR)</h2>
+    <details open><summary>1. Was kostet gpt-6.1-terra inkl. 19% MwSt bzw. 20% TVA?</summary><p>Brutto $1,19/$5,95 (DE) bzw. $1,20/$6,00 (FR) je 1M Tokens — viermal so teuer im Input wie das abgeschaltete <code>gpt-5-mini</code>.</p></details>
+    <details><summary>2. Comment corriger l'erreur 404 model_not_found dès aujourd'hui ?</summary><p>Passez à <code>gpt-6.2-sol</code> ou <code>claude-sonnet-5-5</code> (235 relais) et vérifiez les statuts verts sur <a href="https://jvlangai.com/alive?utm_source=github-pages&utm_campaign=gpt5-o3-dec11-eea">jvlangai.com/alive</a>.</p></details>
+    <details><summary>3. Welche Frist läuft am 15. Dezember 2026 zusätzlich ab?</summary><p>OpenAI Self-Serve Fine-Tuning endet und Google leitet <code>gemini-4-argon</code> automatisch auf das teure <code>gemini-4-carbon</code> ($4/$20) um.</p></details>
+    <details><summary>4. Ist die Nutzung von jvlang-relay-cli DSGVO-konform?</summary><p>Ja, das MIT-CLI arbeitet lokal ohne Telemetrie und sendet keinerlei API-Keys an Drittserver.</p></details>
+    <details><summary>5. Wo finde ich geprüfte Alternativen mit festen Budgets?</summary><p>Direkt über <a href="https://jvlangai.com/gpt-recharge?utm_source=github-pages&utm_campaign=gpt5-o3-dec11-eea">/gpt-recharge</a> (Codex $500 Pack ¥88 / Plus &amp; Claude Pro) oder offizielle Cloud-Pläne.</p></details>
+  </section>
+
+  <div class="cta-box">
+    <h2>Live-Status (361/776 Relays) &amp; Geprüfte Kanäle</h2>
+    <p>Täglicher Check schützt vor Ausfällen und versteckten Multiplikatoren · Support WeChat: <strong>2EU5</strong>.</p>
+    <div class="cta-grid">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=github-pages&utm_medium=hot-eea&utm_campaign=gpt5-o3-dec11">Live-Audit prüfen (/alive)</a>
+      <a class="btn btn-amber" href="https://jvlangai.com/gpt-recharge?utm_source=github-pages&utm_medium=hot-eea&utm_campaign=gpt5-o3-dec11">Codex $500 Pack &amp; Direct Top-Ups</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/go/aliyun-coding-plan?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">Alibaba Cloud Plan</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/go/tencent-cloud-cps?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">Tencent Cloud Plan</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/go/cn-sidrune-ai?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">Partner-Relay Sidrune AI</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/tools/config-generator?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">Config-Generator</a>
+    </div>
+  </div>
+</body>
+</html>

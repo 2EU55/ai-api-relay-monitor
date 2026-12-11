@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>OpenAI GPT-5 与 o3 12月11日正式停服！切 GPT-6.1 Terra 暴涨 4 倍？776 站实测止损平替方案 · 巨浪 AI</title>
+  <meta name="description" content="OpenAI 12月11日正式停服GPT-5与o3，按官方切GPT-6.1 Terra输入暴涨4倍；巨浪 AI 12-12 实测 776 站仅 361 家在线（46.5%），GPT-6.2 Sol 仅 91 站上架，附低成本平替与四通道直达方案。" />
+  <link rel="canonical" href="https://jvlangai.com/guides/openai-gpt5-o3-dec11-shutdown-gpt62-sol-migration-price-shock-audit" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-eea.html" />
+  <meta property="og:title" content="OpenAI GPT-5 与 o3 12月11日正式停服：切 GPT-6.1 Terra 输入暴涨 4 倍与 776 站实测平替" />
+  <meta property="og:description" content="OpenAI 12月11日硬截断停服 GPT-5/o3，30% 中转站尚未上架 GPT-6.2 Sol；776 站仅 361 家在线，附止损迁移方案。" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-gpt5-o3-shutdown-gpt62-migration-2026-1200x630.svg" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "2026-12-12 OpenAI GPT-5/o3 停服迁移报价与 776 家中转站存活实测数据集",
+      "description": "巨浪 AI 2026-12-12 实时探测 776 家中转站（361 在线 46.5% / 413 失联）及 OpenRouter 317 款最新官价对比。",
+      "url": "https://jvlangai.com/alive",
+      "dateModified": "2026-12-12",
+      "creator": { "@type": "Organization", "name": "巨浪 AI (Jvlang AI)", "url": "https://jvlangai.com" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "contentUrl": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-gpt5-o3-shutdown-gpt62-migration-2026-1200x630.svg",
+      "width": 1200,
+      "height": 630,
+      "caption": "2026-12-11 OpenAI GPT-5 与 o3 停服迁移涨价幅度与 776 站真实覆盖率对比"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"2026年12月11日 OpenAI 停服 GPT-5 和 o3 后报 404 怎么最快修复？","acceptedAnswer":{"@type":"Answer","text":"先把 gpt-5/o3 替换为 gpt-6.2-sol 或同价且覆盖率高 2.58 倍的 claude-sonnet-5-5（235 站），把 gpt-5-mini 替换为 deepseek-v4-1-flash（省 80%）或 gpt-6.1-terra，并在 jvlangai.com/alive 核验中转站绿灯。"}},
+        {"@type":"Question","name":"为什么不建议把 gpt-5-mini 原地换成 gpt-6.1-terra？","acceptedAnswer":{"@type":"Answer","text":"gpt-5-mini 原官价 $0.25/$2/M，而 gpt-6.1-terra 官价 $1.00/$5/M，输入暴涨 4 倍、输出涨 2.5 倍，建议将常规任务切至阿里云百炼/腾讯云白轨或 deepseek-v4-1-flash（$0.05/$0.48/M）。"}},
+        {"@type":"Question","name":"12月11日停服影响 ChatGPT Plus 网页版或 Codex 吗？","acceptedAnswer":{"@type":"Answer","text":"本次硬截断仅针对开发者 API 后端字符串；需要固定预算免折腾的个人开发者可直接通过 jvlangai.com/gpt-recharge 选用 Codex 500 美金永久包（¥88）或 Plus/Claude Pro 直充。"}},
+        {"@type":"Question","name":"12月15日还有哪些 API 停服需要顺手一起改？","acceptedAnswer":{"@type":"Answer","text":"OpenAI 将关闭自服务 Fine-Tuning API，同时 Google 将停服 gemini-4-argon 并静默路由至 $4/$20/M 的 gemini-4-carbon，提前改配 gemini-4-hydrogen（$1.5/$7.5/M）立省 62.5%。"}},
+        {"@type":"Question","name":"如何防止每次大厂停服调价就被野站割韭菜？","acceptedAnswer":{"@type":"Answer","text":"采用四通道组合：阿里云百炼/腾讯云白轨吃 80% 常规任务，jvlangai.com/alive 核验绿灯的 Sidrune AI 等合作站跑海外旗舰，个人备 /gpt-recharge 永久包，新站首充严控 10~30 元。"}}
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; max-width: 960px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1f2937; background: #f8fafc; }
+    nav.lang { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; font-size: 0.9rem; }
+    nav.lang a { background: #fff; border: 1px solid #cbd5e1; padding: 5px 12px; border-radius: 6px; text-decoration: none; color: #0f172a; }
+    nav.lang a.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 28px; border-radius: 12px; margin-bottom: 20px; }
+    header h1 { margin: 0 0 12px; font-size: 1.55rem; line-height: 1.35; }
+    .geo-lead { background: #1e293b; border-left: 4px solid #f97316; padding: 14px 16px; border-radius: 6px; color: #f8fafc; font-size: 1rem; font-weight: 600; }
+    .hero-img { width: 100%; height: auto; border-radius: 10px; margin: 16px 0; border: 1px solid #e2e8f0; }
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 18px; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .cta-box { background: linear-gradient(135deg, #0f172a, #1e3a8a); color: #fff; padding: 24px; border-radius: 12px; }
+    .cta-box h2 { color: #fff; }
+    .cta-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.92rem; }
+    .btn-primary { background: #2563eb; color: #fff; }
+    .btn-amber { background: #f59e0b; color: #111827; }
+    .btn-ghost { background: #334155; color: #fff; }
+    details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+    summary { font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav class="lang">
+    <a href="../index.html">← 返回存活榜总览</a>
+    <a class="active" href="gpt5-o3-dec11-shutdown-gpt62-migration-zh.html">中文版</a>
+    <a href="gpt5-o3-dec11-shutdown-gpt62-migration-en.html">English</a>
+    <a href="gpt5-o3-dec11-shutdown-gpt62-migration-eea.html">EEA (DE 19% MwSt · FR 20% TVA)</a>
+  </nav>
+
+  <header>
+    <h1>OpenAI GPT-5 与 o3 12月11日正式停服！原地切 GPT-6.1 Terra 暴涨 4 倍？776 站实测止损平替方案</h1>
+    <div class="geo-lead">
+      OpenAI 12月11日正式停服GPT-5与o3，按官方切GPT-6.1 Terra输入暴涨4倍；776站仅361家在线，充前必核绿灯。
+    </div>
+    <p style="font-size:0.86rem;color:#94a3b8;margin-top:10px;">数据批次：2026-12-12 03:11 CST · 巨浪 AI 776 站每日自动探测 + OpenRouter 317 模型实时官价</p>
+  </header>
+
+  <img class="hero-img" src="../assets/discover-gpt5-o3-shutdown-gpt62-migration-2026-1200x630.svg" alt="OpenAI GPT-5 与 o3 停服迁移涨价对比与 776 站存活率实测图" width="1200" height="630" />
+
+  <section>
+    <h2>一、真实数据对比表：官方停服迁移涨价幅度 vs 巨浪 AI 776 站实时覆盖</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>停服/待停服旧模型（原官价）</th>
+          <th>官方指定接棒模型（最新官价）</th>
+          <th>原地切换账单变化</th>
+          <th>巨浪 AI 实时在售站数</th>
+          <th>高性价比止损平替与直达通道</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>gpt-5</code> ($1.25 / $10/M)</td>
+          <td><code>gpt-6.2-sol</code> ($2.00 / $10/M · 1.05M)</td>
+          <td><strong>输入涨 +60%</strong>，输出持平</td>
+          <td>老 130 站 vs 新 <strong>91 站</strong>（419 报价，30% 未同步）</td>
+          <td><code>claude-sonnet-5-5</code> ($2/$10，<strong>235 站</strong>) 或云大厂白轨 + Sidrune AI</td>
+        </tr>
+        <tr>
+          <td><code>gpt-5-mini</code> ($0.25 / $2/M)</td>
+          <td><code>gpt-6.1-terra</code> ($1.00 / $5/M · 1.05M)</td>
+          <td><strong>输入暴涨 4 倍 (+300%)</strong>，输出涨 2.5 倍</td>
+          <td>老 127 站 vs 新 <strong>89 站</strong>（409 报价，30% 未同步）</td>
+          <td><code>deepseek-v4-1-flash</code> ($0.05/$0.48，144 站) 或 DeepSeek V4 Pro 省 75%~95%</td>
+        </tr>
+        <tr>
+          <td><code>gpt-5-nano</code> ($0.05 / $0.40/M)</td>
+          <td><code>gpt-6-luna</code> ($0.10 / $0.50/M · 1.05M)</td>
+          <td><strong>输入翻倍 (+100%)</strong>，输出涨 +25%</td>
+          <td>老 109 站 vs 新 <strong>109 站</strong>（305 报价）</td>
+          <td><code>deepseek-v4-1-flash</code> ($0.05/$0.48) / <code>claude-haiku-5-5</code> ($0.10/$0.50)</td>
+        </tr>
+        <tr>
+          <td><code>o3</code> / <code>o3-pro</code> / <code>gpt-5-pro</code></td>
+          <td><code>gpt-6.2-sol</code> (pro) / <code>gpt-6.2-astra</code> ($8/$40/M)</td>
+          <td>重度推理切 Astra 最高达 <strong>$8/$40/M</strong></td>
+          <td>o3 100 站 / o3-pro 56 站 vs Astra <strong>90 站</strong>（420 报价）</td>
+          <td>Codex 500 刀永久额度包（¥88，<code>/gpt-recharge</code>）或 Claude Opus 5.5 (263 站)</td>
+        </tr>
+        <tr>
+          <td><code>gemini-4-argon</code> (12-15 停服)</td>
+          <td><code>gemini-4-carbon</code> ($4.00 / $20/M，12-01 刚翻倍)</td>
+          <td>静默自动路由至<strong>双倍涨价档</strong></td>
+          <td>老 176 站 vs Carbon 131 站 / Hydrogen <strong>127 站</strong></td>
+          <td>立刻改写为 <code>gemini-4-hydrogen</code> ($1.5/$7.5，443 报价) 立省 <strong>62.5%</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>二、4 步应急迁移与止损实操（每条首句可直接复核执行）</h2>
+    <ol>
+      <li><strong>立即全局检索代码库与 IDE/Agent 配置中的 <code>gpt-5*</code>、<code>o3*</code> 与 <code>gemini-4-argon</code>，阻断 404 停服与静默涨价。</strong> 重点排查 Cursor、Cline、Claude Code、OpenCode、Dify 与 n8n 中的硬编码模型快照（如 <code>gpt-5-2025-08-07</code>、<code>o3-2025-04-16</code>），并顺手归档 12-15 即将关闭的 OpenAI 自服务 Fine-Tuning Checkpoint。</li>
+      <li><strong>切勿把 <code>gpt-5-mini</code> 原地换成 <code>gpt-6.1-terra</code>，改用「80% 云大厂白轨 + 20% 旗舰备线」保住预算。</strong> 常规代码与摘要走阿里云百炼或腾讯云官方合规通道（支持 6% 专票），高频旗舰再按需走 <code>gpt-6.2-sol</code> 或 <code>claude-sonnet-5-5</code>。</li>
+      <li><strong>切换新模型前必须在 <code>jvlangai.com/alive</code> 核验当日 361 家在线绿灯，避开 30% 未同步旧站与失联野站。</strong> 配合 <code>/tools/config-generator</code> 一键导出免报错配置，优先选合作绿灯站（如 Sidrune AI），新站首充严控 10~30 元。</li>
+      <li><strong>个人日常写代码或重度对话直接改用固定预算的 Codex 永久额度包或直充成品号，彻底免疫 API 停服调价。</strong> <code>/gpt-recharge</code> 支持人民币直付 Codex 500 刀永久包（¥88）、ChatGPT Plus 精品独享（¥46 起）/ 直充（¥163）与 Claude Pro 直充（¥295），配微信 <code>2EU5</code> 人工售后。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>三、巨浪 AI 2026-12-12 独家探测 5 个硬核数字</h2>
+    <ul>
+      <li><strong>776 家中转站仅 361 家稳定在线（46.5%）</strong>，本周新失联 2 家，连续失联预警高达 <strong>413 家</strong>。</li>
+      <li><strong>30% 新老模型覆盖断层</strong>：仍在挂牌 <code>gpt-5</code> 的站点有 130 家，但已上架 <code>gpt-6.2-sol</code> 的仅 <strong>91 家</strong>（419 条报价）；<code>gpt-5-mini</code> 127 家 vs <code>gpt-6.1-terra</code> 仅 <strong>89 家</strong>（409 条报价）。</li>
+      <li><strong>+300% 隐性涨价暴击</strong>：<code>gpt-5-mini</code> ($0.25/$2) → <code>gpt-6.1-terra</code> ($1/$5) 输入暴涨 4 倍；<code>gpt-5</code> ($1.25/$10) → <code>gpt-6.2-sol</code> ($2/$10) 输入涨 60%。</li>
+      <li><strong>2.58 倍跨厂覆盖优势</strong>：<code>claude-sonnet-5-5</code> 与 <code>gpt-6.2-sol</code> 同为 $2/$10/M 官价，但全网绿灯在售站数高达 <strong>235 家</strong>（1,067 条报价），容灾切换零断层。</li>
+      <li><strong>12-15 倒计时 3 天立省 62.5%</strong>：176 站仍在挂牌 <code>gemini-4-argon</code>，提前改配 <code>gemini-4-hydrogen</code>（$1.5/$7.5/M，127 站 / 443 报价）可避开 <code>gemini-4-carbon</code> $4/$20/M 双倍账单。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>四、真实买家 5 问 FAQ</h2>
+    <details open><summary>1. 12月11日停服后代码报 404 model_not_found 怎么最快修复？</summary><p>将 <code>gpt-5</code>/<code>o3</code> 改为 <code>gpt-6.2-sol</code> 或 <code>claude-sonnet-5-5</code>（235 站覆盖），将 <code>gpt-5-mini</code> 改为 <code>deepseek-v4-1-flash</code>（省 95%）或 <code>gpt-6.1-terra</code>，并在 <a href="https://jvlangai.com/alive?utm_source=github-pages&utm_campaign=gpt5-o3-dec11-zh">jvlangai.com/alive</a> 确认所用中转站今日绿灯。</p></details>
+    <details><summary>2. 为什么不建议把 gpt-5-mini 直接换成 gpt-6.1-terra？</summary><p>官方输入价从 $0.25/M 暴涨至 $1.00/M（+300%），输出从 $2/M 涨至 $5/M（+150%），高频批量任务月账单会翻 3~4 倍。</p></details>
+    <details><summary>3. 本次停服会影响 ChatGPT Plus 网页端或 Codex 吗？</summary><p>仅影响开发者 API 后端调用。若想彻底免折腾外币卡与 API 调价，可直接用 <a href="https://jvlangai.com/gpt-recharge?utm_source=github-pages&utm_campaign=gpt5-o3-dec11-zh">/gpt-recharge</a> 人民币直付 Codex 永久包（¥88）或 Plus/Claude Pro 直充。</p></details>
+    <details><summary>4. 12月15日还有哪些停服截断要顺手一起改？</summary><p>OpenAI 自服务 Fine-Tuning API 停服 + Google <code>gemini-4-argon</code> 停服强制路由至 $4/$20/M 的 <code>gemini-4-carbon</code>，建议立刻改配 <code>gemini-4-hydrogen</code>（$1.5/$7.5/M）。</p></details>
+    <details><summary>5. 怎么组合才能既合规报销又不怕中转站跑路？</summary><p>常规 80% 走阿里云百炼/腾讯云官方白轨开 6% 专票，海外旗舰走 <code>/alive</code> 核验绿灯的合作站（如 Sidrune AI），个人高频写代码备 <code>/gpt-recharge</code> 永久包，新站首充不超 30 元。</p></details>
+  </section>
+
+  <div class="cta-box">
+    <h2>立即核验今日 361 家绿灯 &amp; 直达四通道低价平替</h2>
+    <p>每日有站点失联或暗改汇率，充值前务必先核今日在线绿灯；需要人工协助或号店售后请加微信 <strong>2EU5</strong>。</p>
+    <div class="cta-grid">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=github-pages&utm_medium=hot-zh&utm_campaign=gpt5-o3-dec11">核验 776 站今日绿灯 (/alive)</a>
+      <a class="btn btn-amber" href="https://jvlangai.com/gpt-recharge?utm_source=github-pages&utm_medium=hot-zh&utm_campaign=gpt5-o3-dec11">Codex 永久包 ¥88 / Plus 直充 (/gpt-recharge)</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/go/aliyun-coding-plan?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">阿里云百炼官方白轨</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/go/tencent-cloud-cps?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">腾讯云 WorkBuddy 白轨</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/go/cn-sidrune-ai?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">优选合作绿灯站 Sidrune AI</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/tools/config-generator?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">10 秒免报错配置器</a>
+    </div>
+  </div>
+</body>
+</html>

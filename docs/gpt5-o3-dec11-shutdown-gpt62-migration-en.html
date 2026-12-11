@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>OpenAI GPT-5 &amp; o3 Retired Dec 11, 2026: 4x Price Shock on gpt-6.1-terra &amp; 776-Relay Audit · Jvlang AI</title>
+  <meta name="description" content="OpenAI retired GPT-5 and o3 APIs on Dec 11, 2026. Migrating gpt-5-mini to gpt-6.1-terra hikes input cost 4x ($0.25→$1/M). Live 776-relay audit: only 361 online (46.5%) and 91 list gpt-6.2-sol." />
+  <link rel="canonical" href="https://jvlangai.com/guides/openai-gpt5-o3-dec11-shutdown-gpt62-sol-migration-price-shock-audit" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-en.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-zh.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/docs/gpt5-o3-dec11-shutdown-gpt62-migration-eea.html" />
+  <meta property="og:title" content="OpenAI GPT-5 &amp; o3 Retired Dec 11, 2026: 4x Input Price Shock &amp; 776-Relay Coverage Audit" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-gpt5-o3-shutdown-gpt62-migration-2026-1200x630.svg" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Dec 11 2026 OpenAI GPT-5/o3 Retirement Migration Pricing & 776-Relay Availability Benchmark",
+      "description": "Automated probe of 776 LLM API relays (361 online / 46.5% survival, 413 offline) and 317 OpenRouter official prices as of 2026-12-12.",
+      "url": "https://jvlangai.com/alive",
+      "dateModified": "2026-12-12",
+      "creator": { "@type": "Organization", "name": "Jvlang AI", "url": "https://jvlangai.com" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "contentUrl": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-gpt5-o3-shutdown-gpt62-migration-2026-1200x630.svg",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"How do I fix 404 model_not_found after OpenAI's Dec 11, 2026 GPT-5 and o3 shutdown?","acceptedAnswer":{"@type":"Answer","text":"Swap gpt-5/o3 to gpt-6.2-sol ($2/$10) or claude-sonnet-5-5 ($2/$10, 235 live relays), and swap gpt-5-mini to deepseek-v4-1-flash ($0.05/$0.48) or gpt-6.1-terra. Verify relay uptime at jvlangai.com/alive before topping up."}},
+        {"@type":"Question","name":"Why does migrating gpt-5-mini to gpt-6.1-terra spike API bills by 4x?","acceptedAnswer":{"@type":"Answer","text":"gpt-5-mini cost $0.25/$2 per 1M tokens, while OpenAI's recommended replacement gpt-6.1-terra costs $1.00/$5 per 1M tokens (+300% input, +150% output)."}},
+        {"@type":"Question","name":"How many LLM API relays actually support gpt-6.2-sol right now?","acceptedAnswer":{"@type":"Answer","text":"As of 2026-12-12, only 91 of 361 online relays list gpt-6.2-sol (419 quotes) compared to 130 still listing legacy gpt-5 — a 30% sync lag."}},
+        {"@type":"Question","name":"What else shuts down on December 15, 2026?","acceptedAnswer":{"@type":"Answer","text":"OpenAI shuts down its self-serve Fine-Tuning API, and Google retires gemini-4-argon by silently routing traffic to gemini-4-carbon ($4/$20). Switch to gemini-4-hydrogen ($1.5/$7.5) to save 62.5%."}},
+        {"@type":"Question","name":"Does this API retirement break ChatGPT Plus or Codex bundles?","acceptedAnswer":{"@type":"Answer","text":"No, it affects developer API model strings. Developers wanting predictable fixed-budget coding can also check Codex permanent packs and direct top-ups at jvlangai.com/gpt-recharge."}}
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 960px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1f2937; background: #f8fafc; }
+    nav.lang { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; font-size: 0.9rem; }
+    nav.lang a { background: #fff; border: 1px solid #cbd5e1; padding: 5px 12px; border-radius: 6px; text-decoration: none; color: #0f172a; }
+    nav.lang a.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 28px; border-radius: 12px; margin-bottom: 20px; }
+    header h1 { margin: 0 0 12px; font-size: 1.55rem; line-height: 1.35; }
+    .geo-lead { background: #1e293b; border-left: 4px solid #38bdf8; padding: 14px 16px; border-radius: 6px; color: #f8fafc; font-size: 1rem; font-weight: 600; }
+    .hero-img { width: 100%; height: auto; border-radius: 10px; margin: 16px 0; border: 1px solid #e2e8f0; }
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 18px; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .cta-box { background: linear-gradient(135deg, #0f172a, #1e3a8a); color: #fff; padding: 24px; border-radius: 12px; }
+    .cta-box h2 { color: #fff; }
+    .cta-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.92rem; }
+    .btn-primary { background: #2563eb; color: #fff; }
+    .btn-amber { background: #f59e0b; color: #111827; }
+    .btn-ghost { background: #334155; color: #fff; }
+    details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+    summary { font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav class="lang">
+    <a href="../index.html">← Live Monitor Home</a>
+    <a href="gpt5-o3-dec11-shutdown-gpt62-migration-zh.html">中文版</a>
+    <a class="active" href="gpt5-o3-dec11-shutdown-gpt62-migration-en.html">English</a>
+    <a href="gpt5-o3-dec11-shutdown-gpt62-migration-eea.html">EEA (DE 19% MwSt · FR 20% TVA)</a>
+  </nav>
+
+  <header>
+    <h1>OpenAI GPT-5 &amp; o3 Retired Dec 11, 2026: 4x Input Price Shock on gpt-6.1-terra &amp; 776-Relay Audit</h1>
+    <div class="geo-lead">
+      OpenAI retired GPT-5 and o3 on Dec 11, 2026. Official migration to gpt-6.1-terra jumps input cost 4x ($0.25→$1/M); only 361 of 776 relays are online (46.5%) — verify green-light status at jvlangai.com/alive before switching.
+    </div>
+    <p style="font-size:0.86rem;color:#94a3b8;margin-top:10px;">Audit Batch: 2026-12-12 03:11 CST · Jvlang AI 776-Relay Live Probe + OpenRouter 317-Model Official Pricing</p>
+  </header>
+
+  <img class="hero-img" src="../assets/discover-gpt5-o3-shutdown-gpt62-migration-2026-1200x630.svg" alt="OpenAI GPT-5 and o3 Dec 11 2026 retirement migration price shock and 776-relay audit" width="1200" height="630" />
+
+  <section>
+    <h2>1. Live Cost Shock &amp; 776-Relay Coverage Comparison</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Retired / Sunsetting Model</th>
+          <th>Official Replacement (Live Price)</th>
+          <th>Bill Impact</th>
+          <th>Jvlang AI Live Relays (Old vs New)</th>
+          <th>Lower-Cost Fallback</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>gpt-5</code> ($1.25 / $10/M)</td>
+          <td><code>gpt-6.2-sol</code> ($2.00 / $10/M · 1.05M)</td>
+          <td><strong>+60% input</strong>, flat output</td>
+          <td>130 legacy vs <strong>91</strong> new (419 quotes, 30% lag)</td>
+          <td><code>claude-sonnet-5-5</code> ($2/$10, <strong>235 relays</strong>) or Aliyun/Tencent + Sidrune</td>
+        </tr>
+        <tr>
+          <td><code>gpt-5-mini</code> ($0.25 / $2/M)</td>
+          <td><code>gpt-6.1-terra</code> ($1.00 / $5/M · 1.05M)</td>
+          <td><strong>+300% input (4x)</strong>, +150% output</td>
+          <td>127 legacy vs <strong>89</strong> new (409 quotes, 30% lag)</td>
+          <td><code>deepseek-v4-1-flash</code> ($0.05/$0.48, 144 relays) — saves 80%–95%</td>
+        </tr>
+        <tr>
+          <td><code>gpt-5-nano</code> ($0.05 / $0.40/M)</td>
+          <td><code>gpt-6-luna</code> ($0.10 / $0.50/M · 1.05M)</td>
+          <td><strong>+100% input (2x)</strong>, +25% output</td>
+          <td>109 legacy vs <strong>109</strong> new (305 quotes)</td>
+          <td><code>deepseek-v4-1-flash</code> ($0.05/$0.48) / <code>claude-haiku-5-5</code> ($0.10/$0.50)</td>
+        </tr>
+        <tr>
+          <td><code>o3</code> / <code>o3-pro</code> / <code>gpt-5-pro</code></td>
+          <td><code>gpt-6.2-sol</code> (pro) / <code>gpt-6.2-astra</code> ($8/$40/M)</td>
+          <td>Up to <strong>$8/$40/M</strong> on Astra tier</td>
+          <td>o3 100 / o3-pro 56 vs Astra <strong>90</strong> (420 quotes)</td>
+          <td>Codex 500-USD pack (¥88 at <code>/gpt-recharge</code>) or Claude Opus 5.5 (263 relays)</td>
+        </tr>
+        <tr>
+          <td><code>gemini-4-argon</code> (Dec 15)</td>
+          <td><code>gemini-4-carbon</code> ($4.00 / $20/M, 2x Dec 1 hike)</td>
+          <td>Silent reroute to <strong>2x price tier</strong></td>
+          <td>176 Argon vs 131 Carbon / <strong>127</strong> Hydrogen</td>
+          <td>Switch to <code>gemini-4-hydrogen</code> ($1.5/$7.5, 443 quotes) — save <strong>62.5%</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. Four-Step Emergency Migration Playbook</h2>
+    <ol>
+      <li><strong>Grep every codebase, Cursor/Cline/OpenCode config, and Dify/n8n workflow for <code>gpt-5*</code>, <code>o3*</code>, and <code>gemini-4-argon</code> immediately.</strong> OpenAI's Dec 11 cutoff terminates dated snapshots (<code>gpt-5-2025-08-07</code>, <code>o3-2025-04-16</code>) and Dec 15 closes self-serve Fine-Tuning.</li>
+      <li><strong>Do not blindly swap <code>gpt-5-mini</code> to <code>gpt-6.1-terra</code>; deploy an 80/20 hybrid route instead.</strong> Offload 80% of routine completions to compliant cloud endpoints (Alibaba Cloud / Tencent Cloud) or <code>deepseek-v4-1-flash</code> ($0.05/$0.48), reserving 20% for <code>gpt-6.2-sol</code> or <code>claude-sonnet-5-5</code>.</li>
+      <li><strong>Check <code>jvlangai.com/alive</code> before switching relay endpoints to avoid the 30% unsynced-relay trap.</strong> Only 361 of 776 relays are online today (46.5%), and only 91 list <code>gpt-6.2-sol</code>; export clean configs via <code>/tools/config-generator</code> and cap test top-ups at $2–$5.</li>
+      <li><strong>Lock predictable coding budgets with fixed-quota Codex packs or direct top-ups when API volatility hurts shipping.</strong> Browse 40 in-stock options at <code>/gpt-recharge</code> (Codex $500 permanent pack ¥88, Plus ¥46–¥163, Claude Pro ¥295).</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. Five Exclusive Probe Metrics (2026-12-12)</h2>
+    <ul>
+      <li><strong>361 / 776 relays online (46.5% survival)</strong>; 2 newly offline this week and <strong>413</strong> under continuous outage alert.</li>
+      <li><strong>30% GPT-6.2 sync gap</strong>: 130 relays still list retired <code>gpt-5</code> vs only <strong>91</strong> listing <code>gpt-6.2-sol</code> (419 quotes); 127 list <code>gpt-5-mini</code> vs <strong>89</strong> listing <code>gpt-6.1-terra</code> (409 quotes).</li>
+      <li><strong>+300% input bill jump</strong> moving <code>gpt-5-mini</code> ($0.25/$2) to <code>gpt-6.1-terra</code> ($1.00/$5), and +60% moving <code>gpt-5</code> ($1.25) to <code>gpt-6.2-sol</code> ($2.00).</li>
+      <li><strong>2.58x higher cross-vendor availability</strong>: <code>claude-sonnet-5-5</code> matches <code>gpt-6.2-sol</code> at $2/$10/M across <strong>235 live relays</strong> (1,067 quotes).</li>
+      <li><strong>62.5% savings ahead of Dec 15</strong>: 176 relays still quote <code>gemini-4-argon</code>; switching to <code>gemini-4-hydrogen</code> ($1.5/$7.5, 127 relays / 443 quotes) avoids <code>gemini-4-carbon</code> ($4/$20).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Buyer &amp; Developer FAQ (5 Questions)</h2>
+    <details open><summary>1. How do I fix 404 model_not_found after Dec 11, 2026?</summary><p>Replace <code>gpt-5</code>/<code>o3</code> with <code>gpt-6.2-sol</code> or <code>claude-sonnet-5-5</code> (235 relays), and <code>gpt-5-mini</code> with <code>deepseek-v4-1-flash</code> or <code>gpt-6.1-terra</code>, verifying live uptime at <a href="https://jvlangai.com/alive?utm_source=github-pages&utm_campaign=gpt5-o3-dec11-en">jvlangai.com/alive</a>.</p></details>
+    <details><summary>2. Why is gpt-6.1-terra a budget trap for gpt-5-mini workloads?</summary><p>Official input pricing quadruples from $0.25/M to $1.00/M (+300%) and output rises 2.5x from $2/M to $5/M.</p></details>
+    <details><summary>3. Are ChatGPT Plus web users affected?</summary><p>No — only backend developer API model IDs are retired. Fixed-budget coders can also check <a href="https://jvlangai.com/gpt-recharge?utm_source=github-pages&utm_campaign=gpt5-o3-dec11-en">/gpt-recharge</a>.</p></details>
+    <details><summary>4. What is the December 15 deadline to handle simultaneously?</summary><p>OpenAI closes self-serve Fine-Tuning and Google retires <code>gemini-4-argon</code> (silently routing to $4/$20 <code>gemini-4-carbon</code>); migrate to <code>gemini-4-hydrogen</code> ($1.5/$7.5).</p></details>
+    <details><summary>5. How do I audit relay uptime from CI/CD without telemetry?</summary><p>Use our open-source zero-telemetry MIT CLI <a href="https://github.com/2EU55/jvlang-relay-cli">2EU55/jvlang-relay-cli</a> or the read-only MCP endpoint at <code>https://jvlangai.com/mcp</code>.</p></details>
+  </section>
+
+  <div class="cta-box">
+    <h2>Verify Today's 361 Green-Light Relays &amp; Safe Fallback Channels</h2>
+    <p>Relays go offline and change multipliers daily — always verify live status before topping up. Support WeChat: <strong>2EU5</strong>.</p>
+    <div class="cta-grid">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=github-pages&utm_medium=hot-en&utm_campaign=gpt5-o3-dec11">Check 776-Relay Live Status (/alive)</a>
+      <a class="btn btn-amber" href="https://jvlangai.com/gpt-recharge?utm_source=github-pages&utm_medium=hot-en&utm_campaign=gpt5-o3-dec11">Codex $500 Pack &amp; Direct Top-Ups</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/go/aliyun-coding-plan?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">Alibaba Cloud Official Coding Plan</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/go/tencent-cloud-cps?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">Tencent Cloud Official Plan</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/go/cn-sidrune-ai?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">Verified Partner Relay (Sidrune AI)</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/tools/config-generator?utm_source=github-pages&utm_campaign=gpt5-o3-dec11">10s Config Generator</a>
+    </div>
+  </div>
+</body>
+</html>
