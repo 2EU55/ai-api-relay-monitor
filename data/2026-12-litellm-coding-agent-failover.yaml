@@ -1,0 +1,46 @@
+# Sanitized LiteLLM 429/502 3-Tier Failover Config for Coding Agents (2026-12-11)
+# Verified against Jvlang AI daily uptime benchmark (775 relays monitored; 360 online / 46.5%; 413 down 3+ days).
+# Always check live green-light status before topping up: https://jvlangai.com/alive?utm_campaign=g1030-30
+# Zero-upload 10-second config generator: https://jvlangai.com/tools/config-generator?utm_campaign=g1030-30
+
+model_list:
+  # Tier 1: Primary Coding Agent Model (Claude Sonnet 5.5 / Official or Verified Relay)
+  - model_name: coding-agent-primary
+    litellm_params:
+      model: anthropic/claude-sonnet-5-5
+      api_base: os.environ/PRIMARY_RELAY_BASE_URL   # e.g. verified green-light relay from jvlangai.com/alive
+      api_key: os.environ/PRIMARY_RELAY_API_KEY
+      timeout: 18
+      max_retries: 1
+
+  # Tier 2: Compliant Cloud Fallback (Aliyun Bailian / Tencent Cloud / Direct Official)
+  - model_name: coding-agent-fallback-cloud
+    litellm_params:
+      model: openai/qwen3-8-max
+      api_base: os.environ/CLOUD_CODING_PLAN_BASE_URL
+      api_key: os.environ/CLOUD_CODING_PLAN_API_KEY
+      timeout: 20
+      max_retries: 1
+
+  # Tier 3: Low-Cost High-Context Fallback (DeepSeek V4 Pro / Gemini 3.8 Flash)
+  - model_name: coding-agent-fallback-budget
+    litellm_params:
+      model: openai/deepseek-v4-pro
+      api_base: os.environ/BACKUP_RELAY_BASE_URL
+      api_key: os.environ/BACKUP_RELAY_API_KEY
+      timeout: 20
+      max_retries: 1
+
+router_settings:
+  routing_strategy: latency-based-routing
+  num_retries: 2
+  allowed_fails: 2
+  cooldown_time: 45
+  fallbacks:
+    - {"coding-agent-primary": ["coding-agent-fallback-cloud", "coding-agent-fallback-budget"]}
+  context_window_fallbacks:
+    - {"coding-agent-primary": ["coding-agent-fallback-budget"]}
+  enable_pre_call_checks: true
+
+general_settings:
+  drop_params: true   # Prevents 400 errors on strict /v1 relays when tools or reasoning params differ

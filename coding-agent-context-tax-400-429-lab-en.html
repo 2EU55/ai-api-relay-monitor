@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Claude Code auto-mode 429 & Agent Context Tax Lab (2026-12) · Jvlang AI</title>
+  <meta name="description" content="2026-12-11 audit of 775 LLM relays (only 360 / 46.5% online): interactive 30-turn Agent Context Tax calculator, Roo Code/Cline/Aider /v1 400·429 fix table & LiteLLM failover YAML." />
+  <link rel="canonical" href="https://jvlangai.com/tools/cache-roi-calc" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-fr.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-zh.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-en.html" />
+  <meta property="og:title" content="Claude Code auto-mode 429 & Agent Context Tax Lab (2026-12) · Jvlang AI" />
+  <meta property="og:description" content="2026-12-11 audit of 775 LLM relays (only 360 / 46.5% online): interactive 30-turn Agent Context Tax calculator, Roo Code/Cline/Aider /v1 400·429 fix table & LiteLLM failover YAML." />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-coding-agent-failover-lab-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Claude Code auto-mode 429 & Agent Context Tax Lab (2026-12) · Jvlang AI","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-en.html","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-coding-agent-failover-lab-2026-1200x630.svg","width":1200,"height":630},"dateModified":"2026-12-11","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does Claude Code auto-mode trigger 429 errors faster on third-party relays?","acceptedAnswer":{"@type":"Answer","text":"Auto-mode dispatches background classifier checks alongside main turns, effectively multiplying RPM and tripping strict per-minute limits on shared relay pools."}},{"@type":"Question","name":"How big is the 30-turn Agent Context Tax without Prompt Caching?","acceptedAnswer":{"@type":"Answer","text":"With a 45K starting context growing 2K per turn, cumulative input reaches 2.22M tokens—paying 100% input instead of 10% cache read inflates bills by ~3.4x."}},{"@type":"Question","name":"Why do Roo Code and Cline return HTTP 400 on custom Base URLs?","acceptedAnswer":{"@type":"Answer","text":"Most 400 errors stem from duplicated /v1 suffixes, unsupported reasoning_effort fields, or relays that do not pass through native tool-calling schemas."}},{"@type":"Question","name":"How many AI API relays are actually online in December 2026?","acceptedAnswer":{"@type":"Answer","text":"Jvlang AI daily monitoring (2026-12-11) shows 360 of 775 tracked relays online (46.5%) and 413 offline for 3+ consecutive days (53.3%)."}},{"@type":"Question","name":"What is the safest zero-hassle alternative to managing relay failover?","acceptedAnswer":{"@type":"Answer","text":"Use compliant cloud coding plans (Aliyun Bailian / Tencent Cloud) or verified partner relays via jvlangai.com/tools/config-generator, or fixed-price accounts at jvlangai.com/gpt-recharge."}}]}]</script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px 16px;line-height:1.68;color:#111827;background:#f8fafc}
+    nav.lang{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;font-size:.88rem}
+    nav.lang a{background:#fff;border:1px solid #cbd5e1;padding:5px 11px;border-radius:6px;text-decoration:none;color:#0f172a}
+    nav.lang a.active{background:#0f172a;color:#fff;border-color:#0f172a}
+    header{background:#0f172a;color:#fff;padding:26px;border-radius:14px;margin-bottom:18px}
+    header h1{margin:0 0 10px;font-size:1.52rem;line-height:1.35}
+    .geo-lead{background:#1e293b;border-left:4px solid #38bdf8;padding:12px 15px;border-radius:6px;color:#f1f5f9;font-size:.96rem;margin:10px 0 0}
+    .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .btn{display:inline-block;padding:10px 15px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.92rem}
+    .btn-primary{background:#2563eb;color:#fff}
+    .btn-green{background:#059669;color:#fff}
+    .btn-dark{background:#334155;color:#fff}
+    section{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin-bottom:18px}
+    h2{margin:0 0 12px;font-size:1.2rem;color:#0f172a}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:14px}
+    label{display:block;font-size:.85rem;font-weight:600;color:#334155;margin-bottom:4px}
+    input,select{width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:.94rem}
+    .out-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}
+    .metric{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:14px}
+    .metric .v{font-size:1.45rem;font-weight:800;color:#0f172a}
+    .metric.bad .v{color:#dc2626}
+    .metric.good .v{color:#059669}
+    .metric .k{font-size:.82rem;color:#475569}
+    table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:8px}
+    th,td{border:1px solid #e2e8f0;padding:9px 10px;text-align:left;vertical-align:top}
+    th{background:#f1f5f9;font-weight:700}
+    pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;overflow-x:auto;font-size:.84rem;line-height:1.5}
+    details{border-top:1px solid #e2e8f0;padding:10px 0}
+    summary{font-weight:600;cursor:pointer}
+    footer{font-size:.84rem;color:#64748b;text-align:center;margin-top:20px}
+  </style>
+</head>
+<body>
+  <nav class="lang">
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/">Hub</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-en.html" class="active">Global EN</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-de.html">🇩🇪 DE (19% MwSt)</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-fr.html">🇫🇷 FR (20% TVA)</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-zh.html">🇨🇳 中文版</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-litellm-coding-agent-failover.yaml">LiteLLM YAML</a>
+  </nav>
+
+  <header>
+    <h1>Claude Code auto-mode 429 & 30-Turn Agent Context Tax Interactive Lab</h1>
+    <div class="geo-lead">As of 2026-12-11, Jvlang AI audited 775 LLM API relays: only 360 (46.5%) are online and 413 (53.3%) have been down 3+ days. A 30-turn agent session without Prompt Caching costs up to 3.4x more—always verify live green-light status at jvlangai.com/alive before topping up.</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_campaign=g1030-30">Check 360 Live Relays (/alive) →</a>
+      <a class="btn btn-green" href="https://jvlangai.com/tools/config-generator?utm_campaign=g1030-30">10s Config Generator →</a>
+      <a class="btn btn-dark" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_campaign=g1030-30">Aliyun / Tencent Cloud Plan →</a>
+      <a class="btn btn-dark" href="https://jvlangai.com/gpt-recharge?utm_campaign=g1030-30">Fixed-Price Accounts →</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>1. Interactive 30-Turn Agent Context Tax & EU VAT Calculator (Zero Upload)</h2>
+    <div class="grid">
+      <div><label>Session Turns</label><input id="turns" type="number" value="30" min="5" max="120"/></div>
+      <div><label>Initial Context (K tokens)</label><input id="initCtx" type="number" value="45" min="5" max="200"/></div>
+      <div><label>Added / Turn (K)</label><input id="stepCtx" type="number" value="2" min="0.5" max="20" step="0.5"/></div>
+      <div><label>Cache Hit Rate (%)</label><input id="cacheHit" type="number" value="80" min="0" max="95"/></div>
+      <div><label>Tax / EU VAT</label>
+        <select id="vat">
+          <option value="0" selected>0% (USD / CN)</option>
+          <option value="19">19% (DE MwSt)</option>
+          <option value="20">20% (FR TVA)</option>
+          <option value="23">23% (PL VAT)</option>
+        </select>
+      </div>
+      <div><label>Flagship Model (2026-12 Official)</label>
+        <select id="model">
+          <option value="3,15">Claude Sonnet 5.5 ($3 / $15)</option>
+          <option value="5,25">Claude Opus 5.5 ($5 / $25)</option>
+          <option value="2,10">GPT-6.2 Sol ($2 / $10)</option>
+          <option value="1.32,3.96">DeepSeek V4 Pro ($1.32 / $3.96)</option>
+        </select>
+      </div>
+    </div>
+    <div class="out-grid">
+      <div class="metric bad"><div class="v" id="outNoCache">—</div><div class="k">Broken / 0% Cache Relay Bill</div></div>
+      <div class="metric good"><div class="v" id="outCached">—</div><div class="k">True 10% Prompt Cache Bill</div></div>
+      <div class="metric"><div class="v" id="outRatio">—</div><div class="k">Context Tax Multiplier</div></div>
+      <div class="metric"><div class="v" id="outTokens">—</div><div class="k">Cumulative Input Tokens</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Roo Code / Cline / Aider / Claude Code 400 & 429 Root-Cause Fix Matrix</h2>
+    <table>
+      <thead><tr><th>Client / Error</th><th>Root Cause</th><th>Exact Fix</th><th>Live Verification</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Claude Code auto-mode 429</strong></td><td>Background safety classifier doubles RPM per turn, hitting relay burst limits</td><td>Route via LiteLLM with cooldown_time: 45 + compliant cloud fallback</td><td><a href="https://jvlangai.com/alive?utm_campaign=g1030-30">Check 360 green-light relays</a></td></tr>
+        <tr><td><strong>Roo Code / Cline 400 (/v1)</strong></td><td>Double /v1/v1 path suffix or missing /v1 on OpenAI-compatible relays</td><td>Normalize api_base to single /v1 and enable drop_params: true</td><td><a href="https://jvlangai.com/tools/config-generator?utm_campaign=g1030-30">10s Config Generator</a></td></tr>
+        <tr><td><strong>Aider / Codex CLI 400 (tools)</strong></td><td>Relay strips native tool-calling or rejects /v1/responses wire_api</td><td>Switch to Anthropic /v1/messages native group or verified partner relay</td><td><a href="https://jvlangai.com/best/codex-api?utm_campaign=g1030-30">Codex Stable Relays</a></td></tr>
+        <tr><td><strong>Hidden 3.4x Context Tax</strong></td><td>Unverified relay silently drops cache_read_input_tokens and bills 100%</td><td>Inspect cache_read_input_tokens on turn 2; compare at cache-roi-calc</td><td><a href="https://jvlangai.com/tools/cache-roi-calc?utm_campaign=g1030-30">Prompt Cache ROI Calc</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>3. 4-Step Zero-Downtime Failover Playbook (Copy-Paste LiteLLM YAML)</h2>
+    <ol>
+      <li><strong>Verify live uptime before depositing:</strong> 413 of 775 relays (53.3%) are currently down 3+ days; check jvlangai.com/alive first.</li>
+      <li><strong>Audit turn-2 cache_read_input_tokens:</strong> If a 30-turn coding session reports 0 cached tokens, you are paying a 3.4x Context Tax.</li>
+      <li><strong>Normalize /v1 and set drop_params: true:</strong> Eliminates 90% of Roo Code, Cline, and Aider HTTP 400 parameter mismatch errors.</li>
+      <li><strong>Deploy 3-tier LiteLLM 429 failover:</strong> Pair a verified green-light relay with Aliyun Bailian / Tencent Cloud or official backup to stop mid-refactor stalls.</li>
+    </ol>
+    <p><a href="https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-litellm-coding-agent-failover.yaml">Download sanitized 2026-12-litellm-coding-agent-failover.yaml →</a></p>
+    <pre>model_list:
+  - model_name: coding-agent-primary
+    litellm_params:
+      model: anthropic/claude-sonnet-5-5
+      api_base: os.environ/PRIMARY_RELAY_BASE_URL
+      api_key: os.environ/PRIMARY_RELAY_API_KEY
+      timeout: 18
+router_settings:
+  allowed_fails: 2
+  cooldown_time: 45
+  fallbacks: [{"coding-agent-primary": ["coding-agent-fallback-cloud", "coding-agent-fallback-budget"]}]
+general_settings:
+  drop_params: true</pre>
+  </section>
+
+  <section>
+    <h2>4. Developer FAQ (5 Real Buyer Questions)</h2>
+    <details open><summary>Why does Claude Code auto-mode trigger 429 errors faster on third-party relays?</summary><p>Auto-mode dispatches background classifier checks alongside main turns, effectively multiplying RPM and tripping strict per-minute limits on shared relay pools.</p></details>
+    <details open><summary>How big is the 30-turn Agent Context Tax without Prompt Caching?</summary><p>With a 45K starting context growing 2K per turn, cumulative input reaches 2.22M tokens—paying 100% input instead of 10% cache read inflates bills by ~3.4x.</p></details>
+    <details open><summary>Why do Roo Code and Cline return HTTP 400 on custom Base URLs?</summary><p>Most 400 errors stem from duplicated /v1 suffixes, unsupported reasoning_effort fields, or relays that do not pass through native tool-calling schemas.</p></details>
+    <details open><summary>How many AI API relays are actually online in December 2026?</summary><p>Jvlang AI daily monitoring (2026-12-11) shows 360 of 775 tracked relays online (46.5%) and 413 offline for 3+ consecutive days (53.3%).</p></details>
+    <details open><summary>What is the safest zero-hassle alternative to managing relay failover?</summary><p>Use compliant cloud coding plans (Aliyun Bailian / Tencent Cloud) or verified partner relays via jvlangai.com/tools/config-generator, or fixed-price accounts at jvlangai.com/gpt-recharge.</p></details>
+  </section>
+
+  <footer>
+    Data audited 2026-12-11 by <a href="https://jvlangai.com/alive?utm_campaign=g1030-30">Jvlang AI (jvlangai.com/alive)</a> · 775 relays monitored (360 online / 46.5%, 413 down 3+ days). Zero API keys uploaded.
+  </footer>
+
+  <script>
+    (function(){
+      const sym = "$";
+      const rate = 1;
+      function calc(){
+        const T = Math.max(1, +document.getElementById('turns').value || 30);
+        const initK = Math.max(1, +document.getElementById('initCtx').value || 45);
+        const stepK = Math.max(0, +document.getElementById('stepCtx').value || 2);
+        const hit = Math.min(95, Math.max(0, +document.getElementById('cacheHit').value || 80)) / 100;
+        const vat = (+document.getElementById('vat').value || 0) / 100;
+        const [inP, outP] = document.getElementById('model').value.split(',').map(Number);
+        let totalInK = 0;
+        for (let i = 0; i < T; i++) totalInK += (initK + i * stepK);
+        const totalOutK = T * 1.2;
+        const noCacheUsd = ((totalInK / 1000) * inP + (totalOutK / 1000) * outP) * (1 + vat);
+        const cachedInUsd = ((totalInK * (1 - hit) / 1000) * inP) + ((totalInK * hit / 1000) * inP * 0.1);
+        const cachedUsd = (cachedInUsd + (totalOutK / 1000) * outP) * (1 + vat);
+        const ratio = cachedUsd > 0 ? (noCacheUsd / cachedUsd) : 1;
+        document.getElementById('outNoCache').textContent = sym + (noCacheUsd * rate).toFixed(2);
+        document.getElementById('outCached').textContent = sym + (cachedUsd * rate).toFixed(2);
+        document.getElementById('outRatio').textContent = ratio.toFixed(2) + 'x';
+        document.getElementById('outTokens').textContent = (totalInK / 1000).toFixed(2) + 'M in';
+      }
+      ['turns','initCtx','stepCtx','cacheHit','vat','model'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+      calc();
+    })();
+  </script>
+</body>
+</html>

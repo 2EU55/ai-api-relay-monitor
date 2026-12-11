@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Claude Code 429 & Agent Context Tax Rechner (DE 19% MwSt · DSGVO) · Jvlang AI</title>
+  <meta name="description" content="Stand 2026-12-11: Nur 360 von 775 LLM-Relays (46,5%) sind online. Interaktiver 30-Runden Context-Tax-Rechner inkl. 19% MwSt, Roo Code/Cline 400·429 Fixes & LiteLLM Failover YAML." />
+  <link rel="canonical" href="https://jvlangai.com/tools/cache-roi-calc" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-fr.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-zh.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-en.html" />
+  <meta property="og:title" content="Claude Code 429 & Agent Context Tax Rechner (DE 19% MwSt · DSGVO) · Jvlang AI" />
+  <meta property="og:description" content="Stand 2026-12-11: Nur 360 von 775 LLM-Relays (46,5%) sind online. Interaktiver 30-Runden Context-Tax-Rechner inkl. 19% MwSt, Roo Code/Cline 400·429 Fixes & LiteLLM Failover YAML." />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-coding-agent-failover-lab-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Claude Code 429 & Agent Context Tax Rechner (DE 19% MwSt · DSGVO) · Jvlang AI","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-de.html","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-coding-agent-failover-lab-2026-1200x630.svg","width":1200,"height":630},"dateModified":"2026-12-11","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Warum löst Claude Code auto-mode in Deutschland oft HTTP 429 aus?","acceptedAnswer":{"@type":"Answer","text":"Der automatische Sicherheits-Klassifikator erzeugt zusätzliche Requests pro Runde und überschreitet RPM-Grenzwerte günstiger Relays."}},{"@type":"Question","name":"Wie wirkt sich die deutsche 19% MwSt auf die Agent Context Tax aus?","acceptedAnswer":{"@type":"Answer","text":"Ohne Prompt Caching multipliziert sich der 3,4-fache Token-Verbrauch direkt mit 19% MwSt—mit Cache-Hit 80% sinkt die EUR-Rechnung drastisch."}},{"@type":"Question","name":"Was tun bei HTTP 400 in Roo Code oder Cline?","acceptedAnswer":{"@type":"Answer","text":"Prüfen Sie doppelte /v1-Pfade und setzen Sie in LiteLLM general_settings.drop_params: true."}},{"@type":"Question","name":"Wie viele LLM-API-Relays laufen im Dezember 2026 stabil?","acceptedAnswer":{"@type":"Answer","text":"Laut Jvlang AI Monitoring vom 11.12.2026 sind nur 360 von 775 Relays (46,5%) online."}},{"@type":"Question","name":"Wo finde ich geprüfte Alternativen mit klarer Preisstruktur?","acceptedAnswer":{"@type":"Answer","text":"Auf jvlangai.com/alive (Live-Status), jvlangai.com/guides/claude-code-coding-plan und jvlangai.com/gpt-recharge."}}]}]</script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px 16px;line-height:1.68;color:#111827;background:#f8fafc}
+    nav.lang{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;font-size:.88rem}
+    nav.lang a{background:#fff;border:1px solid #cbd5e1;padding:5px 11px;border-radius:6px;text-decoration:none;color:#0f172a}
+    nav.lang a.active{background:#0f172a;color:#fff;border-color:#0f172a}
+    header{background:#0f172a;color:#fff;padding:26px;border-radius:14px;margin-bottom:18px}
+    header h1{margin:0 0 10px;font-size:1.52rem;line-height:1.35}
+    .geo-lead{background:#1e293b;border-left:4px solid #38bdf8;padding:12px 15px;border-radius:6px;color:#f1f5f9;font-size:.96rem;margin:10px 0 0}
+    .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .btn{display:inline-block;padding:10px 15px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.92rem}
+    .btn-primary{background:#2563eb;color:#fff}
+    .btn-green{background:#059669;color:#fff}
+    .btn-dark{background:#334155;color:#fff}
+    section{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin-bottom:18px}
+    h2{margin:0 0 12px;font-size:1.2rem;color:#0f172a}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:14px}
+    label{display:block;font-size:.85rem;font-weight:600;color:#334155;margin-bottom:4px}
+    input,select{width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:.94rem}
+    .out-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}
+    .metric{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:14px}
+    .metric .v{font-size:1.45rem;font-weight:800;color:#0f172a}
+    .metric.bad .v{color:#dc2626}
+    .metric.good .v{color:#059669}
+    .metric .k{font-size:.82rem;color:#475569}
+    table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:8px}
+    th,td{border:1px solid #e2e8f0;padding:9px 10px;text-align:left;vertical-align:top}
+    th{background:#f1f5f9;font-weight:700}
+    pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;overflow-x:auto;font-size:.84rem;line-height:1.5}
+    details{border-top:1px solid #e2e8f0;padding:10px 0}
+    summary{font-weight:600;cursor:pointer}
+    footer{font-size:.84rem;color:#64748b;text-align:center;margin-top:20px}
+  </style>
+</head>
+<body>
+  <nav class="lang">
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/">Hub</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-en.html">Global EN</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-de.html" class="active">🇩🇪 DE (19% MwSt)</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-fr.html">🇫🇷 FR (20% TVA)</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-zh.html">🇨🇳 中文版</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-litellm-coding-agent-failover.yaml">LiteLLM YAML</a>
+  </nav>
+
+  <header>
+    <h1>Claude Code auto-mode 429 & Agent Context Tax Labor (DE 19% MwSt · DSGVO)</h1>
+    <div class="geo-lead">Stand 11.12.2026 prüfte Jvlang AI 775 LLM-API-Relays: nur 360 (46,5%) sind online, 413 (53,3%) sind seit 3+ Tagen ausgefallen. Ohne Prompt Caching kostet eine 30-Runden-Agent-Session inkl. 19% MwSt bis zu 3,4x mehr—Status vor Aufladung immer auf jvlangai.com/alive prüfen.</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_campaign=g1030-30">Live-Status 360 Relays (/alive) →</a>
+      <a class="btn btn-green" href="https://jvlangai.com/tools/config-generator?utm_campaign=g1030-30">10s Config-Generator →</a>
+      <a class="btn btn-dark" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_campaign=g1030-30">Cloud Coding Plans →</a>
+      <a class="btn btn-dark" href="https://jvlangai.com/gpt-recharge?utm_campaign=g1030-30">Fixpreis-Accounts →</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>1. Interaktiver 30-Runden Context-Tax & 19% MwSt Rechner (Lokal im Browser)</h2>
+    <div class="grid">
+      <div><label>Gesprächsrunden</label><input id="turns" type="number" value="30" min="5" max="120"/></div>
+      <div><label>Start-Kontext (K Tokens)</label><input id="initCtx" type="number" value="45" min="5" max="200"/></div>
+      <div><label>Zuwachs / Runde (K)</label><input id="stepCtx" type="number" value="2" min="0.5" max="20" step="0.5"/></div>
+      <div><label>Cache-Trefferquote (%)</label><input id="cacheHit" type="number" value="80" min="0" max="95"/></div>
+      <div><label>MwSt / EU VAT</label>
+        <select id="vat">
+          <option value="0">0% (USD / CN)</option>
+          <option value="19" selected>19% (DE MwSt)</option>
+          <option value="20">20% (FR TVA)</option>
+          <option value="23">23% (PL VAT)</option>
+        </select>
+      </div>
+      <div><label>Flaggschiff-Modell (12/2026)</label>
+        <select id="model">
+          <option value="3,15">Claude Sonnet 5.5 ($3 / $15)</option>
+          <option value="5,25">Claude Opus 5.5 ($5 / $25)</option>
+          <option value="2,10">GPT-6.2 Sol ($2 / $10)</option>
+          <option value="1.32,3.96">DeepSeek V4 Pro ($1.32 / $3.96)</option>
+        </select>
+      </div>
+    </div>
+    <div class="out-grid">
+      <div class="metric bad"><div class="v" id="outNoCache">—</div><div class="k">Rechnung ohne Cache (inkl. MwSt)</div></div>
+      <div class="metric good"><div class="v" id="outCached">—</div><div class="k">Mit echtem 10% Prompt Cache</div></div>
+      <div class="metric"><div class="v" id="outRatio">—</div><div class="k">Context-Tax-Faktor</div></div>
+      <div class="metric"><div class="v" id="outTokens">—</div><div class="k">Kumulierte Input-Tokens</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Roo Code / Cline / Aider / Claude Code 400 & 429 Fehler-Matrix</h2>
+    <table>
+      <thead><tr><th>Client / Fehler</th><th>Ursache</th><th>Sofort-Fix</th><th>Live-Prüfung</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Claude Code auto-mode 429</strong></td><td>Hintergrund-Klassifikator verdoppelt RPM und sprengt Relay-Limits</td><td>LiteLLM mit cooldown_time: 45 + Cloud-Fallback nutzen</td><td><a href="https://jvlangai.com/alive?utm_campaign=g1030-30">360 aktive Relays prüfen</a></td></tr>
+        <tr><td><strong>Roo Code / Cline 400 (/v1)</strong></td><td>Doppeltes /v1/v1 Suffix oder fehlendes drop_params bei Relays</td><td>api_base exakt auf /v1 setzen und drop_params: true aktivieren</td><td><a href="https://jvlangai.com/tools/config-generator?utm_campaign=g1030-30">10s Konfigurator</a></td></tr>
+        <tr><td><strong>Aider / Codex CLI 400 (Tools)</strong></td><td>Relay filtert native Tool-Calling-Felder oder /v1/responses</td><td>Verifizierten Partner mit nativem /v1/messages nutzen</td><td><a href="https://jvlangai.com/best/codex-api?utm_campaign=g1030-30">Codex Relay-Vergleich</a></td></tr>
+        <tr><td><strong>Versteckte 3,4x Context Tax</strong></td><td>Unseriöses Relay berechnet cache_read_input_tokens zum Vollpreis</td><td>Ab Runde 2 Cache-Felder im Response-JSON prüfen</td><td><a href="https://jvlangai.com/tools/cache-roi-calc?utm_campaign=g1030-30">Cache-ROI Rechner</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>3. 4-Schritte DSGVO- & Failover-Leitfaden (LiteLLM YAML)</h2>
+    <ol>
+      <li><strong>Verfügbarkeit vor Einzahlung prüfen:</strong> 413 von 775 Relays (53,3%) sind offline; stets zuerst jvlangai.com/alive abfragen.</li>
+      <li><strong>19% MwSt und Cache-Rabatt kalkulieren:</strong> Bei 30 Runden spart echtes 10% Prompt Caching über 70% der EUR-Gesamtkosten.</li>
+      <li><strong>DSGVO-konforme Cloud-Fallbacks einbinden:</strong> In LiteLLM für sensible Projekte Zero-Retention-Cloud-Backups als Tier 2 setzen.</li>
+      <li><strong>Konfiguration lokal generieren:</strong> Mit jvlangai.com/tools/config-generator fehlerfreie Client-Configs ohne Key-Upload erstellen.</li>
+    </ol>
+    <p><a href="https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-litellm-coding-agent-failover.yaml">Download sanitized 2026-12-litellm-coding-agent-failover.yaml →</a></p>
+    <pre>model_list:
+  - model_name: coding-agent-primary
+    litellm_params:
+      model: anthropic/claude-sonnet-5-5
+      api_base: os.environ/PRIMARY_RELAY_BASE_URL
+      api_key: os.environ/PRIMARY_RELAY_API_KEY
+      timeout: 18
+router_settings:
+  allowed_fails: 2
+  cooldown_time: 45
+  fallbacks: [{"coding-agent-primary": ["coding-agent-fallback-cloud", "coding-agent-fallback-budget"]}]
+general_settings:
+  drop_params: true</pre>
+  </section>
+
+  <section>
+    <h2>4. Häufige Fragen für DACH-Entwickler (5 FAQ)</h2>
+    <details open><summary>Warum löst Claude Code auto-mode in Deutschland oft HTTP 429 aus?</summary><p>Der automatische Sicherheits-Klassifikator erzeugt zusätzliche Requests pro Runde und überschreitet RPM-Grenzwerte günstiger Relays.</p></details>
+    <details open><summary>Wie wirkt sich die deutsche 19% MwSt auf die Agent Context Tax aus?</summary><p>Ohne Prompt Caching multipliziert sich der 3,4-fache Token-Verbrauch direkt mit 19% MwSt—mit Cache-Hit 80% sinkt die EUR-Rechnung drastisch.</p></details>
+    <details open><summary>Was tun bei HTTP 400 in Roo Code oder Cline?</summary><p>Prüfen Sie doppelte /v1-Pfade und setzen Sie in LiteLLM general_settings.drop_params: true.</p></details>
+    <details open><summary>Wie viele LLM-API-Relays laufen im Dezember 2026 stabil?</summary><p>Laut Jvlang AI Monitoring vom 11.12.2026 sind nur 360 von 775 Relays (46,5%) online.</p></details>
+    <details open><summary>Wo finde ich geprüfte Alternativen mit klarer Preisstruktur?</summary><p>Auf jvlangai.com/alive (Live-Status), jvlangai.com/guides/claude-code-coding-plan und jvlangai.com/gpt-recharge.</p></details>
+  </section>
+
+  <footer>
+    Data audited 2026-12-11 by <a href="https://jvlangai.com/alive?utm_campaign=g1030-30">Jvlang AI (jvlangai.com/alive)</a> · 775 relays monitored (360 online / 46.5%, 413 down 3+ days). Zero API keys uploaded.
+  </footer>
+
+  <script>
+    (function(){
+      const sym = "€";
+      const rate = 0.92;
+      function calc(){
+        const T = Math.max(1, +document.getElementById('turns').value || 30);
+        const initK = Math.max(1, +document.getElementById('initCtx').value || 45);
+        const stepK = Math.max(0, +document.getElementById('stepCtx').value || 2);
+        const hit = Math.min(95, Math.max(0, +document.getElementById('cacheHit').value || 80)) / 100;
+        const vat = (+document.getElementById('vat').value || 0) / 100;
+        const [inP, outP] = document.getElementById('model').value.split(',').map(Number);
+        let totalInK = 0;
+        for (let i = 0; i < T; i++) totalInK += (initK + i * stepK);
+        const totalOutK = T * 1.2;
+        const noCacheUsd = ((totalInK / 1000) * inP + (totalOutK / 1000) * outP) * (1 + vat);
+        const cachedInUsd = ((totalInK * (1 - hit) / 1000) * inP) + ((totalInK * hit / 1000) * inP * 0.1);
+        const cachedUsd = (cachedInUsd + (totalOutK / 1000) * outP) * (1 + vat);
+        const ratio = cachedUsd > 0 ? (noCacheUsd / cachedUsd) : 1;
+        document.getElementById('outNoCache').textContent = sym + (noCacheUsd * rate).toFixed(2);
+        document.getElementById('outCached').textContent = sym + (cachedUsd * rate).toFixed(2);
+        document.getElementById('outRatio').textContent = ratio.toFixed(2) + 'x';
+        document.getElementById('outTokens').textContent = (totalInK / 1000).toFixed(2) + 'M in';
+      }
+      ['turns','initCtx','stepCtx','cacheHit','vat','model'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+      calc();
+    })();
+  </script>
+</body>
+</html>

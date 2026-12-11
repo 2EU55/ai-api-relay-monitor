@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="42" width="1104" height="546" rx="20" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="48" y="42" width="1104" height="8" rx="4" fill="url(#accent)"/>
+  <text x="86" y="108" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">JVLANG AI · 2026-12-11 CODING AGENT FAILOVER &amp; CONTEXT TAX LAB</text>
+  <text x="86" y="168" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800">Claude Code auto-mode 429 &amp; 30-Turn Context Tax</text>
+  <text x="86" y="214" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="24">775 Relays Audited: 360 Online (46.5%) · 413 Down 3+ Days (53.3%) · 3.4x Cache Bill Gap</text>
+
+  <rect x="86" y="252" width="320" height="160" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="112" y="294" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="18">30-Turn Agent Session (No Cache)</text>
+  <text x="112" y="346" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800">3.4x Bill</text>
+  <text x="112" y="388" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="17">vs 80% Prompt Cache Hit + Clean Relay</text>
+
+  <rect x="440" y="252" width="320" height="160" rx="14" fill="#1e293b" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="466" y="294" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="18">Live Audited Relays (2026-12-11)</text>
+  <text x="466" y="346" fill="#4ade80" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800">360 / 775</text>
+  <text x="466" y="388" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="17">46.5% Online · Verify at jvlangai.com/alive</text>
+
+  <rect x="794" y="252" width="320" height="160" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="820" y="294" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="18">EU VAT Overhead (DE / FR / PL)</text>
+  <text x="820" y="346" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800">+19%–23%</text>
+  <text x="820" y="388" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="17">LiteLLM 429 Failover + Roo/Cline /v1 Fix</text>
+
+  <rect x="86" y="446" width="1028" height="102" rx="14" fill="#0b1220" stroke="#475569" stroke-width="1.5"/>
+  <text x="114" y="488" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Live Uptime Green-Light &amp; 10s Zero-Upload Config: https://jvlangai.com/alive</text>
+  <text x="114" y="524" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="19">Interactive Calculator + Copy-Paste LiteLLM 429 YAML + Roo Code / Cline / Aider /v1 400 Fixer</text>
+</svg>

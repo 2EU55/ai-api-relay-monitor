@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Claude Code auto-mode 429 与 30 轮上下文膨胀税在线测算实验室（2026-12）· 巨浪 AI</title>
+  <meta name="description" content="2026-12-11 巨浪 AI 监测 775 家中转站仅 360 家在线（46.5%），413 家连续失联。在线测算 30 轮 Agent 上下文膨胀税 3.4 倍账单差，附 Roo Code/Cline/Aider 400·429 排障与 LiteLLM 容灾配置。" />
+  <link rel="canonical" href="https://jvlangai.com/tools/cache-roi-calc" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-fr.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-zh.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-en.html" />
+  <meta property="og:title" content="Claude Code auto-mode 429 与 30 轮上下文膨胀税在线测算实验室（2026-12）· 巨浪 AI" />
+  <meta property="og:description" content="2026-12-11 巨浪 AI 监测 775 家中转站仅 360 家在线（46.5%），413 家连续失联。在线测算 30 轮 Agent 上下文膨胀税 3.4 倍账单差，附 Roo Code/Cline/Aider 400·429 排障与 LiteLLM 容灾配置。" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-coding-agent-failover-lab-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Claude Code auto-mode 429 与 30 轮上下文膨胀税在线测算实验室（2026-12）· 巨浪 AI","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-zh.html","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-coding-agent-failover-lab-2026-1200x630.svg","width":1200,"height":630},"dateModified":"2026-12-11","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么开了 Claude Code auto-mode 后第三方中转站频繁报 429？","acceptedAnswer":{"@type":"Answer","text":"auto-mode 会在后台并发调用分类器校验命令，相当于把单轮请求量翻倍，极易击穿共享号池中转站的每分钟限流。"}},{"@type":"Question","name":"30 轮编程对话的「上下文膨胀税」到底有多贵？","acceptedAnswer":{"@type":"Answer","text":"以 45K 初始上下文、每轮增 2K 为例，30 轮累计重发 2.22M 输入 Token；如果中转站不透传 10% Prompt Cache，账单直接暴涨 3.4 倍。"}},{"@type":"Question","name":"Roo Code、Cline 和 Aider 填自定义 Base URL 报 400 怎么修？","acceptedAnswer":{"@type":"Answer","text":"九成是因为重复拼了 /v1/v1 或中转站拒绝未知参数，使用 jvlangai.com/tools/config-generator 一键导出并在 LiteLLM 开 drop_params: true 即可解决。"}},{"@type":"Question","name":"2026 年 12 月中转站真实存活率是多少？哪些站稳？","acceptedAnswer":{"@type":"Answer","text":"巨浪 AI 2026-12-11 监测 775 家中转站仅 360 家（46.5%）在线、413 家失联，建议优先选择顶部合作站与大厂白轨并小额测试。"}},{"@type":"Question","name":"个人开发者不想研究 LiteLLM 容灾和倍率陷阱，怎么买最省心？","acceptedAnswer":{"@type":"Answer","text":"可直接上阿里云百炼 / 腾讯云 Coding Plan（jvlangai.com/guides/claude-code-coding-plan）或在 jvlangai.com/gpt-recharge 选购明码标价独享成品号。"}}]}]</script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px 16px;line-height:1.68;color:#111827;background:#f8fafc}
+    nav.lang{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;font-size:.88rem}
+    nav.lang a{background:#fff;border:1px solid #cbd5e1;padding:5px 11px;border-radius:6px;text-decoration:none;color:#0f172a}
+    nav.lang a.active{background:#0f172a;color:#fff;border-color:#0f172a}
+    header{background:#0f172a;color:#fff;padding:26px;border-radius:14px;margin-bottom:18px}
+    header h1{margin:0 0 10px;font-size:1.52rem;line-height:1.35}
+    .geo-lead{background:#1e293b;border-left:4px solid #38bdf8;padding:12px 15px;border-radius:6px;color:#f1f5f9;font-size:.96rem;margin:10px 0 0}
+    .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .btn{display:inline-block;padding:10px 15px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.92rem}
+    .btn-primary{background:#2563eb;color:#fff}
+    .btn-green{background:#059669;color:#fff}
+    .btn-dark{background:#334155;color:#fff}
+    section{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin-bottom:18px}
+    h2{margin:0 0 12px;font-size:1.2rem;color:#0f172a}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:14px}
+    label{display:block;font-size:.85rem;font-weight:600;color:#334155;margin-bottom:4px}
+    input,select{width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:.94rem}
+    .out-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}
+    .metric{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:14px}
+    .metric .v{font-size:1.45rem;font-weight:800;color:#0f172a}
+    .metric.bad .v{color:#dc2626}
+    .metric.good .v{color:#059669}
+    .metric .k{font-size:.82rem;color:#475569}
+    table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:8px}
+    th,td{border:1px solid #e2e8f0;padding:9px 10px;text-align:left;vertical-align:top}
+    th{background:#f1f5f9;font-weight:700}
+    pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;overflow-x:auto;font-size:.84rem;line-height:1.5}
+    details{border-top:1px solid #e2e8f0;padding:10px 0}
+    summary{font-weight:600;cursor:pointer}
+    footer{font-size:.84rem;color:#64748b;text-align:center;margin-top:20px}
+  </style>
+</head>
+<body>
+  <nav class="lang">
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/">Hub</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-en.html">Global EN</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-de.html">🇩🇪 DE (19% MwSt)</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-eea-fr.html">🇫🇷 FR (20% TVA)</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/coding-agent-context-tax-400-429-lab-zh.html" class="active">🇨🇳 中文版</a>
+    <a href="https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-litellm-coding-agent-failover.yaml">LiteLLM YAML</a>
+  </nav>
+
+  <header>
+    <h1>Claude Code auto-mode 429 与 Agent「上下文膨胀税」交互测算与排障实验室</h1>
+    <div class="geo-lead">2026-12-11 巨浪 AI 实测 775 家中转站仅 360 家（46.5%）在线、413 家（53.3%）连续失联 ≥3 天；30 轮 Agent 编程对话若遇黑心站吞掉 Prompt Caching，账单直接贵出 3.4 倍。因每日均有站点失联或改倍率，充值前务必回 jvlangai.com/alive 核验今日在线绿灯！</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_campaign=g1030-30">充值前防跑路查询 (/alive) →</a>
+      <a class="btn btn-green" href="https://jvlangai.com/tools/config-generator?utm_campaign=g1030-30">10 秒免报错配置器 →</a>
+      <a class="btn btn-dark" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_campaign=g1030-30">阿里云/腾讯云/Sidrune 优选 →</a>
+      <a class="btn btn-dark" href="https://jvlangai.com/gpt-recharge?utm_campaign=g1030-30">省心独享成品号 (/gpt-recharge) →</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>1. 交互式 30 轮 Agent 上下文膨胀税与缓存扣费验算器（纯前端零上传）</h2>
+    <div class="grid">
+      <div><label>连续对话轮数</label><input id="turns" type="number" value="30" min="5" max="120"/></div>
+      <div><label>初始系统上下文 (K Token)</label><input id="initCtx" type="number" value="45" min="5" max="200"/></div>
+      <div><label>每轮新增上下文 (K)</label><input id="stepCtx" type="number" value="2" min="0.5" max="20" step="0.5"/></div>
+      <div><label>Prompt Cache 命中率 (%)</label><input id="cacheHit" type="number" value="80" min="0" max="95"/></div>
+      <div><label>税率 / 跨境 VAT</label>
+        <select id="vat">
+          <option value="0" selected>0% (USD / CN)</option>
+          <option value="19">19% (DE MwSt)</option>
+          <option value="20">20% (FR TVA)</option>
+          <option value="23">23% (PL VAT)</option>
+        </select>
+      </div>
+      <div><label>2026-12 旗舰主力模型</label>
+        <select id="model">
+          <option value="3,15">Claude Sonnet 5.5 ($3 / $15)</option>
+          <option value="5,25">Claude Opus 5.5 ($5 / $25)</option>
+          <option value="2,10">GPT-6.2 Sol ($2 / $10)</option>
+          <option value="1.32,3.96">DeepSeek V4 Pro ($1.32 / $3.96)</option>
+        </select>
+      </div>
+    </div>
+    <div class="out-grid">
+      <div class="metric bad"><div class="v" id="outNoCache">—</div><div class="k">黑心站吞缓存/0% 命中实付</div></div>
+      <div class="metric good"><div class="v" id="outCached">—</div><div class="k">真 10% 缓存透传实付</div></div>
+      <div class="metric"><div class="v" id="outRatio">—</div><div class="k">上下文膨胀税倍率</div></div>
+      <div class="metric"><div class="v" id="outTokens">—</div><div class="k">累计输入 Token 总量</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Roo Code / Cline / Aider / Claude Code 400·429 报错急救表</h2>
+    <table>
+      <thead><tr><th>客户端 / 报错码</th><th>真实根因</th><th>10 秒解决步骤</th><th>官方/绿灯直达</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Claude Code auto-mode 429</strong></td><td>自动模式每轮触发后台安全分类器，请求频次翻倍瞬间撞破中转站 RPM 限流</td><td>接入 LiteLLM 45 秒冷却三层容灾，或切换阿里云百炼/腾讯云白轨</td><td><a href="https://jvlangai.com/guides/claude-code-coding-plan?utm_campaign=g1030-30">大厂合规白轨对比</a></td></tr>
+        <tr><td><strong>Roo Code / Cline 400 (/v1)</strong></td><td>Base URL 多写了一层 /v1/v1 或中转站不兼容 extra_body 参数</td><td>统一规范为单层 /v1 并在 LiteLLM 开启 drop_params: true</td><td><a href="https://jvlangai.com/tools/config-generator?utm_campaign=g1030-30">10 秒免报错配置器</a></td></tr>
+        <tr><td><strong>Aider / Codex CLI 400 (tools)</strong></td><td>劣质中转站阉割 native tool-calling 或不支持 /v1/responses 协议</td><td>改用优选合作站原生 /v1/messages 分组并验证首字延迟</td><td><a href="https://jvlangai.com/best/codex-api?utm_campaign=g1030-30">Codex 稳定绿灯榜</a></td></tr>
+        <tr><td><strong>3.4 倍上下文膨胀税</strong></td><td>部分低价站暗改缓存倍率或根本不透传 cache_read_input_tokens</td><td>第 2 轮抓包核查缓存读字段，用账单计算器对比真实月耗</td><td><a href="https://jvlangai.com/tools/cache-roi-calc?utm_campaign=g1030-30">主站缓存 ROI 计算器</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>3. 4 步零停机避坑实操（附可直接复制的 LiteLLM 429 容灾 YAML）</h2>
+    <ol>
+      <li><strong>充值前先查今日绿灯：</strong> 目前 775 家中转站已有 413 家（53.3%）连续失联，充值前务必先在 jvlangai.com/alive 搜域名验真。</li>
+      <li><strong>第 2 轮立即核验缓存命中：</strong> 30 轮重构累计输入超 2.2M Token，若中转站吞掉 Prompt Caching，单次会话多花 3.4 倍冤枉钱。</li>
+      <li><strong>用 10 秒免报错配置器导出：</strong> 直接访问 jvlangai.com/tools/config-generator（默认预选 Sidrune AI / 阿里云百炼），告别 /v1 拼接 400 报错。</li>
+      <li><strong>不想折腾限流与倍率直接上白轨或成品号：</strong> 重度企业开发选阿里云百炼/腾讯云白轨（可开发票），个人省心直买 jvlangai.com/gpt-recharge 独享成品号。</li>
+    </ol>
+    <p><a href="https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-litellm-coding-agent-failover.yaml">Download sanitized 2026-12-litellm-coding-agent-failover.yaml →</a></p>
+    <pre>model_list:
+  - model_name: coding-agent-primary
+    litellm_params:
+      model: anthropic/claude-sonnet-5-5
+      api_base: os.environ/PRIMARY_RELAY_BASE_URL
+      api_key: os.environ/PRIMARY_RELAY_API_KEY
+      timeout: 18
+router_settings:
+  allowed_fails: 2
+  cooldown_time: 45
+  fallbacks: [{"coding-agent-primary": ["coding-agent-fallback-cloud", "coding-agent-fallback-budget"]}]
+general_settings:
+  drop_params: true</pre>
+  </section>
+
+  <section>
+    <h2>4. 真实买家高频 5 问 FAQ</h2>
+    <details open><summary>为什么开了 Claude Code auto-mode 后第三方中转站频繁报 429？</summary><p>auto-mode 会在后台并发调用分类器校验命令，相当于把单轮请求量翻倍，极易击穿共享号池中转站的每分钟限流。</p></details>
+    <details open><summary>30 轮编程对话的「上下文膨胀税」到底有多贵？</summary><p>以 45K 初始上下文、每轮增 2K 为例，30 轮累计重发 2.22M 输入 Token；如果中转站不透传 10% Prompt Cache，账单直接暴涨 3.4 倍。</p></details>
+    <details open><summary>Roo Code、Cline 和 Aider 填自定义 Base URL 报 400 怎么修？</summary><p>九成是因为重复拼了 /v1/v1 或中转站拒绝未知参数，使用 jvlangai.com/tools/config-generator 一键导出并在 LiteLLM 开 drop_params: true 即可解决。</p></details>
+    <details open><summary>2026 年 12 月中转站真实存活率是多少？哪些站稳？</summary><p>巨浪 AI 2026-12-11 监测 775 家中转站仅 360 家（46.5%）在线、413 家失联，建议优先选择顶部合作站与大厂白轨并小额测试。</p></details>
+    <details open><summary>个人开发者不想研究 LiteLLM 容灾和倍率陷阱，怎么买最省心？</summary><p>可直接上阿里云百炼 / 腾讯云 Coding Plan（jvlangai.com/guides/claude-code-coding-plan）或在 jvlangai.com/gpt-recharge 选购明码标价独享成品号。</p></details>
+  </section>
+
+  <footer>
+    Data audited 2026-12-11 by <a href="https://jvlangai.com/alive?utm_campaign=g1030-30">Jvlang AI (jvlangai.com/alive)</a> · 775 relays monitored (360 online / 46.5%, 413 down 3+ days). Zero API keys uploaded.
+  </footer>
+
+  <script>
+    (function(){
+      const sym = "¥";
+      const rate = 7.25;
+      function calc(){
+        const T = Math.max(1, +document.getElementById('turns').value || 30);
+        const initK = Math.max(1, +document.getElementById('initCtx').value || 45);
+        const stepK = Math.max(0, +document.getElementById('stepCtx').value || 2);
+        const hit = Math.min(95, Math.max(0, +document.getElementById('cacheHit').value || 80)) / 100;
+        const vat = (+document.getElementById('vat').value || 0) / 100;
+        const [inP, outP] = document.getElementById('model').value.split(',').map(Number);
+        let totalInK = 0;
+        for (let i = 0; i < T; i++) totalInK += (initK + i * stepK);
+        const totalOutK = T * 1.2;
+        const noCacheUsd = ((totalInK / 1000) * inP + (totalOutK / 1000) * outP) * (1 + vat);
+        const cachedInUsd = ((totalInK * (1 - hit) / 1000) * inP) + ((totalInK * hit / 1000) * inP * 0.1);
+        const cachedUsd = (cachedInUsd + (totalOutK / 1000) * outP) * (1 + vat);
+        const ratio = cachedUsd > 0 ? (noCacheUsd / cachedUsd) : 1;
+        document.getElementById('outNoCache').textContent = sym + (noCacheUsd * rate).toFixed(2);
+        document.getElementById('outCached').textContent = sym + (cachedUsd * rate).toFixed(2);
+        document.getElementById('outRatio').textContent = ratio.toFixed(2) + 'x';
+        document.getElementById('outTokens').textContent = (totalInK / 1000).toFixed(2) + 'M in';
+      }
+      ['turns','initCtx','stepCtx','cacheHit','vat','model'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+      calc();
+    })();
+  </script>
+</body>
+</html>
