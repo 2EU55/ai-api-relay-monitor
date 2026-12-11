@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#131c33"/>
+      <stop offset="100%" stop-color="#1c1427"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="44" y="40" width="290" height="38" rx="19" fill="url(#accent)"/>
+  <text x="189" y="65" fill="#ffffff" font-family="system-ui,-apple-system,'Microsoft YaHei',sans-serif" font-size="18" font-weight="700" text-anchor="middle">2026-12-11 突发实测 · 巨浪 AI</text>
+  <text x="1156" y="65" fill="#94a3b8" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="600" text-anchor="end">jvlangai.com/best/claude-api</text>
+
+  <text x="44" y="138" fill="#ffffff" font-family="system-ui,-apple-system,'Microsoft YaHei',sans-serif" font-size="40" font-weight="800">Claude Duet 开放 150+ 国却排除中欧</text>
+  <text x="44" y="190" fill="#fb923c" font-family="system-ui,-apple-system,'Microsoft YaHei',sans-serif" font-size="32" font-weight="700">12/14 关停 claude.ai/design · 241 家稳定中转站价差 5.5 倍</text>
+
+  <!-- 4 KPI Cards -->
+  <rect x="44" y="232" width="265" height="146" rx="14" fill="#16213e" stroke="#334155" stroke-width="1.5"/>
+  <text x="66" y="268" fill="#94a3b8" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="18">全网中转站存活率</text>
+  <text x="66" y="324" fill="#22c55e" font-family="system-ui,sans-serif" font-size="46" font-weight="800">46.5%</text>
+  <text x="66" y="358" fill="#cbd5e1" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="16">360/775 在线 · 413 家失联预警</text>
+
+  <rect x="328" y="232" width="265" height="146" rx="14" fill="#16213e" stroke="#334155" stroke-width="1.5"/>
+  <text x="350" y="268" fill="#94a3b8" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="18">Claude 稳定服务商</text>
+  <text x="350" y="324" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="46" font-weight="800">241 家</text>
+  <text x="350" y="358" fill="#cbd5e1" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="16">覆盖 16,838 条公开有效报价</text>
+
+  <rect x="612" y="232" width="265" height="146" rx="14" fill="#16213e" stroke="#f97316" stroke-width="1.5"/>
+  <text x="634" y="268" fill="#94a3b8" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="18">Sonnet/Opus 同站暗差</text>
+  <text x="634" y="324" fill="#fb923c" font-family="system-ui,sans-serif" font-size="46" font-weight="800">5.5x</text>
+  <text x="634" y="358" fill="#cbd5e1" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="16">123Api $2.4/$12 → 官Key $13.2/$66</text>
+
+  <rect x="896" y="232" width="260" height="146" rx="14" fill="#16213e" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="918" y="268" fill="#94a3b8" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="18">Opus 5 输出端价差</text>
+  <text x="918" y="324" fill="#f87171" font-family="system-ui,sans-serif" font-size="46" font-weight="800">10.8x</text>
+  <text x="918" y="358" fill="#cbd5e1" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="16">$4/$20（特价）vs $18/$216</text>
+
+  <!-- Timeline strip -->
+  <rect x="44" y="408" width="1112" height="132" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="72" y="446" fill="#e2e8f0" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="22" font-weight="700">关键时间线与防坑底线（EEA 欧盟 / UK / 瑞士 / 中国开发者必看）</text>
+  <text x="72" y="484" fill="#cbd5e1" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="19">• 12/10：Claude Duet 取消 waitlist 开放 150+ 国（Pro $20 / Max $100 / Ultra $200），EEA/UK/瑞士/中国被排除</text>
+  <text x="72" y="518" fill="#cbd5e1" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="19">• 12/14：claude.ai/design 独立站永久关停删档（仅剩 3 天）· Claude Code 自动压缩阈值降至 ~400K Token</text>
+
+  <text x="44" y="590" fill="#94a3b8" font-family="system-ui,'Microsoft YaHei',sans-serif" font-size="18">数据批次：2026-12-11 06:08 / 14:12 CST · 充值前核验今日在线绿灯：https://jvlangai.com/alive</text>
+</svg>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Anthropic Opens Claude Duet (Excluding EEA/UK/CH/CN) &amp; Shuts claude.ai/design Dec 14: 241-Relay Live Price Audit · Jvlang AI</title>
+  <meta name="description" content="On Dec 10, 2026 Anthropic opened Claude Duet across 150+ countries while excluding EEA/UK/Switzerland &amp; China, and set Dec 14 shutdown for claude.ai/design. Jvlang AI audited 775 relays: 46.5% online (360), 241 stable Claude relays with 5.5x–10.8x hidden tier spreads." />
+  <link rel="canonical" href="https://jvlangai.com/guides/anthropic-claude-duet-eu-cn-excluded-design-shutdown-api-audit" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-en.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-zh.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-eea.html" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/hot-claude-duet-1200x630.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Dec 11, 2026 Claude API Relay Uptime & Hidden Tier Spread Benchmark (775 Relays)",
+      "description": "Automated probe of 775 LLM API relays by Jvlang AI on Dec 11, 2026: 360 online (46.5%), 413 unreachable >=3 days, 241 stable Claude relays covering 16,838 live quotes with 5.5x intra-provider tier spreads.",
+      "url": "https://jvlangai.com/best/claude-api",
+      "dateModified": "2026-12-11",
+      "creator": { "@type": "Organization", "name": "Jvlang AI", "url": "https://jvlangai.com" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Why is Claude Duet unavailable in the EEA, UK, Switzerland, and China after Dec 10?", "acceptedAnswer": { "@type": "Answer", "text": "Anthropic lifted the waitlist across 150+ countries on Dec 10, 2026 but explicitly excluded the EEA, UK, Switzerland, and unsupported regions without a published rollout date. Developers in excluded regions should use stable Claude API endpoints with open-source coding agents." } },
+        { "@type": "Question", "name": "What happens to claude.ai/design data after December 14, 2026?", "acceptedAnswer": { "@type": "Answer", "text": "Standalone chats, comments, and public links on claude.ai/design will not auto-migrate into main Claude Artifacts and will be deleted after Dec 14. Export ZIP backups before the deadline." } },
+        { "@type": "Question", "name": "Why do Claude Sonnet 4.6 and Opus 4.6 prices vary by 5.5x inside the same relay?", "acceptedAnswer": { "@type": "Answer", "text": "Relays bundle mixed upstreams (third-party pools, Azure/AWS Bedrock, official API keys). On Dec 11, 123Api quoted Sonnet 4.6 from $2.4/$12 up to $13.2/$66 per 1M tokens—a 5.5x spread." } },
+        { "@type": "Question", "name": "How should developers adapt to Claude Code's 400K auto-compaction threshold?", "acceptedAnswer": { "@type": "Answer", "text": "Enable prompt caching and run dual-routing: keep core architecture on verified Claude endpoints and offload bulk scans/tests to DeepSeek V4 Pro off-peak ($0.66/$1.98 official; $0.44/$1.31 self-deployed relays) to save ~45%." } },
+        { "@type": "Question", "name": "How can I avoid dead LLM relays and sudden multiplier hikes?", "acceptedAnswer": { "@type": "Answer", "text": "Verify today's green uptime badge on jvlangai.com/alive before topping up (413 of 775 relays are currently offline >=3 days), check exact tier multipliers, and cap initial top-ups at $5–$10." } }
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 960px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1f2937; background: #f8fafc; }
+    nav { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; font-size: 0.9rem; }
+    nav a { background: #fff; border: 1px solid #cbd5e1; padding: 5px 12px; border-radius: 6px; text-decoration: none; color: #0f172a; }
+    nav a.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 28px; border-radius: 12px; margin-bottom: 20px; }
+    header h1 { margin: 0 0 12px; font-size: 1.5rem; }
+    .lead { background: #1e293b; border-left: 4px solid #f97316; padding: 14px 16px; border-radius: 6px; color: #f8fafc; margin: 0; }
+    .hero-img { width: 100%; height: auto; border-radius: 10px; margin: 16px 0 0; border: 1px solid #334155; }
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 18px; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.9rem; }
+    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; }
+    .cta-box { background: linear-gradient(135deg, #ea580c, #dc2626); color: #fff; padding: 22px; border-radius: 12px; }
+    .cta-box a { display: inline-block; margin: 8px 10px 0 0; padding: 10px 18px; background: #fff; color: #b91c1c; border-radius: 8px; font-weight: 700; text-decoration: none; }
+    .cta-box a.sub { background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.45); }
+    details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+    summary { font-weight: 600; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./eu-en.html">← Global Monitor</a>
+    <a href="./hot-claude-duet-zh.html">🇨🇳 中文版</a>
+    <a class="active" href="./hot-claude-duet-en.html">🌍 Global EN</a>
+    <a href="./hot-claude-duet-eea.html">🇪🇺 EEA Europe (EN/DE/FR)</a>
+  </nav>
+
+  <header>
+    <h1>Anthropic Opens Claude Duet (Excluding EEA/UK/CH/CN) &amp; Shuts claude.ai/design Dec 14: 241-Relay Live Price Audit</h1>
+    <p class="lead"><strong>TL;DR (Dec 11, 2026):</strong> Claude Duet opened to 150+ countries on Dec 10 while excluding EEA/UK/CH/CN, and claude.ai/design shuts down Dec 14. Jvlang AI's 775-relay audit shows only 46.5% online (360) and 5.5x–10.8x Claude tier spreads—verify today's green uptime before topping up.</p>
+    <img class="hero-img" src="./assets/hot-claude-duet-1200x630.svg" width="1200" height="630" alt="Dec 11 2026 Anthropic Claude Duet exclusion and 241 stable Claude API relay benchmark" />
+  </header>
+
+  <section>
+    <h2>1. Dec 11, 2026 Live Pricing &amp; Survival Benchmark (USD / 1M Tokens)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Model / Track</th>
+          <th>Policy &amp; Timeline</th>
+          <th>Verified Coverage</th>
+          <th>Observed USD Price Range (In / Out)</th>
+          <th>Hidden Spread &amp; Risk Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Claude Sonnet 4.6</strong></td>
+          <td>Dec 10 Duet excludes EEA/UK/CH/CN; Claude Code compaction at ~400K</td>
+          <td>312 relays / 1,895 quotes / 980 groups</td>
+          <td>$2.40/$12.00 (123Api 3rd-party) to $16.00/$80.00 (128api)</td>
+          <td><strong>5.5x intra-provider spread</strong> on 123Api ($2.4/$12 to official-key $13.2/$66)</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Opus 4.6</strong></td>
+          <td>Stricter anti-abuse scoring after Dec 7 global outage</td>
+          <td>307 relays / 2,069 quotes / 970 groups</td>
+          <td>$4.00/$20.00 to $22.00/$110.00</td>
+          <td><strong>5.5x spread</strong> across third-party, Azure, AWS Bedrock &amp; official key tiers</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Opus 5</strong></td>
+          <td>Updated cryptography safety guardrails (Dec 2026)</td>
+          <td>293 relays / 1,690 quotes / 942 groups</td>
+          <td>$4.00/$20.00 (147 AI promo) to $18.00/$216.00 (128api)</td>
+          <td><strong>10.8x output spread</strong>; verify tier before routing long sessions</td>
+        </tr>
+        <tr>
+          <td><strong>DeepSeek V4 Pro (Fallback)</strong></td>
+          <td>Official UTC 50% off-peak ($0.66/$1.98 vs peak $1.32/$3.96)</td>
+          <td>183 relays / 563 quotes / 213 groups</td>
+          <td>$0.44/$1.31 (4Z Self-Deployed-1) to $7.20/$21.60 (147 AI)</td>
+          <td>3.67x spread inside 4Z; ideal secondary route cutting agent bills ~45%</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. Four Actionable Steps Before Dec 14</h2>
+    <ol>
+      <li><strong>Export all projects and chats from claude.ai/design as ZIP archives before December 14, 2026.</strong> Standalone comments, chats, and public share links will be permanently deleted upon shutdown.</li>
+      <li><strong>Developers in the EEA, UK, Switzerland, or China should bypass risky web proxies and switch to API-driven agents (Claude Code, Cline, OpenCode).</strong> Shared residential proxies trigger automated environment bans on consumer plans.</li>
+      <li><strong>Verify 30-day uptime and exact group multipliers before topping up any third-party Claude relay.</strong> Only 360 of 775 relays (46.5%) are online today; cap test deposits at $5–$10.</li>
+      <li><strong>Pair verified Claude Sonnet/Opus routes with DeepSeek V4 Pro off-peak fallback under Claude Code's 400K compaction rule.</strong> Keep high-stakes refactors on Claude and offload bulk repo scans to DeepSeek.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. Five Exclusive Findings from Jvlang AI's Dec 11 Automated Probe</h2>
+    <ul>
+      <li><strong>Sub-50% Ecosystem Survival:</strong> 360 online (46.5%) out of 775 monitored relays; 413 flagged unreachable &ge;3 days; 2 newly offline this week.</li>
+      <li><strong>241 Stable Claude Relays (16,838 Quotes):</strong> Top coverage includes KFC V50 API (854 Claude quotes from $0.2/$1), RouteEasy (626 quotes from $0.08/$0.4), Xiaoma API (525), PomoAi (511), and SVIP (381, already listing claude-opus-5-5).</li>
+      <li><strong>Exact 5.5x Intra-Provider Ladder:</strong> 123Api lists 5 Sonnet 4.6 tiers: Claude-kiro ($2.4/$12), default ($3/$15), az-Claude ($5.4/$27), aws-Claude ($10.5/$52.5), and official-key ($13.2/$66).</li>
+      <li><strong>10.8x Output Variance on Claude Opus 5:</strong> 147 AI promo tier quotes $4/$20 while 128api's Dec 11 14:12 batch quotes $18/$216.</li>
+      <li><strong>Daily Drift Warning:</strong> Because relays go dark or alter multipliers daily, verify live green status at <a href="https://jvlangai.com/alive?utm_source=gh_pages&utm_medium=hot_en&utm_campaign=claude-duet-dec10">jvlangai.com/alive</a> right before funding.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Buyer FAQ</h2>
+    <details open><summary>Why are EEA, UK, Switzerland, and China excluded from Claude Duet?</summary><p>Anthropic excluded these regions during the Dec 10 waitlist removal due to regional compliance and support policies, with no published EU release date yet.</p></details>
+    <details><summary>Will my claude.ai/design links survive after Dec 14?</summary><p>No. Standalone chats, comments, and public links will be deleted after Dec 14 unless exported or migrated.</p></details>
+    <details><summary>Why is there a 5.5x price spread for Claude Sonnet 4.6 on a single relay?</summary><p>Relays separate cheaper third-party pools from Azure/AWS Bedrock and official direct API key tiers.</p></details>
+    <details><summary>How do I cut Claude Code costs after the 400K compaction update?</summary><p>Use prompt caching, manual compaction, and dual-route non-critical tasks to DeepSeek V4 Pro off-peak ($0.66/$1.98 official).</p></details>
+    <details><summary>Where can I verify live green Claude relays without signing up?</summary><p>Use Jvlang AI's free live directory at jvlangai.com/best/claude-api (241 stable relays) and /alive (775 relays).</p></details>
+  </section>
+
+  <div class="cta-box">
+    <h2 style="color:#fff;margin-top:0;">Verify 241 Stable Claude API Relays &amp; Live Green Uptime Now</h2>
+    <a href="https://jvlangai.com/best/claude-api?utm_source=gh_pages&utm_medium=hot_en&utm_campaign=claude-duet-dec10">241 Stable Claude Relays ↗</a>
+    <a class="sub" href="https://jvlangai.com/models/claude-sonnet-4-6?utm_source=gh_pages&utm_medium=hot_en&utm_campaign=claude-duet-dec10">Sonnet 4.6 (312 Relays)</a>
+    <a class="sub" href="https://jvlangai.com/alive?utm_source=gh_pages&utm_medium=hot_en&utm_campaign=claude-duet-dec10">775-Relay Uptime Monitor</a>
+    <a class="sub" href="https://jvlangai.com/gpt-recharge?utm_source=gh_pages&utm_medium=hot_en&utm_campaign=claude-duet-dec10">Direct Accounts &amp; Credits</a>
+  </div>
+</body>
+</html>

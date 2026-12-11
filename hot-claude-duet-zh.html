@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Anthropic 开放 Claude Duet 却排除中欧、12/14 关停 design 独立站：241 家稳定 Claude 中转站真实价差实测 · 巨浪 AI</title>
+  <meta name="description" content="2026年12月10日 Anthropic 开放 Claude Duet 却排除中国与 EEA/UK/瑞士，12月14日关停 claude.ai/design 删档。巨浪 AI 实测 775 家中转站仅 360 家在线（46.5%），241 家稳定 Claude 站同站价差 5.5 倍，Opus 5 达 10.8 倍。" />
+  <link rel="canonical" href="https://jvlangai.com/guides/anthropic-claude-duet-eu-cn-excluded-design-shutdown-api-audit" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-eea.html" />
+  <meta property="og:title" content="Claude Duet 开放 150+ 国却排除中欧 & 12/14 关停 design：241 家 Claude 中转站实测价差 5.5 倍" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/hot-claude-duet-1200x630.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "2026-12-11 Anthropic Claude API 中转站存活与分组价差实测（775家巡检）",
+      "description": "巨浪 AI 2026-12-11 06:08/14:12 批次实测 775 家中转站仅 360 家在线（46.5%），241 家稳定 Claude 站共 16,838 条报价，Sonnet 4.6 / Opus 4.6 同站价差 5.5 倍，Opus 5 输出差 10.8 倍。",
+      "url": "https://jvlangai.com/best/claude-api",
+      "dateModified": "2026-12-11",
+      "creator": { "@type": "Organization", "name": "巨浪 AI (Jvlang AI)", "url": "https://jvlangai.com" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "contentUrl": "https://2eu55.github.io/ai-api-relay-monitor/assets/hot-claude-duet-1200x630.svg",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "2026年12月10日 Anthropic 开放 Claude Duet 后，中国和欧盟（EEA/UK/瑞士）用户为什么用不了？", "acceptedAnswer": { "@type": "Answer", "text": "Anthropic 取消 waitlist 向 150+ 国开放 Claude Duet，但明确排除 EEA、英国、瑞士与中国大陆且未公布欧洲时间表，建议改用稳定 Claude API 配合开源 Agent 替代。" } },
+        { "@type": "Question", "name": "12月14日 claude.ai/design 关停后，历史对话和公开分享链接会丢失吗？", "acceptedAnswer": { "@type": "Answer", "text": "会。旧站对话、评论和公开链接不会自动迁移进主站 Artifacts，必须在 12 月 14 日前使用官方迁移工具或导出 ZIP 备份。" } },
+        { "@type": "Question", "name": "为什么同一家中转站的 Claude Sonnet 4.6 / Opus 4.6 价差能达到 5.5 倍？", "acceptedAnswer": { "@type": "Answer", "text": "中转站上游混杂第三方号池（如 kiro）、Azure/AWS Bedrock 与官方直连 Key。123Api 实测 Sonnet 4.6 从 $2.4/$12 到官 Key $13.2/$66 差 5.5 倍。" } },
+        { "@type": "Question", "name": "Claude Code 自动压缩阈值降到 400K 后如何省钱防降智？", "acceptedAnswer": { "@type": "Answer", "text": "核心重构走 241 家稳定 Claude 站并开启缓存，大文件扫描与单测分流至 DeepSeek V4 Pro 闲时（官方 $0.66/$1.98，4Z 自部署低至 $0.4356/$1.3068），可省 45%。" } },
+        { "@type": "Question", "name": "如何避免充错跑路中转站或触发 Claude 封号？", "acceptedAnswer": { "@type": "Answer", "text": "充值前先在 jvlangai.com/alive 核验今日在线绿灯（避开 413 家连续失联预警站），首充严控 10~30 元，或直接走 /gpt-recharge 现货原生号。" } }
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; max-width: 960px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1f2937; background: #f8fafc; }
+    nav { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; font-size: 0.9rem; }
+    nav a { background: #fff; border: 1px solid #cbd5e1; padding: 5px 12px; border-radius: 6px; text-decoration: none; color: #0f172a; }
+    nav a.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 28px; border-radius: 12px; margin-bottom: 20px; }
+    header h1 { margin: 0 0 12px; font-size: 1.55rem; line-height: 1.35; }
+    .lead { background: #1e293b; border-left: 4px solid #f97316; padding: 14px 16px; border-radius: 6px; color: #f8fafc; margin: 0; }
+    .hero-img { width: 100%; height: auto; border-radius: 10px; margin: 16px 0 0; border: 1px solid #334155; }
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 18px; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.9rem; }
+    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; }
+    .cta-box { background: linear-gradient(135deg, #ea580c, #dc2626); color: #fff; padding: 22px; border-radius: 12px; }
+    .cta-box a { display: inline-block; margin: 8px 10px 0 0; padding: 10px 18px; background: #fff; color: #b91c1c; border-radius: 8px; font-weight: 700; text-decoration: none; }
+    .cta-box a.sub { background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.45); }
+    details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+    summary { font-weight: 600; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./">← 返回监控总榜</a>
+    <a class="active" href="./hot-claude-duet-zh.html">🇨🇳 中文开发者版</a>
+    <a href="./hot-claude-duet-en.html">🌍 Global EN</a>
+    <a href="./hot-claude-duet-eea.html">🇪🇺 EEA Europe (EN/DE/FR)</a>
+  </nav>
+
+  <header>
+    <h1>Anthropic 全面开放 Claude Duet 却排除中欧、12月14日关停 claude.ai/design：241 家稳定 Claude 中转站真实价差实测</h1>
+    <p class="lead"><strong>核心结论：</strong>12月10日 Claude Duet 开放150+国却排除中欧，14日将关停 design 独立站；巨浪 AI 实测 241 家稳定 Claude 站同站价差 5.5 倍，充值前须核验绿灯。</p>
+    <img class="hero-img" src="./assets/hot-claude-duet-1200x630.svg" width="1200" height="630" alt="Anthropic Claude Duet 排除中欧与 241 家稳定 Claude 中转站实测价差" />
+  </header>
+
+  <section>
+    <h2>一、2026-12-11 Anthropic 异动波及与 241 家稳定中转站实测对比表</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>模型 / 渠道定位</th>
+          <th>最新政策与时间线</th>
+          <th>本站今日实测规模</th>
+          <th>站内美元标价区间（每百万 Token）</th>
+          <th>同站暗差与避坑提示</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Claude Sonnet 4.6</strong></td>
+          <td>12/10 Duet 排除中欧；Claude Code 压缩阈值降至 400K</td>
+          <td>312 家 / 1,895 条 / 980 分组</td>
+          <td>$2.4/$12（123Api 第三方组）~ $16/$80（128api）</td>
+          <td>123Api 同站 5 档（$2.4/$12 ~ 官Key $13.2/$66）价差 <strong>5.5 倍</strong></td>
+        </tr>
+        <tr>
+          <td><strong>Claude Opus 4.6</strong></td>
+          <td>12/7 大宕机后风控加码，共享号池封号高发</td>
+          <td>307 家 / 2,069 条 / 970 分组</td>
+          <td>$4/$20（123Api 第三方组）~ $22/$110（官Key组）</td>
+          <td>同站 5 档暗差同样 <strong>5.5 倍</strong>，切勿默认组盲跑</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Opus 5</strong></td>
+          <td>12 月新增密码学安全护栏</td>
+          <td>293 家 / 1,690 条 / 942 分组</td>
+          <td>$4/$20（147 AI cc特价）~ $18/$216（128api）</td>
+          <td>输出端最高/最低标价相差 <strong>10.8 倍</strong></td>
+        </tr>
+        <tr>
+          <td><strong>DeepSeek V4 Pro（双路由备胎）</strong></td>
+          <td>官方 UTC 峰谷 5 折（闲时 $0.66/$1.98）</td>
+          <td>183 家 / 563 条 / 213 分组</td>
+          <td>$0.4356/$1.3068（4Z 自部署）~ $7.2/$21.6（147 AI）</td>
+          <td>4Z 同站 4 档差 3.67 倍；用于承接非核心批量任务省 45%</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>二、72 小时实操避坑 4 步法</h2>
+    <ol>
+      <li><strong>第一步：在 2026 年 12 月 14 日前立即登录 claude.ai/design 完成项目迁移或 ZIP 导出，避免独立站关停后历史对话、评论与公开链接被永久删除。</strong> 旧站内容不会自动全量迁移至主站 Artifacts。</li>
+      <li><strong>第二步：中国大陆与 EEA/UK/瑞士开发者若无法使用 12 月 10 日开放的 Claude Duet，应改用「稳定 API + 开源代理」替代网页端原生订阅。</strong> 高危共享节点强登网页端极易触发环境打分封号。</li>
+      <li><strong>第三步：接入第三方 Claude 中转站前，必须先核验 30 天在线绿灯并逐项核对「同站分组倍率」，绝不能按默认分组直接跑 Claude Code。</strong> 首充严控 10~30 元人民币随用随充。</li>
+      <li><strong>第四步：针对 Claude Code 自动上下文压缩阈值降至 ~400K Token，配置「Claude 主力 + DeepSeek V4 Pro 闲时兜底」双路由并定期 `/compact`。</strong> 实测可压低 45% 月度编码账单。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>三、巨浪 AI 2026-12-11 自动化探测库 5 个独家细节</h2>
+    <ul>
+      <li><strong>全网存活率跌破五成：</strong>今日 06:08 / 14:12 批次巡检 775 家中转站，仅 360 家在线（46.5%），413 家连续 ≥3 天失联预警，本周新增失联 2 家（清风阁API、LinkAPI）。</li>
+      <li><strong>241 家稳定 Claude 站头部供给：</strong>KFC V50 API 覆盖 854 条 Claude 报价（最低 $0.2/$1），RouteEasy 626 条（$0.08/$0.4），小马API 525 条，PomoAi 511 条，SVIP中转 381 条（已挂 claude-opus-5-5）。</li>
+      <li><strong>123Api 同站 5 档精确暗差 5.5 倍：</strong>Sonnet 4.6 依次为 Claude-kiro $2.4/$12、default $3/$15、az-Claude $5.4/$27、aws-Claude $10.5/$52.5、Claude-官key $13.2/$66。</li>
+      <li><strong>Opus 5 跨站输出端差价 10.8 倍：</strong>147 AI `cc特价` 为 $4/$20，128api 今日 14:12 批次 `Claude通道` 达 $18/$216。</li>
+      <li><strong>每日动态漂移提醒：</strong>由于每日均有站点失联或临时调整分组倍率，充值前务必在 <a href="https://jvlangai.com/alive?utm_source=gh_pages&utm_medium=hot_zh&utm_campaign=claude-duet-dec10">jvlangai.com/alive</a> 核验当日绿灯。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>四、真买家高频问答（FAQ）</h2>
+    <details open><summary>1. 12/10 开放 Claude Duet 后，中国和欧盟（EEA/UK/瑞士）为什么用不了？</summary><p>Anthropic 明确将 EEA、英国、瑞士与中国大陆排除在首发名单外且未公布欧洲上线时间表，建议改用稳定 API 接入编程工具。</p></details>
+    <details><summary>2. 12/14 claude.ai/design 关停后，历史对话和公开外链会删吗？</summary><p>会。独立站旧对话、评论和公开外链不会自动迁移，务必在 12 月 14 日前导出 ZIP。</p></details>
+    <details><summary>3. 为什么同一家中转站的 Claude Sonnet 4.6 价格能相差 5.5 倍？</summary><p>上游混杂了第三方号池、Azure/AWS Bedrock 与官方直连 Key，稳定性与成本完全不同。</p></details>
+    <details><summary>4. Claude Code 上下文压缩阈值降到 400K 后怎么省钱？</summary><p>核心逻辑走稳定 Claude 通道并启用缓存，批量扫描和单测切 DeepSeek V4 Pro 闲时或低倍率自部署组。</p></details>
+    <details><summary>5. 不想折腾中转倍率或担心封号，有什么省心替代？</summary><p>可先在 241 家稳定站小额压测，或直接通过巨浪号店 /gpt-recharge 选购免海外卡风控的现货原生号。</p></details>
+  </section>
+
+  <div class="cta-box">
+    <h2 style="color:#fff;margin-top:0;">立即核验 241 家稳定 Claude 中转站今日在线绿灯与分组报价</h2>
+    <a href="https://jvlangai.com/best/claude-api?utm_source=gh_pages&utm_medium=hot_zh&utm_campaign=claude-duet-dec10">查看 241 家 Claude 稳定专区 ↗</a>
+    <a class="sub" href="https://jvlangai.com/models/claude-sonnet-4-6?utm_source=gh_pages&utm_medium=hot_zh&utm_campaign=claude-duet-dec10">Sonnet 4.6 312家比价</a>
+    <a class="sub" href="https://jvlangai.com/alive?utm_source=gh_pages&utm_medium=hot_zh&utm_campaign=claude-duet-dec10">775家防跑路存活榜</a>
+    <a class="sub" href="https://jvlangai.com/gpt-recharge?utm_source=gh_pages&utm_medium=hot_zh&utm_campaign=claude-duet-dec10">原生号/额度直购 (/gpt-recharge)</a>
+  </div>
+</body>
+</html>

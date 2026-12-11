@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Claude Duet Blocked in EU/EEA, UK &amp; Switzerland (Dec 10) | EU/DE/FR GDPR API Pricing Audit (EUR/USD) · Jvlang AI</title>
+  <meta name="description" content="EEA/EU/DE/FR Guide: Anthropic excluded EEA, UK &amp; Switzerland from Claude Duet on Dec 10, 2026 and closes claude.ai/design Dec 14. Compare 241 live Claude API relays in EUR/USD, Frankfurt eu-central-1 GDPR routing, and 5.5x hidden spreads." />
+  <link rel="canonical" href="https://jvlangai.com/guides/anthropic-claude-duet-eu-cn-excluded-design-shutdown-api-audit" />
+  <link rel="alternate" hreflang="en-IE" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-eea.html" />
+  <link rel="alternate" hreflang="de-DE" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-eea.html" />
+  <link rel="alternate" hreflang="fr-FR" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-eea.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-duet-zh.html" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/hot-claude-duet-1200x630.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "EEA / EU / DE / FR Claude API Pricing & GDPR Relay Survival Audit (Dec 11, 2026)",
+      "description": "European developer benchmark after Anthropic excluded EEA, UK, and Switzerland from Claude Duet (Dec 10, 2026). 775 relays probed: 360 online (46.5%), 241 stable Claude relays, EUR/USD comparison and AWS Frankfurt / Azure Sweden GDPR routes.",
+      "url": "https://jvlangai.com/best/claude-api",
+      "dateModified": "2026-12-11",
+      "spatialCoverage": "European Economic Area (EEA), Germany, France, UK, Switzerland",
+      "creator": { "@type": "Organization", "name": "Jvlang AI", "url": "https://jvlangai.com" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Warum ist Claude Duet in Deutschland / der EU (EEA), UK und der Schweiz nicht verfügbar?", "acceptedAnswer": { "@type": "Answer", "text": "Anthropic hat Claude Duet am 10. Dezember 2026 in über 150 Ländern geöffnet, den EWR (EEA), Großbritannien und die Schweiz jedoch wegen regulatorischer Prüfungen ohne Starttermin ausgeschlossen. EU-Teams nutzen stattdessen DSGVO-konforme Claude-API-Routen (AWS Frankfurt / Azure Schweden) oder geprüfte API-Relays." } },
+        { "@type": "Question", "name": "Pourquoi Claude Duet est-il bloqué en France et dans l'UE / EEE ?", "acceptedAnswer": { "@type": "Answer", "text": "Lors du lancement mondial du 10 décembre 2026, Anthropic a exclu l'EEE, le Royaume-Uni et la Suisse sans calendrier précis. Les développeurs européens peuvent utiliser Claude Code ou OpenCode via l'API Claude (Bedrock Francfort ou 241 relais vérifiés)." } },
+        { "@type": "Question", "name": "How much does Claude Sonnet 4.6 cost in EUR vs USD across relays on Dec 11, 2026?", "acceptedAnswer": { "@type": "Answer", "text": "At ~€0.93/USD, verified relays quote Claude Sonnet 4.6 from €2.23/€11.16 ($2.4/$12) on third-party pools up to €12.28/€61.38 ($13.2/$66) on official-key tiers—a 5.5x spread inside the same provider." } },
+        { "@type": "Question", "name": "Can EU teams stay GDPR-compliant when replacing Claude Duet with API agents?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Route sensitive production payloads through AWS Bedrock eu-central-1 (Frankfurt, ~18–35 ms EU latency) or Azure EU endpoints with zero-data-retention (ZDR), and reserve third-party relays strictly for non-PII dev/test workloads." } },
+        { "@type": "Question", "name": "What must EU users back up before claude.ai/design closes on Dec 14?", "acceptedAnswer": { "@type": "Answer", "text": "Export ZIP backups of all projects before Dec 14, 2026; standalone chats, comments, and public links will be deleted permanently." } }
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 980px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1f2937; background: #f8fafc; }
+    nav { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; font-size: 0.9rem; }
+    nav a { background: #fff; border: 1px solid #cbd5e1; padding: 5px 12px; border-radius: 6px; text-decoration: none; color: #0f172a; }
+    nav a.active { background: #047857; color: #fff; border-color: #047857; }
+    header { background: linear-gradient(135deg, #064e3b, #0f172a); color: #fff; padding: 28px; border-radius: 12px; margin-bottom: 20px; }
+    header h1 { margin: 0 0 12px; font-size: 1.48rem; }
+    .lead { background: rgba(15,23,42,0.75); border-left: 4px solid #34d399; padding: 14px 16px; border-radius: 6px; color: #ecfdf5; margin: 0; }
+    .tri { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 14px; }
+    .tri div { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 8px; padding: 12px; font-size: 0.9rem; }
+    .hero-img { width: 100%; height: auto; border-radius: 10px; margin: 16px 0 0; border: 1px solid #334155; }
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 18px; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: #064e3b; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.88rem; }
+    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { background: #ecfdf5; color: #065f46; }
+    .cta-box { background: linear-gradient(135deg, #047857, #0f766e); color: #fff; padding: 22px; border-radius: 12px; }
+    .cta-box a { display: inline-block; margin: 8px 10px 0 0; padding: 10px 18px; background: #fff; color: #065f46; border-radius: 8px; font-weight: 700; text-decoration: none; }
+    .cta-box a.sub { background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.45); }
+    details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+    summary { font-weight: 600; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./eu-en.html">← EEA Hub</a>
+    <a href="./hot-claude-duet-zh.html">🇨🇳 中文版</a>
+    <a href="./hot-claude-duet-en.html">🌍 Global EN</a>
+    <a class="active" href="./hot-claude-duet-eea.html">🇪🇺 EEA Europe (EN/DE/FR)</a>
+  </nav>
+
+  <header>
+    <h1>🇪🇺 Claude Duet Excluded in EEA, UK &amp; Switzerland (Dec 10) — EU/DE/FR GDPR API Workaround &amp; EUR/USD Audit</h1>
+    <p class="lead"><strong>EEA Conclusion (Dec 11, 2026):</strong> Anthropic launched Claude Duet across 150+ countries on Dec 10 but excluded the EEA, UK &amp; Switzerland, while closing claude.ai/design Dec 14. Jvlang AI's 775-relay audit finds 46.5% online (360) and 5.5x Claude price spreads—verify live green uptime before funding.</p>
+    <div class="tri">
+      <div><strong>🇬🇧 EN (EEA/UK):</strong> Skip risky consumer VPNs; pair AWS Frankfurt (GDPR ZDR) with verified Claude API relays &amp; DeepSeek V4 off-peak fallback.</div>
+      <div><strong>🇩🇪 DE (Deutschland/DACH):</strong> Claude Duet im EWR/DE/CH gesperrt &amp; claude.ai/design endet am 14.12. 241 geprüfte Claude-Relays im EUR/USD-Vergleich (bis 5,5x Preisunterschied).</div>
+      <div><strong>🇫🇷 FR (France/UE):</strong> Claude Duet indisponible dans l'EEE/France &amp; fermeture de claude.ai/design le 14 déc. Audit de 775 relais (46,5 % en ligne) et alternatives RGPD Francfort.</div>
+    </div>
+    <img class="hero-img" src="./assets/hot-claude-duet-1200x630.svg" width="1200" height="630" alt="EEA Europe Claude Duet exclusion and EUR USD API relay audit" />
+  </header>
+
+  <section>
+    <h2>1. EUR vs USD Live Comparison for European Teams (Dec 11, 2026 · ~€0.93/USD)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Model / EU Compliance Route</th>
+          <th>USD Range (In / Out per 1M)</th>
+          <th>EUR Approx. (In / Out per 1M)</th>
+          <th>EU Latency &amp; GDPR Posture</th>
+          <th>Audit Spread &amp; Risk</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Claude Sonnet 4.6 (312 relays)</strong></td>
+          <td>$2.40/$12.00 – $13.20/$66.00 (123Api)</td>
+          <td>€2.23/€11.16 – €12.28/€61.38</td>
+          <td>AWS <code>eu-central-1</code> (Frankfurt ~20 ms) for PII; relays for non-PII dev</td>
+          <td><strong>5.5x intra-provider spread</strong> across 980 pricing groups</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Opus 4.6 (307 relays)</strong></td>
+          <td>$4.00/$20.00 – $22.00/$110.00</td>
+          <td>€3.72/€18.60 – €20.46/€102.30</td>
+          <td>Prefer Bedrock Frankfurt / Azure Sweden Central for DPA &amp; ZDR</td>
+          <td><strong>5.5x spread</strong>; 12/7 outage raised anti-abuse scoring</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Opus 5 (293 relays)</strong></td>
+          <td>$4.00/$20.00 – $18.00/$216.00 (128api)</td>
+          <td>€3.72/€18.60 – €16.74/€200.88</td>
+          <td>High-cost reasoning; enforce 400K Claude Code compaction discipline</td>
+          <td><strong>10.8x output spread</strong> across 1,690 quotes</td>
+        </tr>
+        <tr>
+          <td><strong>DeepSeek V4 Pro Off-Peak Fallback</strong></td>
+          <td>$0.66/$1.98 official ($0.44/$1.31 relay)</td>
+          <td>€0.61/€1.84 (€0.41/€1.22 relay)</td>
+          <td>EU morning/evening overlaps UTC off-peak (outside 01–04 &amp; 06–10 UTC)</td>
+          <td>Cuts non-PII CI/test generation bills by ~45%</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. Action Plan for EU / DE / FR Engineering Teams (72-Hour Checklist)</h2>
+    <ol>
+      <li><strong>Export claude.ai/design workspaces before December 14, 2026 (14.12. / 14 déc.).</strong> Standalone chats, comments, and shared links will be permanently wiped after shutdown.</li>
+      <li><strong>Replace the blocked Claude Duet web agent with API-first workflows (Claude Code, Cline, OpenCode) routed via GDPR-safe EU endpoints.</strong> Using shared VPNs on consumer Pro (€18.60) / Max (€93) / Ultra (€186) seats risks instant account suspension.</li>
+      <li><strong>Split traffic by data sensitivity: PII/production to AWS Frankfurt (eu-central-1), non-PII prototyping to verified relays.</strong> Check today's green uptime badge on jvlangai.com/alive first—413 of 775 relays are currently offline &ge;3 days.</li>
+      <li><strong>Exploit UTC off-peak windows in CET/CEST for DeepSeek V4 Pro batch tasks.</strong> European afternoons (after 11:00 CET) and weekends run at 50% off-peak rates ($0.66/$1.98).</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. Five Exclusive Probe Details (Dec 11, 2026 Batch)</h2>
+    <ul>
+      <li><strong>775 Relays Audited:</strong> 360 online (46.5%), 413 unreachable &ge;3 consecutive days, 2 newly offline this week.</li>
+      <li><strong>241 Stable Claude Relays (16,838 Quotes):</strong> KFC V50 (854 quotes), RouteEasy (626), Xiaoma (525), PomoAi (511), SVIP (381, listing claude-opus-5-5).</li>
+      <li><strong>5.5x Single-Relay Spread:</strong> 123Api quotes Sonnet 4.6 from €2.23/€11.16 ($2.4/$12) up to €12.28/€61.38 ($13.2/$66) depending on upstream pool vs official key.</li>
+      <li><strong>10.8x Output Spread on Opus 5:</strong> 147 AI promo tier ($4/$20) vs 128api ($18/$216).</li>
+      <li><strong>Live Verification Hook:</strong> Because relays alter multipliers or vanish daily, verify live green status at <a href="https://jvlangai.com/alive?utm_source=gh_pages&utm_medium=hot_eea&utm_campaign=claude-duet-dec10-eea">jvlangai.com/alive</a> before every top-up.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. EEA / DE / FR FAQ</h2>
+    <details open><summary>Warum ist Claude Duet in Deutschland / EWR / Schweiz gesperrt?</summary><p>Anthropic hat den EWR, UK und die Schweiz beim weltweiten Start am 10.12.2026 ohne Zeitplan ausgeschlossen. API-Agenten über AWS Frankfurt oder geprüfte Relays sind sofort nutzbar.</p></details>
+    <details><summary>Pourquoi Claude Duet n'est-il pas disponible en France ?</summary><p>Anthropic a exclu l'EEE, le Royaume-Uni et la Suisse le 10 décembre 2026 pour raisons réglementaires. L'API Claude reste accessible via Bedrock Francfort ou 241 relais vérifiés.</p></details>
+    <details><summary>What is the EUR price range for Claude Sonnet 4.6 relays today?</summary><p>From ~€2.23/€11.16 (third-party tier) up to ~€12.28/€61.38 (official key tier) per 1M tokens—always verify the exact tier multiplier.</p></details>
+    <details><summary>How do EU teams handle GDPR with third-party relays?</summary><p>Never send EU personal data (PII) through unverified relays; keep PII on AWS Bedrock Frankfurt / Azure Sweden Central with DPA/ZDR and use relays only for synthetic or open-source coding tasks.</p></details>
+    <details><summary>Will claude.ai/design public links break on Dec 14?</summary><p>Yes. Export ZIP backups before Dec 14, 2026.</p></details>
+  </section>
+
+  <div class="cta-box">
+    <h2 style="color:#fff;margin-top:0;">Verify 241 Live Claude Relays &amp; Daily Uptime Green Lights</h2>
+    <a href="https://jvlangai.com/best/claude-api?utm_source=gh_pages&utm_medium=hot_eea&utm_campaign=claude-duet-dec10-eea">241 Stable Claude Relays (Live) ↗</a>
+    <a class="sub" href="https://jvlangai.com/models/claude-sonnet-4-6?utm_source=gh_pages&utm_medium=hot_eea&utm_campaign=claude-duet-dec10-eea">Sonnet 4.6 Price Table</a>
+    <a class="sub" href="https://jvlangai.com/alive?utm_source=gh_pages&utm_medium=hot_eea&utm_campaign=claude-duet-dec10-eea">775-Relay Uptime Monitor</a>
+    <a class="sub" href="https://jvlangai.com/gpt-recharge?utm_source=gh_pages&utm_medium=hot_eea&utm_campaign=claude-duet-dec10-eea">Direct Accounts &amp; Credits</a>
+  </div>
+</body>
+</html>
