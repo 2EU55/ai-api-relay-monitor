@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>OpenRouter State of AI 2026 (EEA / EU Edition · EN/DE/FR): 79% Agent Tokens, 5.5% Fee + EU VAT &amp; GDPR Routing Audit | Jvlang AI</title>
+  <meta name="description" content="EEA / EU Developer Benchmark (EN/DE/FR): OpenRouter State of AI 2026 (3.13Q tokens) shows 79% agent share &amp; 8x–28x cache-miss penalty. Compare EUR/USD costs (5.5% fee + EU VAT), GDPR eu-central-1 / eu-north-1 latency, and 360/775 live relays." />
+  <link rel="canonical" href="https://jvlangai.com/guides/openrouter-state-of-ai-2026-agent-79pct-token-caching-relay-audit" />
+  <link rel="alternate" hreflang="en-EU" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-eea.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-eea.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-en.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-zh.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="EEA / EU Audit (EN/DE/FR): OpenRouter 79% Agent Tokens, 5.5% Fee + VAT &amp; GDPR Routing" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/hot-openrouter-agent-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "OpenRouter State of AI 2026 (EEA / EU Edition · EN/DE/FR): 79% Agent Tokens, 5.5% Fee + EU VAT & GDPR Routing Audit",
+      "datePublished": "2026-12-11T09:52:00Z",
+      "dateModified": "2026-12-11T09:52:00Z",
+      "inLanguage": ["en", "de", "fr"],
+      "author": { "@type": "Organization", "name": "Jvlang AI", "url": "https://jvlangai.com" },
+      "image": { "@type": "ImageObject", "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/hot-openrouter-agent-2026-1200x630.svg", "width": 1200, "height": 630 }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"Why do EEA/EU teams pay more on OpenRouter than US headline rates?","acceptedAnswer":{"@type":"Answer","text":"OpenRouter adds a 5.5% credit fee (8% Business) on top of USD pass-through pricing, and EU buyers without reverse-charge VAT IDs face 19%–21% local VAT plus FX spread, making GDPR-native EU endpoints or dual-routing critical."}},
+        {"@type":"Question","name":"Warum steigen KI-Agent-Kosten in Europa (DE/AT/CH) bei fehlendem Prompt Caching um das 8- bis 28-Fache?","acceptedAnswer":{"@type":"Answer","text":"Laut OpenRouter State of AI 2026 verbrauchen Agenten 79% aller Tokens (86.200 Tokens pro Anfrage, 91% Cache-Reads). Ohne echtes Cache-Pass-Through explodieren die EUR-Kosten pro Sitzung."}},
+        {"@type":"Question","name":"Comment concilier conformité RGPD (France/UE) et routage multi-modèles après le rapport OpenRouter 2026 ?","acceptedAnswer":{"@type":"Answer","text":"Utilisez AWS Bedrock eu-central-1 (Francfort) ou Azure France/Sweden pour les données sensibles RGPD, et un relais vérifié quotidiennement sur jvlangai.com/alive pour les tâches open-source non sensibles."}},
+        {"@type":"Question","name":"How many third-party LLM relays are actually online in December 2026?","acceptedAnswer":{"@type":"Answer","text":"Jvlang AI's Dec 11 probe of 775 relays shows only 360 (46.5%) stably online and 413 triggering >=3-day outage alerts."}},
+        {"@type":"Question","name":"What is the reference EUR/USD comparison for DeepSeek V4 Pro vs Claude Sonnet 4.6?","acceptedAnswer":{"@type":"Answer","text":"At ~0.92 EUR/USD, DeepSeek V4 Pro off-peak ($0.66/$1.98 ≈ €0.61/€1.82 per 1M tokens) is over 6x cheaper than Claude Sonnet 4.6 official-key relay tiers ($13.2/$66 ≈ €12.14/€60.72)."}}
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px 16px;line-height:1.7;color:#1f2937;background:#f8fafc}
+    nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;font-size:.88rem}
+    nav a{background:#fff;border:1px solid #cbd5e1;padding:5px 11px;border-radius:7px;text-decoration:none;color:#0f172a}
+    nav a.active{background:#0f172a;color:#fff;border-color:#0f172a}
+    header{background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;padding:26px;border-radius:14px;margin-bottom:20px}
+    header h1{margin:0 0 12px;font-size:1.48rem;line-height:1.35}
+    .lead{background:rgba(15,23,42,.65);border-left:4px solid #34d399;padding:12px 16px;border-radius:6px;color:#f8fafc;margin:10px 0 0}
+    .tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:16px 0}
+    .tri div{background:#fff;border:1px solid #cbd5e1;border-radius:10px;padding:14px;font-size:.9rem}
+    .hero-img{width:100%;height:auto;border-radius:12px;margin:14px 0;border:1px solid #e2e8f0}
+    section{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin-bottom:18px}
+    h2{margin:0 0 12px;font-size:1.16rem;color:#0f172a}
+    table{width:100%;border-collapse:collapse;font-size:.88rem}
+    th,td{border-bottom:1px solid #e2e8f0;padding:10px 8px;text-align:left;vertical-align:top}
+    th{background:#f1f5f9}
+    .cta-box{background:linear-gradient(135deg,#064e3b,#0f172a);color:#fff;padding:22px;border-radius:12px;margin-top:20px}
+    .cta-box a.btn{display:inline-block;margin:8px 10px 0 0;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn-main{background:#34d399;color:#022c22}
+    .btn-sub{background:#1e293b;color:#f8fafc;border:1px solid #64748b}
+    details{border-bottom:1px solid #e2e8f0;padding:10px 0}
+    summary{font-weight:700;cursor:pointer}
+    footer{text-align:center;font-size:.84rem;color:#64748b;margin-top:24px}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./eu-en.html">← EEA Live Board</a>
+    <a href="./hot-openrouter-agent-2026-zh.html">中文版</a>
+    <a href="./hot-openrouter-agent-2026-en.html">Global EN</a>
+    <a class="active" href="./hot-openrouter-agent-2026-eea.html">🇪🇺 EEA Europe (EN / DE / FR)</a>
+  </nav>
+
+  <header>
+    <h1>🇪🇺 OpenRouter State of AI 2026 (EEA / EU Audit): 79% Agent Tokens, 5.5% Fee + EU VAT &amp; GDPR Dual-Routing</h1>
+    <p class="lead"><strong>EEA Verdict (EN/DE/FR):</strong> OpenRouter's 3.13Q-token report proves agents drive 79% of traffic &amp; cache misses cost 8x–28x more; Jvlang AI's Dec 11 scan finds only 360/775 relays online (46.5%) — pair GDPR EU endpoints with live-verified backups.</p>
+  </header>
+
+  <div class="tri">
+    <div><strong>🇬🇧 English (EEA):</strong> Avoid 5.5%–8% OpenRouter top-up fees + EU VAT creep on 86.2K-token agent loops by combining Frankfurt/Stockholm GDPR endpoints with verified open-weight routes.</div>
+    <div><strong>🇩🇪 Deutsch (DACH / EU):</strong> KI-Agenten verursachen 79% aller Tokens (86.200/Anfrage). Ohne Cache-Treffer steigen die Kosten um das 8- bis 28-Fache — nur 360 von 775 Relays sind laut Scan vom 11.12.2026 stabil online (46,5%).</div>
+    <div><strong>🇫🇷 Français (UE / RGPD):</strong> Les agents consomment 79% des tokens. Entre la commission OpenRouter (5,5%–8%), la TVA UE et le RGPD, vérifiez toujours le statut en direct sur jvlangai.com/alive avant tout dépôt.</div>
+  </div>
+
+  <img class="hero-img" src="./assets/hot-openrouter-agent-2026-1200x630.svg" width="1200" height="630" alt="EEA OpenRouter State of AI 2026 EUR/USD & GDPR Routing Audit" />
+
+  <section>
+    <h2>1. EUR / USD Cost &amp; GDPR Latency Matrix for European Teams (Dec 11, 2026 · ~0.92 EUR/USD)</h2>
+    <table>
+      <thead>
+        <tr><th>Routing Option (EEA Focus)</th><th>USD / EUR Rate (per 1M Tokens or Overhead)</th><th>GDPR &amp; EU Latency Profile</th><th>Jvlang AI Dec 11 Telemetry</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>OpenRouter (Standard / Business)</strong></td><td>Pass-through + 5.5% / 8% fee (+ 19%–21% EU VAT if no B2B VAT ID)</td><td>US-routed unless ZDR + EU provider pinned; ~110–190ms TTFB from EU</td><td>Online green · 465 public quotes</td></tr>
+        <tr><td><strong>GDPR EU Cloud (AWS eu-central-1 / Azure Sweden)</strong></td><td>Official list (~€2.76/€13.80 Sonnet class; zero 5.5% surcharge)</td><td>Strict EU data residency (Frankfurt / Stockholm), ~25–55ms EU TTFB</td><td>Recommended primary GDPR track after Dec 10 Claude Duet EEA exclusion</td></tr>
+        <tr><td><strong>DeepSeek V4 Pro (Open-Weight Off-Peak)</strong></td><td>$0.66/$1.98 (≈ €0.61/€1.82) off-peak; verified relays from $0.44 (≈ €0.40)</td><td>Best for non-PII codebase indexing, tests &amp; 91%-cached agent loops</td><td>209 live relays (183 V4 Pro); 4Z intra-site spread 3.67x</td></tr>
+        <tr><td><strong>Claude Sonnet 4.6 / Opus 5 Relays</strong></td><td>Sonnet: $2.4–$13.2 in (≈ €2.21–€12.14); Opus 5 out: $20–$216 (≈ €18.4–€198.7)</td><td>Non-GDPR fallback only; verify 30-day uptime &amp; cache pass-through</td><td>347 live Claude relays; 5.5x–10.8x price spreads</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. Four GDPR-Safe Steps for European Engineering Teams</h2>
+    <ol>
+      <li><strong>Separate PII/GDPR workloads onto Frankfurt (eu-central-1) or Stockholm (eu-north-1) endpoints first.</strong> Never send regulated EU customer data through unverified third-party relays.</li>
+      <li><strong>Route non-sensitive 86,200-token coding agent loops to cached open-weight models to cut EUR spend by 50%+.</strong> Open-weight models handle 78% of OpenRouter volume while closed models capture ~75% of revenue.</li>
+      <li><strong>Test prompt cache pass-through before scaling any non-EU relay.</strong> Cache misses multiply input cost by 8x and output by 28x across 112-turn agent sessions.</li>
+      <li><strong>Check jvlangai.com/alive before topping up any secondary relay.</strong> Only 360 of 775 tracked relays (46.5%) are online on Dec 11, with 413 flagged >=3 days offline.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. Five Exclusive Probe Facts (Dec 11, 2026)</h2>
+    <ul>
+      <li><strong>46.5% survival rate:</strong> 360/775 relays online; 413 flagged >=3-day outage alerts; 2 newly offline this week (<code>api.996444.cn</code>, <code>linkapi.ai</code>).</li>
+      <li><strong>126,915 live quotes:</strong> 354 GPT, 347 Claude, 308 Gemini, 209 DeepSeek live providers; OpenRouter active with 465 quotes.</li>
+      <li><strong>5.5x Claude Sonnet 4.6 intra-site spread:</strong> 123Api ranges from $2.4/$12 (€2.21/€11.04) to $13.2/$66 (€12.14/€60.72).</li>
+      <li><strong>10.8x Claude Opus 5 output spread:</strong> $20/1M (€18.40) at 147 AI up to $216/1M (€198.72) at 128api.</li>
+      <li><strong>3.67x DeepSeek V4 Pro intra-site spread:</strong> 4Z API ranges from $0.4356/$1.3068 (€0.40/€1.20) to $1.5972/$4.7916 (€1.47/€4.41).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. EEA / EU Buyer FAQ (EN / DE / FR)</h2>
+    <details open><summary>1. Why do EEA teams pay more on OpenRouter than US list prices?</summary><p>OpenRouter adds a 5.5% fee (8% Business) plus EU VAT for non-reverse-charge buyers and USD/EUR FX spread.</p></details>
+    <details><summary>2. Warum explodieren Agent-Kosten bei Cache-Misses um 8x–28x?</summary><p>Agenten senden im Schnitt 86.200 Tokens pro Anfrage über 112 Runden; 91% der Eingaben stammen aus dem Cache. Ohne Cache-Pass-Through zahlen Teams ein Vielfaches.</p></details>
+    <details><summary>3. Quelle architecture RGPD adopter en France / UE en décembre 2026 ?</summary><p>Combinez AWS Bedrock Francfort ou Azure Suède pour les données sensibles avec un relais vérifié sur jvlangai.com/alive pour les tâches open-source.</p></details>
+    <details><summary>4. Combien de relais API tiers sont réellement en ligne ?</summary><p>Seulement 360 sur 775 (46,5%) selon le scan automatisé du 11 décembre 2026, contre 413 alertes hors ligne.</p></details>
+    <details><summary>5. Where can EU teams compare live uptime and capped alternatives?</summary><p>Check jvlangai.com/alive for daily green-status relays and jvlangai.com/gpt-recharge for flat-rate native subscriptions.</p></details>
+  </section>
+
+  <div class="cta-box">
+    <h2 style="color:#fff;margin-top:0">Verify Daily Live Uptime Before Funding Any API Relay</h2>
+    <p style="margin:0 0 12px;color:#d1fae5">Independent automated monitoring of 775 relays &amp; 126,915 quotes · Updated daily.</p>
+    <a class="btn btn-main" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_eea&utm_campaign=openrouter-state-of-ai-2026-eea">Inspect 360 Live Relays (jvlangai.com/alive) ↗</a>
+    <a class="btn btn-sub" href="https://jvlangai.com/best/claude-api?utm_source=github_pages&utm_medium=hot_eea&utm_campaign=openrouter-state-of-ai-2026-eea">Claude API Verified Relays</a>
+    <a class="btn btn-sub" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_eea&utm_campaign=openrouter-state-of-ai-2026-eea">Flat-Rate Subscriptions (/gpt-recharge)</a>
+  </div>
+
+  <footer>Data: OpenRouter State of AI 2026 + Jvlang AI Automated Probe (2026-12-11) · <a href="https://jvlangai.com/alive?utm_campaign=openrouter-state-of-ai-2026-eea">jvlangai.com</a></footer>
+</body>
+</html>

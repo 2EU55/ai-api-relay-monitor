@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>OpenRouter 2026年度AI报告实测：AI Agent 吞噬 79% Token、缓存不命中贵 8~28 倍，OpenRouter vs 360 家在线中转站避坑 · 巨浪 AI</title>
+  <meta name="description" content="OpenRouter 12月8日发布 State of AI 2026（3,130万亿 Token）：AI Agent 占比飙至 79%、单次 86.2K Token、缓存不命中贵 8~28 倍，充值另收 5.5%~8% 手续费。巨浪 AI 12月11日实测 775 家中转站仅 360 家在线（46.5%）、413 家失联预警，附四轨避坑实操。" />
+  <link rel="canonical" href="https://jvlangai.com/guides/openrouter-state-of-ai-2026-agent-79pct-token-caching-relay-audit" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-eea.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-en.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="OpenRouter 2026报告：AI Agent 吞噬 79% Token，缓存不命中贵 8~28 倍（360 家在线中转站实测避坑）" />
+  <meta property="og:description" content="3,130万亿 Token 遥测 + 巨浪 AI 775 家中转站实时巡检：仅 360 家在线（46.5%），同站分组暗差 3.67x~10.8x。" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/hot-openrouter-agent-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "OpenRouter 2026年度AI报告实测：AI Agent 吞噬 79% Token、缓存不命中贵 8~28 倍，OpenRouter vs 360 家在线中转站 vs 合规 Coding Plan 避坑",
+      "datePublished": "2026-12-11T17:52:00+08:00",
+      "dateModified": "2026-12-11T17:52:00+08:00",
+      "author": { "@type": "Organization", "name": "巨浪 AI (Jvlang AI)", "url": "https://jvlangai.com" },
+      "publisher": { "@type": "Organization", "name": "巨浪 AI (Jvlang AI)", "url": "https://jvlangai.com" },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/hot-openrouter-agent-2026-1200x630.svg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"OpenRouter State of AI 2026 报告最核心的省钱信号是什么？","acceptedAnswer":{"@type":"Answer","text":"报告基于 3,130 万亿 Token 证实 AI Agent 已占 79% Token 消耗且单次请求高达 86,200 Token，91% 输入依赖缓存；未命中缓存输入贵 8 倍、输出贵 28 倍。拆分开源+闭源双路由并保住缓存命中率可压低 50%+ 账单。"}},
+        {"@type":"Question","name":"OpenRouter 已经支持支付宝/微信，为何国内和欧洲开发者还要找替代或双路由？","acceptedAnswer":{"@type":"Answer","text":"OpenRouter 标准充值收 5.5% 手续费（企业版 8%），欧洲用户叠加欧盟 VAT，国内直连延迟高且部分闭源模型有区域 403，企业报销也需人民币专票。"}},
+        {"@type":"Question","name":"775 家中转站仅 360 家在线，怎么判断哪家能用不跑路？","acceptedAnswer":{"@type":"Answer","text":"充值前必查 jvlangai.com/alive 近 30 天连续在线绿灯，避开 413 家失联预警与本周新失联的清风阁API、LinkAPI，核对同站分组倍率并严控单次充值 10~30 元。"}},
+        {"@type":"Question","name":"Claude Code / Cline 跑中转站如何验真 Prompt Caching 有没有被克扣？","acceptedAnswer":{"@type":"Answer","text":"连续发送两轮相同大上下文请求，核对返回体 usage.cache_read_input_tokens 与中转站后台扣费日志；若未按 10%~20% 缓存读计费，成本会暴涨 8 倍，应立刻换站。"}},
+        {"@type":"Question","name":"不想折腾中转站分组和缓存，有什么合规省心方案？","acceptedAnswer":{"@type":"Answer","text":"企业与国内主力可走 jvlangai.com/guides/claude-code-coding-plan 开通阿里云百炼 Coding Plan；个人重度编码可走 jvlangai.com/gpt-recharge 买现货原生成品号月费封顶。"}}
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;max-width:960px;margin:0 auto;padding:24px 16px;line-height:1.72;color:#1f2937;background:#f8fafc}
+    nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;font-size:.88rem}
+    nav a{background:#fff;border:1px solid #cbd5e1;padding:5px 11px;border-radius:7px;text-decoration:none;color:#0f172a}
+    nav a.active{background:#0f172a;color:#fff;border-color:#0f172a}
+    header{background:#0f172a;color:#fff;padding:26px;border-radius:14px;margin-bottom:20px}
+    header h1{margin:0 0 12px;font-size:1.52rem;line-height:1.35}
+    .lead{background:#1e293b;border-left:4px solid #38bdf8;padding:12px 16px;border-radius:6px;color:#f8fafc;margin:10px 0 0}
+    .hero-img{width:100%;height:auto;border-radius:12px;margin:16px 0;border:1px solid #e2e8f0}
+    section{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin-bottom:18px}
+    h2{margin:0 0 12px;font-size:1.18rem;color:#0f172a}
+    table{width:100%;border-collapse:collapse;font-size:.9rem}
+    th,td{border-bottom:1px solid #e2e8f0;padding:10px 8px;text-align:left;vertical-align:top}
+    th{background:#f1f5f9}
+    .cta-box{background:linear-gradient(135deg,#0f172a,#1d4ed8);color:#fff;padding:22px;border-radius:12px;margin-top:20px}
+    .cta-box a.btn{display:inline-block;margin:8px 10px 0 0;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn-main{background:#22c55e;color:#052e16}
+    .btn-sub{background:#1e293b;color:#f8fafc;border:1px solid #64748b}
+    details{border-bottom:1px solid #e2e8f0;padding:10px 0}
+    summary{font-weight:700;cursor:pointer}
+    footer{text-align:center;font-size:.84rem;color:#64748b;margin-top:24px}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./">← 返回 775 家总存活榜</a>
+    <a class="active" href="./hot-openrouter-agent-2026-zh.html">中文开发者精简版</a>
+    <a href="./hot-openrouter-agent-2026-en.html">Global English</a>
+    <a href="./hot-openrouter-agent-2026-eea.html">🇪🇺 EEA Europe (EN/DE/FR · EUR &amp; GDPR)</a>
+  </nav>
+
+  <header>
+    <h1>OpenRouter 2026年度AI报告实测：AI Agent 吞噬 79% Token、缓存不命中贵 8~28 倍，360 家在线中转站避坑指南</h1>
+    <p class="lead"><strong>核心结论：</strong>OpenRouter 报告证实 AI Agent 占 79% Token 且缓存不命中贵 8~28 倍；巨浪 AI 实测 775 家中转站仅 360 家在线，充值前须核验绿灯。</p>
+  </header>
+
+  <img class="hero-img" src="./assets/hot-openrouter-agent-2026-1200x630.svg" width="1200" height="630" alt="OpenRouter 2026年度AI报告与775家中转站实测对比" />
+
+  <section>
+    <h2>一、四大 API 路由真实成本与稳定性对比（2026-12-11 巨浪 AI 自动化采集）</h2>
+    <table>
+      <thead>
+        <tr><th>路由方案</th><th>核心计费与隐藏成本</th><th>本站今日探测规模</th><th>Agent 缓存适配与避坑</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>OpenRouter 官方聚合</strong></td><td>上游透传 + 5.5% 充值费（企业版 8%）；EEA 加欧盟 VAT</td><td>在线绿灯 · 465 条公开报价</td><td>支持缓存，但跨模型切换可令单次会话差价达 50 倍；国内直连延迟高/部分区域 403</td></tr>
+        <tr><td><strong>稳定第三方中转站 Top 梯队</strong></td><td>汇率 1~7.3 元/刀；同站分组暗差 3.67x~10.8x</td><td>775 家仅 360 家在线（46.5%）/ 126,915 条报价</td><td>413 家连续 ≥3 天失联预警，本周新失联清风阁API、LinkAPI；单次限充 10~30 元</td></tr>
+        <tr><td><strong>开源主力路由（DeepSeek V4 Pro）</strong></td><td>官方 UTC 峰谷 5 折（闲时 $0.66/$1.98，高峰 $1.32/$3.96）</td><td>DeepSeek 在线 209 家；V4 Pro 183 家 / 563 条</td><td>开源占全网 78% Token（中国开源占 83%）；4Z 同站 4 档差价 3.67 倍（$0.4356 起）</td></tr>
+        <tr><td><strong>闭源旗舰路由（Claude Sonnet 4.6 / Opus 5）</strong></td><td>闭源吸走 OpenRouter 近 75% 实际支出</td><td>Claude 在线 347 家；Sonnet 4.6 312 家 / Opus 5 293 家</td><td>123Api 同站 Sonnet 4.6 5 档差 5.5 倍；Opus 5 输出端全网价差 10.8 倍</td></tr>
+        <tr><td><strong>合规云大厂 Coding Plan（阿里云百炼）</strong></td><td>人民币直充可开专票，免 5.5% 手续费与封号</td><td>巨浪 AI 合规白轨专区实时对比</td><td>国内 BGP 低延迟直连，适合企业/个人主力白轨兜底</td></tr>
+        <tr><td><strong>原生订阅成品号（/gpt-recharge）</strong></td><td>固定月费封顶，免海外实体卡风控拒付</td><td>巨浪号店现货直供</td><td>防 Agent 死循环刷爆 API 余额；严禁挂进高并发第三方逆向池</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>二、开发者立刻省下 50%+ Agent 账单的 4 步实操</h2>
+    <ol>
+      <li><strong>第一步：把 AI Agent 的工作流拆分为「闭源旗舰规划 + 开源高缓存执行」双路由，复刻 OpenRouter 2026 报告揭示的哑铃型省钱架构。</strong> 将扫描、单测分流至 DeepSeek V4 Pro（闲时 $0.66/$1.98），仅把核心架构留给 Claude Sonnet 4.6 / Opus 5。</li>
+      <li><strong>第二步：强制开启并监控 Prompt Caching 命中率，避免 Agent 单次 86,200 Token 请求在未命中缓存时产生 8 倍至 28 倍的惩罚性账单。</strong> 连续发两轮同前缀请求核验 <code>usage.cache_read_input_tokens</code> 与扣费日志，防黑心分组克扣缓存折扣。</li>
+      <li><strong>第三步：接入任何中转站前，必须先在 jvlangai.com/alive 核验当日在线绿灯与同站分组倍率，单次充值严控在 10~30 元人民币。</strong> 避开 413 家连续失联预警站与本周新失联的清风阁API、LinkAPI。</li>
+      <li><strong>第四步：中国与 EEA 欧洲企业团队应配置「合规云大厂白轨 + 每日核验红轨」冗余，避开 OpenRouter 5.5%~8% 手续费、欧盟 VAT 与区域 403。</strong> 国内优先接入阿里云百炼 Coding Plan，欧洲优先 AWS Bedrock 法兰克福节点。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>三、巨浪 AI 2026-12-11 探测库 5 个独家真实细节</h2>
+    <ul>
+      <li><strong>全网中转站存活率跌破五成：</strong>775 家监测站当日正常在线仅 360 家（46.5%），413 家连续 ≥3 天失联预警，本周新增失联 2 家（清风阁API <code>api.996444.cn</code>、LinkAPI <code>linkapi.ai</code>）。</li>
+      <li><strong>360 家在线站供给 126,915 条有效报价：</strong>GPT 354 家、Claude 347 家、Gemini 308 家、DeepSeek 209 家；OpenRouter 在线 465 条，头部稳定站 KFC V50 API 达 7,355 条、数标标 3,998 条、Apilio 3,008 条。</li>
+      <li><strong>Sonnet 4.6 同站 5 档暗差 5.5 倍：</strong>123Api 同站从 Claude-kiro $2.4/$12 跳至 Claude-官key $13.2/$66，Agent 112 轮长对话误选分组极易瞬间烧穿预算。</li>
+      <li><strong>Claude Opus 5 输出端全网价差 10.8 倍：</strong>147 AI <code>cc特价</code> 标 $4/$20，128api <code>Claude通道</code> 标 $18/$216，输出端相差 10.8 倍。</li>
+      <li><strong>DeepSeek V4 Pro 同站 4 档差价 3.67 倍：</strong>4Z API <code>Self-Deployed-1</code> 仅 $0.4356/$1.3068，<code>deepseek-1</code> 达 $1.5972/$4.7916，147 AI 标 $7.2/$21.6；因每日有站失联/改倍率，充值前必查绿灯。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>四、5 条真买家高频 FAQ</h2>
+    <details open><summary>1. OpenRouter《State of AI 2026》最核心的省钱信号是什么？</summary><p>AI Agent 已占 79% Token（单次 86.2K Token，人类 24 倍），91% 输入靠缓存读；未命中缓存输入贵 8 倍、输出贵 28 倍。开源+闭源双路由并保住缓存命中率可立省 50%+。</p></details>
+    <details><summary>2. OpenRouter 已支持支付宝/微信，为何还要找替代或双路由？</summary><p>OpenRouter 标准充值收 5.5% 手续费（企业版 8%），欧洲加欧盟 VAT，国内直连延迟高且部分上游区域 403，企业报销也需人民币专票。</p></details>
+    <details><summary>3. 775 家中转站仅 360 家在线，如何防跑路？</summary><p>充值前先在 jvlangai.com/alive 查近 30 天在线绿灯，避开 413 家失联预警，核对同站分组倍率，首次只充 10~30 元并备双 Key。</p></details>
+    <details><summary>4. 怎么验真中转站有没有克扣 Prompt Caching 缓存折扣？</summary><p>连发两轮相同大上下文请求，核对返回 <code>cache_read_input_tokens</code> 与后台扣费是否按 10%~20% 计费；若全额扣费则成本暴涨 8 倍，立刻换站。</p></details>
+    <details><summary>5. 不想折腾分组和缓存，有没有省心合规方案？</summary><p>国内主力走合规云大厂 Coding Plan（阿里云百炼）；个人重度编码走巨浪号店 <code>/gpt-recharge</code> 买原生订阅成品号月费封顶。</p></details>
+  </section>
+
+  <div class="cta-box">
+    <h2 style="color:#fff;margin-top:0">每日有站点失联或改倍率：充值前先核验今日在线绿灯</h2>
+    <p style="margin:0 0 12px;color:#e2e8f0">巨浪 AI 每日自动巡检 775 家中转站与 126,915 条原始报价，付费绝不改排名。</p>
+    <a class="btn btn-main" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openrouter-state-of-ai-2026">立即查 360 家在线绿灯 ↗</a>
+    <a class="btn btn-sub" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openrouter-state-of-ai-2026">合规云 Coding Plan 专区（免 5.5% 费）</a>
+    <a class="btn btn-sub" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openrouter-state-of-ai-2026">原生订阅成品号直购 /gpt-recharge</a>
+  </div>
+
+  <footer>数据基准：OpenRouter State of AI 2026 + 巨浪 AI 2026-12-11 06:08/14:17 自动化探针 · <a href="https://jvlangai.com/alive?utm_campaign=openrouter-state-of-ai-2026">jvlangai.com</a></footer>
+</body>
+</html>

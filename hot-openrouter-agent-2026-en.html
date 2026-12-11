@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>OpenRouter State of AI 2026 Audit: Agents Consume 79% of Tokens &amp; Cache Misses Cost 8x–28x More | Jvlang AI</title>
+  <meta name="description" content="OpenRouter's Dec 8 State of AI 2026 report (3.13Q tokens, 209B requests) shows AI agents consume 79% of tokens at 86.2K tokens/request and cache misses cost 8x–28x more. Jvlang AI's Dec 11 probe of 775 LLM relays finds only 360 (46.5%) online and 413 offline alerts." />
+  <link rel="canonical" href="https://jvlangai.com/guides/openrouter-state-of-ai-2026-agent-79pct-token-caching-relay-audit" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-en.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-zh.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openrouter-agent-2026-eea.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="OpenRouter State of AI 2026: Agents Take 79% of Tokens &amp; 53.5% of 775 Relays Are Offline" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/hot-openrouter-agent-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "OpenRouter State of AI 2026 Audit: Agents Consume 79% of Tokens & Cache Misses Cost 8x–28x More — OpenRouter vs. 360 Live Relays Pricing Benchmark",
+      "datePublished": "2026-12-11T09:52:00Z",
+      "dateModified": "2026-12-11T09:52:00Z",
+      "author": { "@type": "Organization", "name": "Jvlang AI", "url": "https://jvlangai.com" },
+      "image": { "@type": "ImageObject", "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/hot-openrouter-agent-2026-1200x630.svg", "width": 1200, "height": 630 }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"What is the biggest cost takeaway from OpenRouter's State of AI 2026 report?","acceptedAnswer":{"@type":"Answer","text":"Across 3.13 quadrillion tokens, autonomous agents now generate 79% of all token volume at 86,200 tokens per request (24x human prompts) and read 91% of input from cache. Cache misses cost 8x more on input and up to 28x more on output."}},
+        {"@type":"Question","name":"Why do engineering teams look beyond OpenRouter despite transparent pass-through pricing?","acceptedAnswer":{"@type":"Answer","text":"OpenRouter charges a 5.5% credit purchase fee on standard pay-as-you-go (8% on Business), EEA buyers face EU VAT and GDPR routing audits, and Asia-Pacific teams experience higher latency or regional 403 blocks on certain closed-weight endpoints."}},
+        {"@type":"Question","name":"How reliable are third-party LLM API relays in December 2026?","acceptedAnswer":{"@type":"Answer","text":"Jvlang AI's Dec 11 automated probe of 775 relays shows only 360 (46.5%) stably online, 413 with >=3-day outage alerts, and 2 newly offline this week. Always verify live uptime at jvlangai.com/alive before topping up."}},
+        {"@type":"Question","name":"How much can intra-site pricing groups vary for Claude and DeepSeek relays?","acceptedAnswer":{"@type":"Answer","text":"Jvlang AI observed 5.5x intra-site gaps on Claude Sonnet 4.6 ($2.4/$12 to $13.2/$66 per 1M tokens at 123Api), 10.8x output gaps on Claude Opus 5, and 3.67x gaps on DeepSeek V4 Pro."}},
+        {"@type":"Question","name":"How do I avoid runaway coding agent API bills?","acceptedAnswer":{"@type":"Answer","text":"Split workloads into a barbell architecture (closed-weight frontier for planning, open-weight DeepSeek V4 Pro for cached execution), verify cache_read_input_tokens pass-through, or cap personal spend with native subscription plans."}}
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:960px;margin:0 auto;padding:24px 16px;line-height:1.7;color:#1f2937;background:#f8fafc}
+    nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;font-size:.88rem}
+    nav a{background:#fff;border:1px solid #cbd5e1;padding:5px 11px;border-radius:7px;text-decoration:none;color:#0f172a}
+    nav a.active{background:#0f172a;color:#fff;border-color:#0f172a}
+    header{background:#0f172a;color:#fff;padding:26px;border-radius:14px;margin-bottom:20px}
+    header h1{margin:0 0 12px;font-size:1.5rem;line-height:1.35}
+    .lead{background:#1e293b;border-left:4px solid #38bdf8;padding:12px 16px;border-radius:6px;color:#f8fafc;margin:10px 0 0}
+    .hero-img{width:100%;height:auto;border-radius:12px;margin:16px 0;border:1px solid #e2e8f0}
+    section{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin-bottom:18px}
+    h2{margin:0 0 12px;font-size:1.18rem;color:#0f172a}
+    table{width:100%;border-collapse:collapse;font-size:.9rem}
+    th,td{border-bottom:1px solid #e2e8f0;padding:10px 8px;text-align:left;vertical-align:top}
+    th{background:#f1f5f9}
+    .cta-box{background:linear-gradient(135deg,#0f172a,#1d4ed8);color:#fff;padding:22px;border-radius:12px;margin-top:20px}
+    .cta-box a.btn{display:inline-block;margin:8px 10px 0 0;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn-main{background:#22c55e;color:#052e16}
+    .btn-sub{background:#1e293b;color:#f8fafc;border:1px solid #64748b}
+    details{border-bottom:1px solid #e2e8f0;padding:10px 0}
+    summary{font-weight:700;cursor:pointer}
+    footer{text-align:center;font-size:.84rem;color:#64748b;margin-top:24px}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./eu-en.html">← Live 775-Relay Board</a>
+    <a href="./hot-openrouter-agent-2026-zh.html">中文版</a>
+    <a class="active" href="./hot-openrouter-agent-2026-en.html">Global English</a>
+    <a href="./hot-openrouter-agent-2026-eea.html">🇪🇺 EEA Europe (EN/DE/FR · EUR &amp; GDPR)</a>
+  </nav>
+
+  <header>
+    <h1>OpenRouter State of AI 2026 Audit: Agents Consume 79% of Tokens &amp; Cache Misses Cost 8x–28x More</h1>
+    <p class="lead"><strong>Executive Verdict:</strong> OpenRouter's 3.13-quadrillion-token report proves agents drive 79% of traffic and cache misses cost 8x–28x more; Jvlang AI's Dec 11 scan shows only 360 of 775 relays online (46.5%) — verify live uptime before every top-up.</p>
+  </header>
+
+  <img class="hero-img" src="./assets/hot-openrouter-agent-2026-1200x630.svg" width="1200" height="630" alt="OpenRouter State of AI 2026 vs 775 Live Relays Audit" />
+
+  <section>
+    <h2>1. Live Cost &amp; Uptime Comparison Across 4 Agent Routing Tracks (Dec 11, 2026)</h2>
+    <table>
+      <thead>
+        <tr><th>Routing Track</th><th>Billing &amp; Hidden Overhead</th><th>Jvlang AI Dec 11 Probe</th><th>Agent Caching &amp; Risk Verdict</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>OpenRouter (openrouter.ai)</strong></td><td>Pass-through + 5.5% fee (8% Business); EU VAT for EEA buyers</td><td>Online green · 465 public model quotes</td><td>Dynamic routing can swing session cost 50x+; solid global fallback, higher APAC latency</td></tr>
+        <tr><td><strong>Verified Third-Party Relays</strong></td><td>3.67x–10.8x intra-site group gaps depending on upstream pool</td><td>360/775 online (46.5%) · 126,915 live quotes</td><td>413 relays flagged >=3d offline; 2 newly down this week. Top up $2–$5 at a time only</td></tr>
+        <tr><td><strong>Open-Weight Backbone (DeepSeek V4 Pro)</strong></td><td>Official UTC off-peak 50% off ($0.66/$1.98 vs $1.32/$3.96)</td><td>209 live DeepSeek relays · 183 on V4 Pro</td><td>Open weights carry 78% of tokens (83% from Chinese labs); ideal for 91%-cached agent loops</td></tr>
+        <tr><td><strong>Closed-Weight Frontier (Claude Sonnet 4.6 / Opus 5)</strong></td><td>Closed models still capture ~75% of total spend on OpenRouter</td><td>347 live Claude relays · 312 Sonnet / 293 Opus 5</td><td>5.5x intra-site spread on Sonnet 4.6; 10.8x output spread on Opus 5. Enforce prompt caching</td></tr>
+        <tr><td><strong>Compliant Cloud Coding Plans &amp; Subscriptions</strong></td><td>Invoice-ready cloud tiers or flat-rate native subscriptions</td><td>Tracked via /guides/claude-code-coding-plan &amp; /gpt-recharge</td><td>Eliminates 5.5% top-up fee, ban risk, and runaway 112-turn agent token spikes</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. Four Actionable Steps to Cut Agent API Spend by 50%+</h2>
+    <ol>
+      <li><strong>Adopt a barbell dual-router pairing closed-weight planning with open-weight cached execution.</strong> OpenRouter's 3.13Q-token dataset shows open models handle 78% of volume while closed models take ~75% of dollars; routing file scans and tests to DeepSeek V4 Pro while reserving Claude Sonnet 4.6 for architecture slashes spend.</li>
+      <li><strong>Audit prompt caching pass-through on every relay before running 86,200-token agent loops.</strong> Agents average 112 turns per session with 91% cached reads; if a relay strips upstream cache discounts, input bills jump 8x and output hits 28x.</li>
+      <li><strong>Verify 30-day uptime and intra-site group multipliers on jvlangai.com/alive before funding any relay.</strong> With 53.5% of 775 tracked relays offline or degraded, small incremental top-ups plus a backup API key prevent sudden outages.</li>
+      <li><strong>Pair compliant regional cloud endpoints with a verified secondary relay to avoid 5.5%–8% fees and geo-blocks.</strong> Use AWS Bedrock / Azure in Europe or compliant Coding Plans in APAC as your primary track.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. Five Exclusive Telemetry Findings from Jvlang AI's Dec 11 Probe</h2>
+    <ul>
+      <li><strong>Sub-50% relay survival rate:</strong> Only 360 of 775 monitored relays (46.5%) passed Dec 11 automated checks; 413 triggered >=3-day outage alerts and 2 went dark this week (<code>api.996444.cn</code>, <code>linkapi.ai</code>).</li>
+      <li><strong>126,915 live quotes across 360 active providers:</strong> 354 GPT, 347 Claude, 308 Gemini, and 209 DeepSeek relays are online, led by KFC V50 API (7,355 quotes), Shubaobiao (3,998), Apilio (3,008), and OpenRouter (465).</li>
+      <li><strong>5.5x intra-site spread on Claude Sonnet 4.6:</strong> Across 312 providers (1,895 quotes), 123Api lists 5 tiers from $2.4/$12 up to $13.2/$66 per 1M tokens.</li>
+      <li><strong>10.8x output gap on Claude Opus 5:</strong> Across 293 providers (1,690 quotes), output rates range from $20/1M (147 AI promo) to $216/1M (128api).</li>
+      <li><strong>3.67x intra-site gap on DeepSeek V4 Pro:</strong> Across 183 providers (563 quotes), 4Z API ranges from $0.4356/$1.3068 (<code>Self-Deployed-1</code>) to $1.5972/$4.7916.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Buyer FAQ</h2>
+    <details open><summary>1. What is the biggest cost takeaway from OpenRouter's State of AI 2026 report?</summary><p>Agents now consume 79% of all tokens at 86.2K tokens/request (24x human prompts), and cache misses cost 8x–28x more than cached reads.</p></details>
+    <details><summary>2. Why look beyond OpenRouter if it offers pass-through pricing?</summary><p>Standard top-ups incur a 5.5% fee (8% Business), EEA buyers face EU VAT and GDPR compliance checks, and APAC users face higher latency and regional 403 errors.</p></details>
+    <details><summary>3. How do I avoid scam or dead third-party relays?</summary><p>Check 30-day live uptime at jvlangai.com/alive (avoiding the 413 flagged relays), verify group multipliers, and keep balances small.</p></details>
+    <details><summary>4. How can I verify if a relay honors Prompt Caching?</summary><p>Send two identical >4K-token requests and inspect <code>usage.cache_read_input_tokens</code> alongside dashboard billing; if charged full input price, switch immediately.</p></details>
+    <details><summary>5. What is the lowest-maintenance option for heavy coding agents?</summary><p>Use compliant cloud Coding Plans (tracked at /guides/claude-code-coding-plan) or capped native subscriptions (/gpt-recharge) paired with a verified backup relay.</p></details>
+  </section>
+
+  <div class="cta-box">
+    <h2 style="color:#fff;margin-top:0">Relays Go Offline Daily — Verify Live Green Status Before Topping Up</h2>
+    <p style="margin:0 0 12px;color:#e2e8f0">Independent daily probe of 775 LLM API relays and 126,915 quotes. Zero pay-to-rank.</p>
+    <a class="btn btn-main" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_en&utm_campaign=openrouter-state-of-ai-2026">Check 360 Live Relays Now ↗</a>
+    <a class="btn btn-sub" href="https://jvlangai.com/best/claude-api?utm_source=github_pages&utm_medium=hot_en&utm_campaign=openrouter-state-of-ai-2026">Verified Claude API Relays</a>
+    <a class="btn btn-sub" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_en&utm_campaign=openrouter-state-of-ai-2026">Capped Subscriptions (/gpt-recharge)</a>
+  </div>
+
+  <footer>Sources: OpenRouter State of AI 2026 + Jvlang AI Automated Probe (2026-12-11) · <a href="https://jvlangai.com/alive?utm_campaign=openrouter-state-of-ai-2026">jvlangai.com</a></footer>
+</body>
+</html>
