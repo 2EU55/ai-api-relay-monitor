@@ -1,0 +1,91 @@
+{
+  "dataset": "gemini-4-argon-72h-sunset-migration-2026-12-12",
+  "license": "CC-BY-4.0",
+  "updatedAt": "2026-12-12T06:45:00+08:00",
+  "source": "https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison",
+  "relayAudit": {
+    "totalMonitored": 776,
+    "online": 361,
+    "survivalRatePct": 46.5
+  },
+  "sunsetNotice": {
+    "retiringModel": "Gemini 4 Argon",
+    "sunsetDate": "2026-12-15",
+    "hoursRemaining": 72,
+    "defaultAutoRoute": "Gemini 4 Carbon ($4/$20)"
+  },
+  "models": [
+    {
+      "name": "Gemini 4 Carbon (Auto-Route)",
+      "vendor": "Google",
+      "inputUsdPerM": 4,
+      "outputUsdPerM": 20,
+      "contextTokens": 1048576,
+      "note": "Default fallback after Dec 15; 2x jump vs pre-Dec pricing"
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "vendor": "Google",
+      "inputUsdPerM": 3,
+      "outputUsdPerM": 15,
+      "contextTokens": 1048576,
+      "note": "25% cheaper than Carbon, balanced multimodal"
+    },
+    {
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "inputUsdPerM": 1.5,
+      "outputUsdPerM": 7.5,
+      "contextTokens": 1048576,
+      "note": "62.5% cheaper than Carbon, best direct Google replacement"
+    },
+    {
+      "name": "GPT-6.3 Astra (New 12/11)",
+      "vendor": "OpenAI",
+      "inputUsdPerM": 8,
+      "outputUsdPerM": 40,
+      "contextTokens": 1050000,
+      "note": "Cache $0.40/M, native AV + 24h persistent agent"
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "inputUsdPerM": 4,
+      "outputUsdPerM": 20,
+      "contextTokens": 1000000,
+      "note": "Top coding & agent reasoning benchmark"
+    },
+    {
+      "name": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "inputUsdPerM": 2,
+      "outputUsdPerM": 10,
+      "contextTokens": 1000000,
+      "note": "50% cheaper than Carbon/Opus 5.5"
+    },
+    {
+      "name": "Qwen4 Max",
+      "vendor": "Qwen",
+      "inputUsdPerM": 1.425,
+      "outputUsdPerM": 4.275,
+      "contextTokens": 1000000,
+      "note": "74% cheaper blended vs Carbon; CN/EU compliant"
+    },
+    {
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "inputUsdPerM": 0.8,
+      "outputUsdPerM": 3.1,
+      "contextTokens": 1000000,
+      "note": "82% cheaper blended vs Carbon"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek",
+      "inputUsdPerM": 0.05,
+      "outputUsdPerM": 0.48,
+      "contextTokens": 1048576,
+      "note": "98% cheaper for high-volume batch pipelines"
+    }
+  ]
+}

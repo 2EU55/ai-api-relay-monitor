@@ -1,0 +1,6 @@
+check_dimension,healthy_threshold,risk_flag,verification_method,reference_url
+Relay Uptime (776 monitored),361 online (46.5%),415 offline/unreachable,Daily automated probe,https://jvlangai.com/alive
+Anthropic Thinking Signature,Encrypted thinking.signature present,Missing or stripped signature,POST /v1/messages with extended thinking,https://jvlangai.com/tools/config-generator
+Prompt Cache Read Billing,10% of base input token price,30%+ hidden cache multiplier,Compare cache_read_input_tokens vs invoice,https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison
+OpenAI Responses Wire API,wire_api=responses supported,404/400 on /v1/responses,Codex CLI & GPT-6.3 Astra endpoint probe,https://jvlangai.com/guides/codex
+Pelican / Spatial Reasoning Sanity,Consistent SVG & code output,Degraded or quantized substitute model,Deterministic prompt benchmark,https://jvlangai.com/alive

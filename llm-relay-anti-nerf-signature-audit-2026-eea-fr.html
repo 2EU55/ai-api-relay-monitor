@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>AI API Relay Anti-Nerf & Thinking Signature Verification Guide (776 Relays Audited) · Jvlang AI</title>
+  <meta name="description" content="Independent 2026-12-12 audit of 776 LLM API relays (only 361 / 46.5% online). Detect fake/quantized models with Thinking Signature, Pelican test, and Prompt Cache checks." />
+  <link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-eea-fr.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-eea-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-eea-fr.html" />
+  <link rel="alternate" hreflang="sv" href="https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-eea-se.html" />
+  <link rel="alternate" hreflang="nl" href="https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-eea-nl.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-zh.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AI API Relay Anti-Nerf & Thinking Signature Verification Guide (776 Relays Audited) · Jvlang AI" />
+  <meta property="og:description" content="Independent 2026-12-12 audit of 776 LLM API relays (only 361 / 46.5% online). Detect fake/quantized models with Thinking Signature, Pelican test, and Prompt Cache checks." />
+  <meta property="og:url" content="https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-eea-fr.html" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/relay-anti-nerf-signature-audit-2026-12-12-discover-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Dataset","name":"AI API Relay Anti-Nerf & Thinking Signature Verification Guide (776 Relays Audited) · Jvlang AI","description":"Independent 2026-12-12 audit of 776 LLM API relays (only 361 / 46.5% online). Detect fake/quantized models with Thinking Signature, Pelican test, and Prompt Cache checks.","url":"https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-eea-fr.html","dateModified":"2026-12-12","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Jvlang AI","url":"https://jvlangai.com"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-relay-anti-nerf-signature-benchmark.csv"}]},{"@type":"ImageObject","contentUrl":"https://2eu55.github.io/ai-api-relay-monitor/assets/relay-anti-nerf-signature-audit-2026-12-12-discover-1200x630.svg","width":1200,"height":630,"caption":"AI API Relay Anti-Nerf & Thinking Signature Verification Guide (776 Relays Audited) · Jvlang AI"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does Thinking Signature detect fake Claude relays?","acceptedAnswer":{"@type":"Answer","text":"Anthropic cryptographically signs extended thinking blocks; relays substituting cheaper models strip or fail multi-turn signature validation."}},{"@type":"Question","name":"What is the current LLM API relay survival rate in Dec 2026?","acceptedAnswer":{"@type":"Answer","text":"As of 2026-12-12, 361 of 776 monitored third-party relays (46.5%) are online while 415 are offline or unreachable."}},{"@type":"Question","name":"Does the curl generator upload my API key?","acceptedAnswer":{"@type":"Answer","text":"Never. It runs 100% locally in your browser and outputs a shell command referencing your local `$YOUR_LOCAL_KEY` env var."}},{"@type":"Question","name":"Can AI agents query Jvlang AI uptime automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes, via our read-only Streamable HTTP MCP endpoint at https://jvlangai.com/mcp (schema: io.github.2eu55/jvlang-relay-cli)."}},{"@type":"Question","name":"How do I avoid cache overbilling on Claude Code or Codex?","acceptedAnswer":{"@type":"Answer","text":"Verify that cached reads cost 5%-10% of base input rather than 30%, or switch to official cloud Coding Plans listed on jvlangai.com."}}]}]}</script>
+  <style>
+    :root{--bg:#0b1220;--card:#111a2e;--line:#223152;--text:#e6edf8;--muted:#9fb0cc;--accent:#38bdf8;--good:#22c55e;--warn:#f59e0b}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    .wrap{max-width:1040px;margin:0 auto;padding:22px 16px 56px}
+    .langbar{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+    .langbar a{padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);text-decoration:none;font-size:12px}
+    .langbar a.active,.langbar a:hover{background:var(--accent);color:#061224;border-color:var(--accent);font-weight:700}
+    .badge{display:inline-block;padding:4px 10px;border-radius:6px;background:rgba(56,189,248,.14);color:var(--accent);font-size:12px;font-weight:700;margin-bottom:8px}
+    h1{font-size:26px;line-height:1.3;margin:6px 0 12px}
+    .lead{background:var(--card);border-left:4px solid var(--good);padding:14px 16px;border-radius:8px;margin:14px 0 20px;font-size:15px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}
+    table{width:100%;border-collapse:collapse;font-size:13.5px}
+    th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}
+    th{color:var(--accent);font-weight:700}
+    .cta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:12px}
+    .btn{display:block;text-align:center;padding:11px 12px;border-radius:8px;text-decoration:none;font-weight:700;font-size:13.5px}
+    .btn-primary{background:var(--good);color:#041b0c}
+    .btn-sec{background:#1b2a4a;color:#e6edf8;border:1px solid #304775}
+    .grid-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-bottom:12px}
+    label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
+    input,select{width:100%;padding:8px 10px;border-radius:6px;border:1px solid var(--line);background:#09101d;color:#fff}
+    .step-list li{margin-bottom:10px}
+    details{border-bottom:1px solid var(--line);padding:10px 0}
+    summary{cursor:pointer;font-weight:700}
+    .foot{margin-top:26px;font-size:12.5px;color:var(--muted)}
+    .foot a{color:var(--accent)}
+    img.discover{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);margin:12px 0}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="langbar" aria-label="Language Switcher"><a href="llm-relay-anti-nerf-signature-audit-2026-zh.html">中文版 (CNY 人民币)</a> <a href="llm-relay-anti-nerf-signature-audit-2026-en.html">Global (USD)</a> <a href="llm-relay-anti-nerf-signature-audit-2026-eea-de.html">Deutschland (EUR · 19% MwSt)</a> <a class="active" href="llm-relay-anti-nerf-signature-audit-2026-eea-fr.html">France (EUR · 20% TVA)</a> <a href="llm-relay-anti-nerf-signature-audit-2026-eea-se.html">Sverige (SEK · 25% Moms)</a> <a href="llm-relay-anti-nerf-signature-audit-2026-eea-nl.html">Nederland (EUR · 21% BTW)</a></nav>
+  <span class="badge">Anti-Nerf & Survival Audit · PB-069 · 2026-12-12 · 20% TVA (RGPD)</span>
+  <h1>AI API Relay Anti-Nerf & Survival Audit: Thinking Signature & 361/776 Live Rate (France (EUR · 20% TVA))</h1>
+  <p class="lead"><strong>2026-12-12 Jvlang AI Audit: Only 361 of 776 monitored LLM API relays (46.5%) remain online. Verify Anthropic thinking.signature and 10% cache billing in 10 seconds to spot nerfed relays.</strong> Les relais tiers tombent ou modifient leurs taux chaque jour : vérifiez le statut vert du jour sur jvlangai.com/alive avant tout rechargement.</p>
+
+  <img class="discover" src="assets/relay-anti-nerf-signature-audit-2026-12-12-discover-1200x630.svg" alt="AI API Relay Anti-Nerf & Thinking Signature Verification Guide (776 Relays Audited) · Jvlang AI" width="1200" height="630" loading="eager" />
+
+  <section class="card">
+    <h2>Live Official Pricing & Migration Comparison (2026-12-12 Audit)</h2>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>Audit Dimension</th><th>Healthy Green-Light</th><th>High-Risk Red Flag</th><th>Verification Method</th></tr></thead>
+        <tbody><tr><td>中转站实时存活率 (776 站巡检)</td><td>361 家在线 (46.5%)</td><td>415 家失联/跑路预警</td><td>每日自动探针 + /alive 绿灯</td></tr><tr><td>Anthropic Thinking Signature 验真</td><td>返回完整加密 thinking.signature</td><td>缺失或篡改签名（疑似套壳降智）</td><td>POST /v1/messages 开启 extended thinking</td></tr><tr><td>Prompt Cache 缓存扣费透明度</td><td>按官方 5%~10% 扣费</td><td>暗收 30%+ 缓存费（重度 Agent 血亏）</td><td>核对 cache_read_input_tokens 与账单</td></tr><tr><td>OpenAI Responses 协议兼容</td><td>支持 wire_api="responses"</td><td>Codex / GPT-6.3 报 404/400</td><td>jvlangai.com/tools/config-generator</td></tr><tr><td>鹈鹕测试 / 空间推理一致性</td><td>SVG 几何与代码重构稳定</td><td>量化/偷换廉价小模型明显降智</td><td>固定盲测 Prompt 对比官方响应</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  
+  <section class="card">
+    <h2>10-Second Local Zero-Upload Verification curl Generator</h2>
+    <div class="grid-in">
+      <div><label>Relay Base URL (Local Only)</label><input id="rUrl" type="text" value="https://your-relay.example.com" /></div>
+      <div><label>Protocol Check</label>
+        <select id="rMode">
+          <option value="sig">Anthropic Thinking Signature (/v1/messages)</option>
+          <option value="resp">OpenAI Responses API (/v1/responses · GPT-6.3/Codex)</option>
+        </select>
+      </div>
+    </div>
+    <pre id="rCmd" style="background:#070d18;padding:12px;border-radius:8px;overflow-x:auto;font-size:12.5px;color:#86efac"></pre>
+  </section>
+
+  <section class="card">
+    <h2>Canaux Directs Vérifiés & Facturation Cloud (RGPD)</h2>
+    <div class="cta-grid">
+      <a class="btn btn-primary" rel="noopener" href="https://jvlangai.com/go/cn-sidrune-ai?utm_source=gh_pages&utm_campaign=wave46_antinerf">Sidrune AI Direct Relay (Partenaire · Pub) ↗</a>
+      <a class="btn btn-sec" rel="noopener" href="https://jvlangai.com/go/aliyun-coding-plan?utm_source=gh_pages&utm_campaign=wave46_antinerf">Alibaba Cloud Bailian Token Plan ↗</a>
+      <a class="btn btn-sec" rel="noopener" href="https://jvlangai.com/go/tencent-cloud-cps?utm_source=gh_pages&utm_campaign=wave46_antinerf">Tencent Cloud WorkBuddy / HAI ↗</a>
+      <a class="btn btn-sec" rel="noopener" href="https://jvlangai.com/gpt-recharge?utm_source=gh_pages&utm_campaign=wave46_antinerf">Comptes Officiels Clés en Main (WeChat: 2EU5) ↗</a>
+      <a class="btn btn-sec" rel="noopener" href="https://jvlangai.com/alive?utm_source=gh_pages&utm_campaign=wave46_antinerf">Vérifier les 776 relais en direct (/alive) ↗</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Step-by-Step Zero-Downtime Action Plan</h2>
+    <ol class="step-list"><li>Step 1: Check 30-day uptime on https://jvlangai.com/alive first—415 of 776 relays are currently offline.</li><li>Step 2: Run the local zero-upload curl above to verify Anthropic `thinking.signature` pass-through and catch substituted models.</li><li>Step 3: Send two identical long-context turns and compare `cache_read_input_tokens` against actual balance deductions (10% official vs 30% rogue).</li><li>Step 4: Prefer verified direct partners (Sidrune AI) or official cloud Coding Plans (Alibaba Cloud Bailian / Tencent Cloud) for production workloads.</li></ol>
+  </section>
+
+  <section class="card">
+    <h2>FAQ (5 Key Questions)</h2>
+    <details open><summary>How does Thinking Signature detect fake Claude relays?</summary><p>Anthropic cryptographically signs extended thinking blocks; relays substituting cheaper models strip or fail multi-turn signature validation.</p></details><details open><summary>What is the current LLM API relay survival rate in Dec 2026?</summary><p>As of 2026-12-12, 361 of 776 monitored third-party relays (46.5%) are online while 415 are offline or unreachable.</p></details><details open><summary>Does the curl generator upload my API key?</summary><p>Never. It runs 100% locally in your browser and outputs a shell command referencing your local `$YOUR_LOCAL_KEY` env var.</p></details><details open><summary>Can AI agents query Jvlang AI uptime automatically?</summary><p>Yes, via our read-only Streamable HTTP MCP endpoint at https://jvlangai.com/mcp (schema: io.github.2eu55/jvlang-relay-cli).</p></details><details open><summary>How do I avoid cache overbilling on Claude Code or Codex?</summary><p>Verify that cached reads cost 5%-10% of base input rather than 30%, or switch to official cloud Coding Plans listed on jvlangai.com.</p></details>
+  </section>
+
+  <footer class="foot">
+    Open Dataset (CC-BY-4.0): <a href="data/2026-12-12-relay-anti-nerf-signature-benchmark.csv">data/2026-12-12-relay-anti-nerf-signature-benchmark.csv</a> ·
+    Main Live Index: <a href="https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison?utm_source=gh_pages&utm_campaign=wave46_antinerf">jvlangai.com Flagship Compare</a> ·
+    <a href="https://jvlangai.com/tools/config-generator?utm_source=gh_pages&utm_campaign=wave46_antinerf">Zero-Upload Config Generator</a> ·
+    <a href="index.html">All 260+ Monitor Pages</a>
+  </footer>
+</div>
+<script>
+    (function(){
+      function run(){
+        const u=(document.getElementById('rUrl').value||'https://your-relay.example.com').replace(/\/$/,'');
+        const m=document.getElementById('rMode').value;
+        const cmd = m==='sig'
+          ? 'curl -sS "'+u+'/v1/messages" \
+  -H "x-api-key: $YOUR_LOCAL_KEY" \
+  -H "anthropic-version: 2023-06-01" \
+  -H "content-type: application/json" \
+  -d '{"model":"claude-sonnet-5-5","max_tokens":1024,"thinking":{"type":"enabled","budget_tokens":512},"messages":[{"role":"user","content":"Verify thinking signature."}]}''
+          : 'curl -sS "'+u+'/v1/responses" \
+  -H "Authorization: Bearer $YOUR_LOCAL_KEY" \
+  -H "content-type: application/json" \
+  -d '{"model":"gpt-6.3-astra","input":"Verify Responses wire_api."}'';
+        document.getElementById('rCmd').textContent = cmd;
+      }
+      ['rUrl','rMode'].forEach(id=>document.getElementById(id).addEventListener('input',run));
+      run();
+    })();
+  </script>
+</body>
+</html>
