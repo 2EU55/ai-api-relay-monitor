@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Gemini 4 四版本（Neon/Carbon/Hydrogen/Argon）vs GPT-6.2 Astra/Sol vs Claude 5.2/5.5 官价横评与防失联双活路由生成器</title>
+  <meta name="description" content="2026-12-12 实测 10 款 1M 顶级旗舰官方美元价跨度达 5.33 倍（$1.50–$8.00/M），全网 413/776 中转站失联，浏览器本地生成主备双活 Fallback JSON 与月账单对比。" />
+  <link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/gemini4-gpt62-claude55-router-calc-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/gemini4-gpt62-claude55-router-calc-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/gemini4-gpt62-claude55-router-calc-eea-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/gemini4-gpt62-claude55-router-calc-eea-fr.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/gemini4-gpt62-claude55-router-calc-zh.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/gemini4-gpt62-claude55-router-calc-en.html" />
+  <meta property="og:title" content="Gemini 4 四版本（Neon/Carbon/Hydrogen/Argon）vs GPT-6.2 Astra/Sol vs Claude 5.2/5.5 官价横评与防失联双活路由生成器" />
+  <meta property="og:description" content="2026-12-12 实测 10 款 1M 顶级旗舰官方美元价跨度达 5.33 倍（$1.50–$8.00/M），全网 413/776 中转站失联，浏览器本地生成主备双活 Fallback JSON 与月账单对比。" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/gemini4-gpt62-claude55-2026-12-12-discover-1200x630.svg" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Gemini 4 四版本 vs GPT-6.2 vs Claude 5.2/5.5：旗舰价目横评与防失联双活路由生成器","applicationCategory":"DeveloperApplication","operatingSystem":"Web (Zero-Upload Client-Side)","dateModified":"2026-12-12","url":"https://2eu55.github.io/ai-api-relay-monitor/gemini4-gpt62-claude55-router-calc-zh.html","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@context":"https://schema.org","@type":"Dataset","name":"Gemini 4 四版本 vs GPT-6.2 vs Claude 5.2/5.5：旗舰价目横评与防失联双活路由生成器 (2026-12-12)","description":"2026-12-12 实测 10 款 1M 顶级旗舰官方美元价跨度达 5.33 倍（$1.50–$8.00/M），全网 413/776 中转站失联，浏览器本地生成主备双活 Fallback JSON 与月账单对比。","dateModified":"2026-12-12","url":"https://jvlangai.com/alive","creator":{"@type":"Organization","name":"Jvlang AI","url":"https://jvlangai.com"}},{"@context":"https://schema.org","@type":"ImageObject","contentUrl":"https://2eu55.github.io/ai-api-relay-monitor/assets/gemini4-gpt62-claude55-2026-12-12-discover-1200x630.svg","width":1200,"height":630},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Gemini 4 的 Hydrogen、Neon、Carbon、Argon 四个版本价格差多少？","acceptedAnswer":{"@type":"Answer","text":"截至 2026-12-12 官方美元价：Hydrogen 为 $1.5/$7.5、Neon 为 $3/$15、Carbon 与 Argon 均为 $4/$20（均支持 1.05M 上下文），最高差 2.67 倍。"}},{"@type":"Question","name":"GPT-6.2 Sol 比 GPT-6.2 Astra 便宜多少？","acceptedAnswer":{"@type":"Answer","text":"GPT-6.2 Sol（$2/$10）正好是 GPT-6.2 Astra（$8/$40）的 1/4 价格，日常写代码优先 Sol，复杂架构再切 Astra。"}},{"@type":"Question","name":"Claude Opus 5.5 / Sonnet 5.5 和 Fable 5.2 / Mythos 5.2 怎么选？","acceptedAnswer":{"@type":"Answer","text":"日常 Claude Code 重构选 Sonnet 5.5（$2/$10）或 Opus 5.5（$4/$20），可比 Fable/Mythos 5.2（$8/$40）省 50%~75% 账单。"}},{"@type":"Question","name":"为什么 2026 年 12 月一定要配主备双活路由？","acceptedAnswer":{"@type":"Answer","text":"巨浪 AI 每日自动探活显示 776 家中转站中 413 家连续失联，单站直连一旦遇到上游号池封禁或跑路，IDE 与 Agent 流水线会立刻中断。"}},{"@type":"Question","name":"本页生成的双活 JSON 配置会上传我的密钥吗？","acceptedAnswer":{"@type":"Answer","text":"不会。配置完全在本地浏览器生成，不含任何遥测或外部请求。"}}]}]</script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px 16px;line-height:1.68;color:#111827;background:#f8fafc}
+    nav.lang{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;font-size:.88rem}
+    nav.lang a{background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:6px;text-decoration:none;color:#0f172a}
+    nav.lang a.active{background:#1e1b4b;color:#fff;border-color:#1e1b4b}
+    header{background:#1e1b4b;color:#fff;padding:26px;border-radius:12px;margin-bottom:18px}
+    header h1{margin:0 0 10px;font-size:1.5rem;line-height:1.3}
+    .geo-lead{background:#312e81;border-left:4px solid #a78bfa;padding:12px 16px;border-radius:6px;color:#f5f3ff;font-size:.97rem;margin:10px 0 0}
+    .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.9rem}
+    .btn-primary{background:#4f46e5;color:#fff}
+    .btn-green{background:#059669;color:#fff}
+    .btn-secondary{background:#334155;color:#fff}
+    section{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:20px;margin-bottom:16px}
+    h2{margin-top:0;font-size:1.18rem;color:#0f172a}
+    table{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:10px}
+    th,td{border-bottom:1px solid #e2e8f0;padding:10px 8px;text-align:left}
+    th{background:#f1f5f9}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:10px}
+    label{display:block;font-size:.86rem;color:#334155;font-weight:600;margin-bottom:4px}
+    input,select{width:100%;padding:8px 10px;border:1px solid #cbd5e1;border-radius:6px;font-size:.94rem;box-sizing:border-box}
+    pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:8px;overflow:auto;font-size:.84rem;margin-top:12px}
+    details{border-bottom:1px solid #e2e8f0;padding:10px 0}
+    summary{font-weight:600;cursor:pointer}
+    img.hero{width:100%;height:auto;border-radius:10px;margin-top:12px;border:1px solid #e2e8f0}
+  </style>
+</head>
+<body>
+  <nav class="lang">
+    <a href="index.html">← Hub</a>
+    <a href="gemini4-gpt62-claude55-router-calc-en.html" class="">EN (Global)</a>
+    <a href="gemini4-gpt62-claude55-router-calc-eea-de.html" class="">EEA-DE (19% MwSt)</a>
+    <a href="gemini4-gpt62-claude55-router-calc-eea-fr.html" class="">EEA-FR (20% TVA)</a>
+    <a href="gemini4-gpt62-claude55-router-calc-zh.html" class="active">中文版</a>
+  </nav>
+  <header>
+    <h1>Gemini 4 四版本 vs GPT-6.2 vs Claude 5.2/5.5：旗舰价目横评与防失联双活路由生成器</h1>
+    <p class="geo-lead">截至 2026-12-12，10 款 1M 上下文顶级旗舰官方输入价跨度达 5.33 倍（Gemini 4 Hydrogen $1.50/M 至 GPT-6.2 Astra / Claude Fable & Mythos 5.2 $8.00/M），且全网 776 家中转站已有 413 家失联——生产接入前请先在 jvlangai.com 核验今日在线绿灯并配好主备双活。</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/tools/config-generator?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener">10 秒免报错配置生成器</a>
+      <a class="btn btn-green" href="https://jvlangai.com/alive?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener">核验 361 家在线绿灯 (/alive)</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/models/gemini-4-neon?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener">查看 Gemini 4 Neon 实时底价 →</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>2026-12 十大 1M 上下文旗舰官方美元价横评（OpenRouter 实时同步）</h2>
+    <img class="hero" src="assets/gemini4-gpt62-claude55-2026-12-12-discover-1200x630.svg" alt="Gemini 4 四版本 vs GPT-6.2 vs Claude 5.2/5.5：旗舰价目横评与防失联双活路由生成器" width="1200" height="630" loading="lazy" />
+    <table>
+      <thead><tr><th>模型与厂商</th><th>官方输入 / 输出 ($/1M)</th><th>上下文</th><th>推荐分工</th><th>月 20M+8M 官价</th></tr></thead>
+      <tbody><tr>
+      <td><a href="https://jvlangai.com/models/gemini-4-hydrogen?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener"><strong>Gemini 4 Hydrogen</strong></a> (Google)</td>
+      <td>$1.5 / $7.5</td>
+      <td>1.05M</td>
+      <td>Fast 1M</td>
+      <td>$90 (¥652.50)</td>
+    </tr>
+<tr>
+      <td><a href="https://jvlangai.com/models/gemini-4-neon?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener"><strong>Gemini 4 Neon</strong></a> (Google)</td>
+      <td>$3 / $15</td>
+      <td>1.05M</td>
+      <td>Balanced 1M</td>
+      <td>$180 (¥1305.00)</td>
+    </tr>
+<tr>
+      <td><a href="https://jvlangai.com/models/gemini-4-carbon?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener"><strong>Gemini 4 Carbon</strong></a> (Google)</td>
+      <td>$4 / $20</td>
+      <td>1.05M</td>
+      <td>Pro 1M</td>
+      <td>$240 (¥1740.00)</td>
+    </tr>
+<tr>
+      <td><a href="https://jvlangai.com/models/gemini-4-argon?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener"><strong>Gemini 4 Argon</strong></a> (Google)</td>
+      <td>$4 / $20</td>
+      <td>1.05M</td>
+      <td>Reasoning 1M</td>
+      <td>$240 (¥1740.00)</td>
+    </tr>
+<tr>
+      <td><a href="https://jvlangai.com/models/gpt-6-2-sol?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener"><strong>GPT-6.2 Sol</strong></a> (OpenAI)</td>
+      <td>$2 / $10</td>
+      <td>1.05M</td>
+      <td>Daily Coding</td>
+      <td>$120 (¥870.00)</td>
+    </tr>
+<tr>
+      <td><a href="https://jvlangai.com/models/gpt-6-2-astra?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener"><strong>GPT-6.2 Astra</strong></a> (OpenAI)</td>
+      <td>$8 / $40</td>
+      <td>1.05M</td>
+      <td>Frontier Arch</td>
+      <td>$480 (¥3480.00)</td>
+    </tr>
+<tr>
+      <td><a href="https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener"><strong>Claude Sonnet 5.5</strong></a> (Anthropic)</td>
+      <td>$2 / $10</td>
+      <td>1.00M</td>
+      <td>Agentic IDE</td>
+      <td>$120 (¥870.00)</td>
+    </tr>
+<tr>
+      <td><a href="https://jvlangai.com/models/claude-opus-5-5?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener"><strong>Claude Opus 5.5</strong></a> (Anthropic)</td>
+      <td>$4 / $20</td>
+      <td>1.00M</td>
+      <td>Deep Refactor</td>
+      <td>$240 (¥1740.00)</td>
+    </tr>
+<tr>
+      <td><a href="https://jvlangai.com/models/claude-fable-5-2?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener"><strong>Claude Fable 5.2</strong></a> (Anthropic)</td>
+      <td>$8 / $40</td>
+      <td>1.00M</td>
+      <td>Long-Form Frontier</td>
+      <td>$480 (¥3480.00)</td>
+    </tr>
+<tr>
+      <td><a href="https://jvlangai.com/models/claude-mythos-5-2?utm_source=github-pages&utm_medium=eea-guide&utm_campaign=g1030-19" target="_blank" rel="noopener"><strong>Claude Mythos 5.2</strong></a> (Anthropic)</td>
+      <td>$8 / $40</td>
+      <td>1.00M</td>
+      <td>Research Frontier</td>
+      <td>$480 (¥3480.00)</td>
+    </tr></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>25/75 混合路由省钱模拟 & 零上传双活 Fallback JSON 生成器</h2>
+    <div class="grid">
+      <div><label for="pSel">主旗舰模型（难题/架构）</label><select id="pSel"><option value="0" >Gemini 4 Hydrogen ($1.5/$7.5)</option><option value="1" >Gemini 4 Neon ($3/$15)</option><option value="2" >Gemini 4 Carbon ($4/$20)</option><option value="3" >Gemini 4 Argon ($4/$20)</option><option value="4" >GPT-6.2 Sol ($2/$10)</option><option value="5" selected>GPT-6.2 Astra ($8/$40)</option><option value="6" >Claude Sonnet 5.5 ($2/$10)</option><option value="7" >Claude Opus 5.5 ($4/$20)</option><option value="8" >Claude Fable 5.2 ($8/$40)</option><option value="9" >Claude Mythos 5.2 ($8/$40)</option></select></div>
+      <div><label for="fSel">高频主力 / 容灾备选模型</label><select id="fSel"><option value="0" selected>Gemini 4 Hydrogen ($1.5/$7.5)</option><option value="1" >Gemini 4 Neon ($3/$15)</option><option value="2" >Gemini 4 Carbon ($4/$20)</option><option value="3" >Gemini 4 Argon ($4/$20)</option><option value="4" >GPT-6.2 Sol ($2/$10)</option><option value="5" >GPT-6.2 Astra ($8/$40)</option><option value="6" >Claude Sonnet 5.5 ($2/$10)</option><option value="7" >Claude Opus 5.5 ($4/$20)</option><option value="8" >Claude Fable 5.2 ($8/$40)</option><option value="9" >Claude Mythos 5.2 ($8/$40)</option></select></div>
+      <div><label for="splitPct">主旗舰流量占比 (%)</label><input id="splitPct" type="number" value="25" min="5" max="95" step="5" /></div>
+      <div><label for="volIn">月输入总量（百万 Token）</label><input id="volIn" type="number" value="20" min="1" step="5" /></div>
+    </div>
+    <p id="blendSummary" style="margin-top:12px;font-weight:600;color:#1e1b4b"></p>
+    <pre id="failoverJson"></pre>
+  </section>
+
+  <section>
+    <h2>1M 旗舰模型国内直连防失联双活 5 步实操</h2>
+    <ol><li>用 25/75 分流控成本：把 $8/$40 顶配旗舰（GPT-6.2 Astra / Claude Fable & Mythos 5.2）留给架构与疑难排错，75% 日常流量切给 Gemini 4 Hydrogen（$1.5/$7.5）或 GPT-6.2 Sol（$2/$10）。</li><li>配置 HTTP 429 / 502 / 首字超 8 秒自动切换备站，彻底免疫第三方中转站 53.5% 的历史失联率。</li><li>精准区分 Gemini 4 四版本：Hydrogen（$1.5/$7.5）拼吞吐、Neon（$3/$15）做均衡编码、Carbon/Argon（$4/$20）打深度推理。</li><li>每天接入前先去 jvlangai.com/alive 看在线绿灯，再用 jvlangai.com/tools/config-generator 一键导出 Claude Code / Cursor 免报错配置。</li><li>开启 Prompt Caching 缓存并定期核对实际扣费倍率，避免 1M 长上下文多轮对话账单飙升 4~8 倍。</li></ol>
+  </section>
+
+  <section>
+    <h2>FAQ (5)</h2>
+    <details><summary>Gemini 4 的 Hydrogen、Neon、Carbon、Argon 四个版本价格差多少？</summary><p>截至 2026-12-12 官方美元价：Hydrogen 为 $1.5/$7.5、Neon 为 $3/$15、Carbon 与 Argon 均为 $4/$20（均支持 1.05M 上下文），最高差 2.67 倍。</p></details>
+<details><summary>GPT-6.2 Sol 比 GPT-6.2 Astra 便宜多少？</summary><p>GPT-6.2 Sol（$2/$10）正好是 GPT-6.2 Astra（$8/$40）的 1/4 价格，日常写代码优先 Sol，复杂架构再切 Astra。</p></details>
+<details><summary>Claude Opus 5.5 / Sonnet 5.5 和 Fable 5.2 / Mythos 5.2 怎么选？</summary><p>日常 Claude Code 重构选 Sonnet 5.5（$2/$10）或 Opus 5.5（$4/$20），可比 Fable/Mythos 5.2（$8/$40）省 50%~75% 账单。</p></details>
+<details><summary>为什么 2026 年 12 月一定要配主备双活路由？</summary><p>巨浪 AI 每日自动探活显示 776 家中转站中 413 家连续失联，单站直连一旦遇到上游号池封禁或跑路，IDE 与 Agent 流水线会立刻中断。</p></details>
+<details><summary>本页生成的双活 JSON 配置会上传我的密钥吗？</summary><p>不会。配置完全在本地浏览器生成，不含任何遥测或外部请求。</p></details>
+  </section>
+
+  <script>
+    const FMODELS = [{"slug":"gemini-4-hydrogen","name":"Gemini 4 Hydrogen","vendor":"Google","inUsd":1.5,"outUsd":7.5,"ctx":"1.05M","tier":"Fast 1M"},{"slug":"gemini-4-neon","name":"Gemini 4 Neon","vendor":"Google","inUsd":3,"outUsd":15,"ctx":"1.05M","tier":"Balanced 1M"},{"slug":"gemini-4-carbon","name":"Gemini 4 Carbon","vendor":"Google","inUsd":4,"outUsd":20,"ctx":"1.05M","tier":"Pro 1M"},{"slug":"gemini-4-argon","name":"Gemini 4 Argon","vendor":"Google","inUsd":4,"outUsd":20,"ctx":"1.05M","tier":"Reasoning 1M"},{"slug":"gpt-6-2-sol","name":"GPT-6.2 Sol","vendor":"OpenAI","inUsd":2,"outUsd":10,"ctx":"1.05M","tier":"Daily Coding"},{"slug":"gpt-6-2-astra","name":"GPT-6.2 Astra","vendor":"OpenAI","inUsd":8,"outUsd":40,"ctx":"1.05M","tier":"Frontier Arch"},{"slug":"claude-sonnet-5-5","name":"Claude Sonnet 5.5","vendor":"Anthropic","inUsd":2,"outUsd":10,"ctx":"1.00M","tier":"Agentic IDE"},{"slug":"claude-opus-5-5","name":"Claude Opus 5.5","vendor":"Anthropic","inUsd":4,"outUsd":20,"ctx":"1.00M","tier":"Deep Refactor"},{"slug":"claude-fable-5-2","name":"Claude Fable 5.2","vendor":"Anthropic","inUsd":8,"outUsd":40,"ctx":"1.00M","tier":"Long-Form Frontier"},{"slug":"claude-mythos-5-2","name":"Claude Mythos 5.2","vendor":"Anthropic","inUsd":8,"outUsd":40,"ctx":"1.00M","tier":"Research Frontier"}];
+    const VAT = 0;
+    const FX = 7.25;
+    const CUR = "¥";
+    const VAT_LBL = "折合人民币约";
+    function updateRouter(){
+      const p = FMODELS[+document.getElementById('pSel').value];
+      const f = FMODELS[+document.getElementById('fSel').value];
+      const pct = Math.min(95, Math.max(5, +document.getElementById('splitPct').value || 25)) / 100;
+      const inM = Math.max(1, +document.getElementById('volIn').value || 20);
+      const outM = inM * 0.4;
+      const allPrimary = p.inUsd * inM + p.outUsd * outM;
+      const blended = allPrimary * pct + (f.inUsd * inM + f.outUsd * outM) * (1 - pct);
+      const saved = allPrimary - blended;
+      const blendedLocal = (blended * FX * (1 + VAT)).toFixed(2);
+      document.getElementById('blendSummary').textContent =
+        '100% ' + p.name + ': $' + allPrimary.toFixed(2) + ' vs Blended (' + Math.round(pct*100) + '%/' + Math.round((1-pct)*100) + '%): $' + blended.toFixed(2) +
+        ' (' + CUR + blendedLocal + ' ' + VAT_LBL + ') · Saves $' + saved.toFixed(2) + '/mo';
+      const cfg = {
+        schema: 'jvlang-dual-active-router-v1',
+        generatedAt: '2026-12-12',
+        primary: { model: p.slug, trafficShare: pct, endpoint: 'https://<verify-green-light-on-jvlangai.com>/v1' },
+        fallback: { model: f.slug, trafficShare: +(1 - pct).toFixed(2), triggers: ['HTTP_429', 'HTTP_502', 'TIMEOUT_8000MS'] },
+        liveHealthCheck: 'https://jvlangai.com/alive'
+      };
+      document.getElementById('failoverJson').textContent = JSON.stringify(cfg, null, 2);
+    }
+    ['pSel','fSel','splitPct','volIn'].forEach(id => document.getElementById(id).addEventListener('input', updateRouter));
+    updateRouter();
+  </script>
+</body>
+</html>
