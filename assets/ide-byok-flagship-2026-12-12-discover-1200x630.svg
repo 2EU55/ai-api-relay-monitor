@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e3a5f"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg1)"/>
+  <rect x="48" y="42" width="1104" height="546" rx="22" fill="#0b1220" fill-opacity="0.72" stroke="#334155" stroke-width="2"/>
+  <text x="86" y="108" fill="#38bdf8" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">JVLANG AI · 2026-12-12 LIVE BENCHMARK · 317 OPENROUTER MODELS · 361/776 RELAYS ONLINE</text>
+  <text x="86" y="172" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="800">Cursor / Cline / Claude Code / Codex CLI</text>
+  <text x="86" y="226" fill="#93c5fd" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700">2026-12 Flagship BYOK Monthly Cost &amp; Zero-Upload Config</text>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="86" y="274" width="325" height="190" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+    <text x="110" y="318" fill="#94a3b8" font-size="20" font-weight="700">GPT-6.2 Sol / Astra</text>
+    <text x="110" y="370" fill="#ffffff" font-size="38" font-weight="800">$2 / $10 M</text>
+    <text x="110" y="410" fill="#38bdf8" font-size="20">Astra $8/$40 · 1.05M Ctx</text>
+    <text x="110" y="444" fill="#cbd5e1" font-size="17">Codex wire_api="responses"</text>
+
+    <rect x="438" y="274" width="325" height="190" rx="14" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+    <text x="462" y="318" fill="#94a3b8" font-size="20" font-weight="700">Gemini 4 Four Editions</text>
+    <text x="462" y="370" fill="#4ade80" font-size="38" font-weight="800">$1.5–$4 M</text>
+    <text x="462" y="410" fill="#86efac" font-size="20">Hydrogen · Neon · Carbon · Argon</text>
+    <text x="462" y="444" fill="#cbd5e1" font-size="17">1.05M Context · EU VAT Ready</text>
+
+    <rect x="790" y="274" width="325" height="190" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+    <text x="814" y="318" fill="#94a3b8" font-size="20" font-weight="700">Relay Survival Warning</text>
+    <text x="814" y="370" fill="#fbbf24" font-size="38" font-weight="800">46.5% Live</text>
+    <text x="814" y="410" fill="#fde68a" font-size="20">361 Online / 413 Offline ≥3d</text>
+    <text x="814" y="444" fill="#cbd5e1" font-size="17">Verify live green at jvlangai.com</text>
+  </g>
+  <text x="86" y="544" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">Live Config Generator &amp; Pricing → https://jvlangai.com/tools/config-generator</text>
+</svg>
