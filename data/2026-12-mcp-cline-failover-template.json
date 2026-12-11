@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2026-12-11",
+  "license": "MIT",
+  "note": "Zero-credential failover routing template for Cline / Cursor / Claude Code / MCP clients. Replace placeholder base URLs only after checking live 30d green uptime at https://jvlangai.com/alive",
+  "snapshotMetrics": {
+    "monitoredRelays": 775,
+    "onlineRelays": 360,
+    "survivalRatePct": 46.5,
+    "down3PlusDays": 413,
+    "liveCheckUrl": "https://jvlangai.com/alive?utm_source=gh_json&utm_campaign=g1030-29",
+    "configGeneratorUrl": "https://jvlangai.com/tools/config-generator?utm_source=gh_json&utm_campaign=g1030-29"
+  },
+  "routingPolicy": {
+    "timeoutMs": 12000,
+    "retryOnStatus": [
+      408,
+      429,
+      500,
+      502,
+      503,
+      504
+    ],
+    "maxRetriesPerTier": 1,
+    "circuitBreakerFailThreshold": 3,
+    "cooldownSeconds": 180
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "role": "primary_verified_relay",
+      "models": [
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "gpt-6-1-sol"
+      ],
+      "baseUrl": "https://YOUR_VERIFIED_GREEN_RELAY/v1",
+      "apiKeyEnv": "PRIMARY_RELAY_API_KEY",
+      "verifyBeforeDeposit": "https://jvlangai.com/models/claude-opus-5-5?utm_source=gh_json&utm_campaign=g1030-29"
+    },
+    {
+      "tier": 2,
+      "role": "compliant_cloud_fallback",
+      "models": [
+        "deepseek-v4-pro",
+        "deepseek-v4-1-flash",
+        "glm-5-3"
+      ],
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "apiKeyEnv": "ALIYUN_BAILIAN_API_KEY",
+      "referenceGuide": "https://jvlangai.com/guides/claude-code-coding-plan?utm_source=gh_json&utm_campaign=g1030-29"
+    },
+    {
+      "tier": 3,
+      "role": "budget_high_speed_or_fixed_account",
+      "models": [
+        "gemini-3-8-flash",
+        "qwen3-8-flash"
+      ],
+      "warning": "Gemini 3.8 Flash official API doubles on 2027-01-01 ($0.75/$3.75 -> $1.50/$7.50).",
+      "fixedPriceBackupUrl": "https://jvlangai.com/gpt-recharge?utm_source=gh_json&utm_campaign=g1030-29"
+    }
+  ]
+}

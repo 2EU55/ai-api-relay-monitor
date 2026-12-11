@@ -10,6 +10,9 @@
 
 # AI API 中转站存活榜、防跑路预警与公开报价对比（2026-12-11 实时监测）
 
+- **[2026-12-11 New] MCP / Cline / Cursor 3-Tier Relay Failover & EU VAT Calculator**: [EN](https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-en.html) | [DE 19% MwSt](https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-eea-de.html) | [FR 20% TVA](https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-eea-fr.html) | [ZH](https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-zh.html) | [Sanitized JSON](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-mcp-cline-failover-template.json)
+
+
 [![Daily Monitor](https://img.shields.io/badge/Daily%20Monitor-775%20Providers-blue?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![Alive Rate](https://img.shields.io/badge/Alive%20Rate-46.5%25%20(360%2F775)-brightgreen?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![Warning](https://img.shields.io/badge/3%2B%20Days%20Down-413%20Providers-red?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)

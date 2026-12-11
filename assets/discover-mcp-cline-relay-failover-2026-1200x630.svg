@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="44" y="40" width="1112" height="550" rx="22" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <rect x="76" y="72" width="330" height="36" rx="18" fill="#14532d"/>
+  <text x="96" y="96" fill="#86efac" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">JVLANG AI LIVE BENCHMARK · 2026-12-11</text>
+  <text x="76" y="160" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="40" font-weight="800">MCP / Cline / Cursor Multi-Model Failover</text>
+  <text x="76" y="206" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="24">775 LLM Relays Monitored: Only 360 Online (46.5%) · 413 Down 3+ Days</text>
+  <rect x="76" y="238" width="330" height="145" rx="14" fill="#1e293b" stroke="#334155"/>
+  <text x="98" y="274" fill="#38bdf8" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">TIER 1 · PRIMARY RELAY</text>
+  <text x="98" y="314" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="800">Claude Opus 5.5 $5/$25</text>
+  <text x="98" y="346" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="17">235 live relays · Check 30d green</text>
+  <text x="98" y="370" fill="#86efac" font-family="Segoe UI,Arial,sans-serif" font-size="15">Verify before deposit: jvlangai.com/alive</text>
+
+  <rect x="434" y="238" width="330" height="145" rx="14" fill="#1e293b" stroke="#334155"/>
+  <text x="456" y="274" fill="#f59e0b" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">TIER 2 · COMPLIANT CLOUD</text>
+  <text x="456" y="314" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="800">DeepSeek V4 Pro $1.32/$3.96</text>
+  <text x="456" y="346" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="17">50% Off-Peak · Aliyun / Tencent SLA</text>
+  <text x="456" y="370" fill="#fde68a" font-family="Segoe UI,Arial,sans-serif" font-size="15">EEA: +19% DE MwSt / +20% FR TVA</text>
+
+  <rect x="792" y="238" width="330" height="145" rx="14" fill="#1e293b" stroke="#334155"/>
+  <text x="814" y="274" fill="#a78bfa" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">TIER 3 · ZERO-CONFIG BACKUP</text>
+  <text x="814" y="314" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="800">Gemini 3.8 Flash $0.75/$3.75</text>
+  <text x="814" y="346" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="17">2x Hike on Jan 1, 2027 (20d left)</text>
+  <text x="814" y="370" fill="#c4b5fd" font-family="Segoe UI,Arial,sans-serif" font-size="15">Fixed-cost accounts: /gpt-recharge</text>
+
+  <rect x="76" y="416" width="1046" height="92" rx="14" fill="#0b172a" stroke="url(#accent)" stroke-width="2"/>
+  <text x="104" y="454" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">Zero-Upload Failover Config &amp; Live 360-Relay Green Check</text>
+  <text x="104" y="488" fill="#38bdf8" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600">https://jvlangai.com/alive  ·  https://jvlangai.com/tools/config-generator</text>
+  <text x="76" y="556" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="16">Open Dataset &amp; Failover JSON · MIT License · Updated Daily at jvlangai.com</text>
+</svg>

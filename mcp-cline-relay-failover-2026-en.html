@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>MCP, Cline & Cursor Multi-Model Relay Failover Guide (Dec 2026) — 775-Relay Survival Audit</title>
+  <meta name="description" content="2026-12-11 live audit: only 360 of 775 LLM API relays remain online (46.5%). Build a 3-tier failover config for Claude Opus 5.5, Gemini 4 Argon & DeepSeek V4 Pro." />
+  <link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-en.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="MCP, Cline & Cursor Multi-Model Relay Failover Guide (Dec 2026) — 775-Relay Survival Audit" />
+  <meta property="og:description" content="2026-12-11 live audit: only 360 of 775 LLM API relays remain online (46.5%). Build a 3-tier failover config for Claude Opus 5.5, Gemini 4 Argon & DeepSeek V4 Pro." />
+  <meta property="og:url" content="https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-en.html" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-mcp-cline-relay-failover-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"MCP, Cline & Cursor Multi-Model Relay Failover Guide (Dec 2026)","applicationCategory":"DeveloperApplication","operatingSystem":"Web, macOS, Windows, Linux","url":"https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-en.html","dateModified":"2026-12-11","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-mcp-cline-relay-failover-2026-1200x630.svg","width":1200,"height":630},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do 53.3% of third-party LLM API relays fail within weeks?","acceptedAnswer":{"@type":"Answer","text":"Most low-margin relays rely on unstable upstream reverse pools or shared credit lines; our daily automated probe across 775 relays shows only 360 (46.5%) stay online as of 2026-12-11."}},{"@type":"Question","name":"How do I avoid hidden group multipliers on Claude Opus 5.5?","acceptedAnswer":{"@type":"Answer","text":"Check whether a relay splits official Bedrock/Vertex channels from discounted reverse groups, and compare exact USD official benchmarks ($5/$25) on jvlangai.com/models/claude-opus-5-5."}},{"@type":"Question","name":"What happens to Gemini 3.8 Flash pricing on January 1, 2027?","acceptedAnswer":{"@type":"Answer","text":"Google’s official rate doubles from $0.75/$3.75 to $1.50/$7.50 per 1M tokens (and cache storage doubles to $1.00/M/h), making DeepSeek V4.1 Flash ($0.30/$1.20) a key failover tier."}},{"@type":"Question","name":"Does this calculator or JSON template upload my API keys?","acceptedAnswer":{"@type":"Answer","text":"No. All calculations and failover JSON exports run 100% locally in your browser with placeholder environment variables only."}},{"@type":"Question","name":"Where can I generate ready-to-paste Cline, Codex, and Claude Code configs?","acceptedAnswer":{"@type":"Answer","text":"Use our zero-upload Config Generator at https://jvlangai.com/tools/config-generator with pre-verified partner endpoints."}}]}]}</script>
+  <style>
+    :root { --bg:#0b1220; --card:#111c33; --border:#233354; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --green:#22c55e; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:980px; margin:0 auto; padding:28px 18px 60px; }
+    .langbar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px; font-size:13px; }
+    .langbar a { color:#bae6fd; text-decoration:none; background:#172542; padding:5px 10px; border-radius:999px; border:1px solid var(--border); }
+    h1 { font-size:28px; line-height:1.25; margin:8px 0 12px; color:#f8fafc; }
+    .lead { background:#10223d; border-left:4px solid var(--green); padding:14px 16px; border-radius:8px; font-size:15.5px; color:#f1f5f9; }
+    .hero-img { width:100%; max-width:1200px; height:auto; border-radius:12px; margin:18px 0; border:1px solid var(--border); }
+    .cta-row { display:flex; gap:12px; flex-wrap:wrap; margin:18px 0 24px; }
+    .btn { display:inline-block; padding:11px 18px; border-radius:10px; font-weight:700; text-decoration:none; font-size:14.5px; }
+    .btn-primary { background:#16a34a; color:#ffffff; }
+    .btn-secondary { background:#0284c7; color:#ffffff; }
+    .btn-ghost { background:#1e293b; color:#e2e8f0; border:1px solid #334155; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; margin:20px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { padding:10px 8px; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:#93c5fd; font-weight:700; }
+    td a { color:#38bdf8; text-decoration:none; font-weight:600; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin:12px 0; }
+    label { display:block; font-size:13px; color:var(--muted); margin-bottom:4px; }
+    input, select { width:100%; box-sizing:border-box; padding:9px 10px; border-radius:8px; border:1px solid #334155; background:#0b1220; color:#f8fafc; font-size:14px; }
+    .out { background:#09101d; border:1px solid #22c55e; border-radius:10px; padding:14px; margin-top:14px; font-size:14.5px; }
+    pre { background:#09101d; padding:12px; border-radius:8px; overflow:auto; font-size:12.5px; border:1px solid var(--border); }
+    ol li { margin-bottom:10px; }
+    details { border-bottom:1px solid var(--border); padding:10px 0; }
+    summary { cursor:pointer; font-weight:700; color:#f8fafc; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="langbar">
+      <a href="index.html">← Hub</a>
+      <a href="mcp-cline-relay-failover-2026-en.html">English</a>
+      <a href="mcp-cline-relay-failover-2026-eea-de.html">Deutsch (EEA 19% MwSt)</a>
+      <a href="mcp-cline-relay-failover-2026-eea-fr.html">Français (EEA 20% TVA)</a>
+      <a href="mcp-cline-relay-failover-2026-zh.html">简体中文</a>
+      <a href="https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-mcp-cline-failover-template.json">Download Failover JSON</a>
+    </div>
+    <h1>MCP, Cline & Cursor Multi-Model Relay Failover Guide (Dec 2026)</h1>
+    <p class="lead">As of 2026-12-11, only 360 of 775 monitored LLM API relays are online (46.5%), while 413 have stayed unreachable for 3+ days. Because relays drop offline or alter multipliers daily, verify today’s green uptime on jvlangai.com/alive before topping up any balance.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=gh_pages&amp;utm_campaign=g1030-29" rel="noopener">Check Live 360 Green Relays (/alive) ↗</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/tools/config-generator?utm_source=gh_pages&amp;utm_campaign=g1030-29" rel="noopener">Open Zero-Upload Config Generator ↗</a>
+      <a class="btn btn-ghost" href="https://jvlangai.com/gpt-recharge?utm_source=gh_pages&amp;utm_campaign=g1030-29" rel="noopener">Compare Fixed-Price Accounts (/gpt-recharge) ↗</a>
+    </div>
+    <img class="hero-img" src="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-mcp-cline-relay-failover-2026-1200x630.svg" width="1200" height="630" alt="MCP, Cline & Cursor Multi-Model Relay Failover Guide (Dec 2026)" />
+
+    <div class="card">
+      <h2>2026-12 Flagship Official Pricing vs Live Relay Coverage (360 Online)</h2>
+      <div style="overflow-x:auto">
+        <table>
+          <thead><tr><th>Model</th><th>Official In / Out (1M)</th><th>Cache Read</th><th>Live Relays (2026-12-11)</th><th>Verified Quotes</th></tr></thead>
+          <tbody>
+    <tr>
+      <td><strong>Claude Opus 5.5</strong></td>
+      <td>$5.00 / $25.00</td>
+      <td>$0.50</td>
+      <td>235 relays</td>
+      <td><a href="https://jvlangai.com/models/claude-opus-5-5?utm_source=gh_pages&amp;utm_campaign=g1030-29" rel="noopener">Live Quotes ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>Claude Sonnet 5.5</strong></td>
+      <td>$3.00 / $15.00</td>
+      <td>$0.30</td>
+      <td>201 relays</td>
+      <td><a href="https://jvlangai.com/models/claude-sonnet-5-5?utm_source=gh_pages&amp;utm_campaign=g1030-29" rel="noopener">Live Quotes ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>Gemini 4 Argon</strong></td>
+      <td>$4.00 / $20.00</td>
+      <td>$0.40</td>
+      <td>157 relays</td>
+      <td><a href="https://jvlangai.com/models/gemini-4-argon?utm_source=gh_pages&amp;utm_campaign=g1030-29" rel="noopener">Live Quotes ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>Gemini 3.8 Flash</strong></td>
+      <td>$0.75 / $3.75 (2x Jan 1)</td>
+      <td>$0.075</td>
+      <td>209 relays</td>
+      <td><a href="https://jvlangai.com/models/gemini-3-8-flash?utm_source=gh_pages&amp;utm_campaign=g1030-29" rel="noopener">Live Quotes ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>GPT-6.1 Sol</strong></td>
+      <td>$1.80 / $9.00</td>
+      <td>$0.18</td>
+      <td>131 relays</td>
+      <td><a href="https://jvlangai.com/models/gpt-6-1-sol?utm_source=gh_pages&amp;utm_campaign=g1030-29" rel="noopener">Live Quotes ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>DeepSeek V4 Pro</strong></td>
+      <td>$1.32 / $3.96 (50% off-peak)</td>
+      <td>$0.044</td>
+      <td>189 relays</td>
+      <td><a href="https://jvlangai.com/models/deepseek-v4-pro?utm_source=gh_pages&amp;utm_campaign=g1030-29" rel="noopener">Live Quotes ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>GLM-5.3 (1M ctx)</strong></td>
+      <td>$1.40 / $4.40</td>
+      <td>$0.26</td>
+      <td>205 relays</td>
+      <td><a href="https://jvlangai.com/models/glm-5-3?utm_source=gh_pages&amp;utm_campaign=g1030-29" rel="noopener">Live Quotes ↗</a></td>
+    </tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Interactive Monthly Spend & Failover Savings Estimator (Zero Upload)</h2>
+      <div class="grid">
+        <div>
+          <label for="inM">Monthly Input Tokens (Millions)</label>
+          <input id="inM" type="number" min="1" value="25" />
+        </div>
+        <div>
+          <label for="outM">Monthly Output Tokens (Millions)</label>
+          <input id="outM" type="number" min="1" value="6" />
+        </div>
+        <div>
+          <label for="vat">Region / VAT Mode</label>
+          <select id="vat">
+            <option value="0">Global / US (0% VAT)</option>
+            <option value="0.19" >Germany / EEA (19% MwSt)</option>
+            <option value="0.20" >France / Austria (20% TVA)</option>
+            <option value="0.21">Netherlands / Spain (21% VAT)</option>
+            <option value="0.25">Sweden / Denmark (25% Moms)</option>
+          </select>
+        </div>
+      </div>
+      <div class="out" id="calcOut"></div>
+      <div style="margin-top:12px">
+        <a class="btn btn-ghost" href="https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-mcp-cline-failover-template.json" download>Download Sanitized failover-routing.json</a>
+        <a class="btn btn-primary" href="https://jvlangai.com/?utm_source=gh_pages&amp;utm_campaign=g1030-29" style="margin-left:8px" rel="noopener">Full Price Matrix at jvlangai.com ↗</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>4-Step Zero-Downtime Failover Setup</h2>
+      <ol><li>Audit live green status first: never bind a single unverified relay as your sole Cursor/Cline endpoint when 53.3% of monitored relays fail 3-day uptime checks.</li><li>Separate flagship reasoning from bulk loops: route Claude Opus 5.5 ($5/$25) or Sonnet 5.5 ($3/$15) to Tier-1 verified relays and push high-volume edits to DeepSeek V4 Pro ($1.32/$3.96, 50% off-peak).</li><li>Configure strict HTTP 429/502/503 circuit breakers: fail over within 12s to compliant cloud APIs (Aliyun Bailian / Tencent Cloud) so mid-sprint coding sessions never stall.</li><li>Lock predictable monthly spend: if your team burns >$60/mo on unpredictable relay multipliers, compare fixed-tier Coding Plans or pre-configured accounts on jvlangai.com/gpt-recharge.</li></ol>
+    </div>
+
+    <div class="card">
+      <h2>FAQ</h2>
+      <details open><summary>Why do 53.3% of third-party LLM API relays fail within weeks?</summary><p>Most low-margin relays rely on unstable upstream reverse pools or shared credit lines; our daily automated probe across 775 relays shows only 360 (46.5%) stay online as of 2026-12-11.</p></details><details open><summary>How do I avoid hidden group multipliers on Claude Opus 5.5?</summary><p>Check whether a relay splits official Bedrock/Vertex channels from discounted reverse groups, and compare exact USD official benchmarks ($5/$25) on jvlangai.com/models/claude-opus-5-5.</p></details><details open><summary>What happens to Gemini 3.8 Flash pricing on January 1, 2027?</summary><p>Google’s official rate doubles from $0.75/$3.75 to $1.50/$7.50 per 1M tokens (and cache storage doubles to $1.00/M/h), making DeepSeek V4.1 Flash ($0.30/$1.20) a key failover tier.</p></details><details open><summary>Does this calculator or JSON template upload my API keys?</summary><p>No. All calculations and failover JSON exports run 100% locally in your browser with placeholder environment variables only.</p></details><details open><summary>Where can I generate ready-to-paste Cline, Codex, and Claude Code configs?</summary><p>Use our zero-upload Config Generator at https://jvlangai.com/tools/config-generator with pre-verified partner endpoints.</p></details>
+    </div>
+
+    <p style="font-size:13px;color:var(--muted)">
+      Source: <a style="color:#38bdf8" href="https://jvlangai.com/alive?utm_source=gh_pages&amp;utm_campaign=g1030-29">JvLang AI Live Relay Monitor (775 relays, updated daily)</a> ·
+      <a style="color:#38bdf8" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=gh_pages&amp;utm_campaign=g1030-29">Compliant Cloud Coding Plans</a> ·
+      <a style="color:#38bdf8" href="https://github.com/2EU55/jvlang-relay-cli">Open-Source MIT CLI</a>
+    </p>
+  </div>
+  <script>
+    function recalc(){
+      const inM = Math.max(0, Number(document.getElementById('inM').value)||0);
+      const outM = Math.max(0, Number(document.getElementById('outM').value)||0);
+      const vat = Number(document.getElementById('vat').value)||0;
+      const officialSonnet = (inM*3 + outM*15) * (1 + vat);
+      const tieredMix = (inM*0.35*3 + outM*0.35*15 + inM*0.65*1.32 + outM*0.65*3.96) * (1 + vat);
+      const savings = Math.max(0, officialSonnet - tieredMix);
+      document.getElementById('calcOut').innerHTML =
+        '<strong>100% Direct Claude Sonnet 5.5 (incl. VAT):</strong> $' + officialSonnet.toFixed(2) + '/mo<br>' +
+        '<strong>3-Tier Failover Mix (35% Sonnet 5.5 + 65% DeepSeek V4 Pro):</strong> $' + tieredMix.toFixed(2) + '/mo<br>' +
+        '<strong>Estimated Monthly Savings:</strong> <span style="color:#4ade80;font-weight:800">$' + savings.toFixed(2) + '/mo (' + (officialSonnet>0?((savings/officialSonnet)*100).toFixed(1):'0') + '%)</span>';
+    }
+    ['inM','outM','vat'].forEach(id => document.getElementById(id).addEventListener('input', recalc));
+    recalc();
+  </script>
+</body>
+</html>
