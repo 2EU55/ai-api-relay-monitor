@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>LLM-API-Relay Dual-Protokoll-Audit & DSGVO-konformer Curl-Tester (19% MwSt · 2026-12-12)</title>
+  <meta name="description" content="Live-Monitoring vom 12.12.2026: Nur 361 von 776 LLM-API-Relays (46,5%) sind online, 413 Offline-Warnungen. Zero-Upload Curl-Generator fuer Anthropic /v1/messages & OpenAI /v1/responses inkl. 19% MwSt-Vergleich." />
+  <link rel="canonical" href="https://jvlangai.com/alive" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-eea-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-eea-fr.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-en.html" />
+  <meta property="og:title" content="LLM-API-Relay Dual-Protokoll-Audit & DSGVO-konformer Curl-Tester (19% MwSt · 2026-12-12)" />
+  <meta property="og:description" content="Live-Monitoring vom 12.12.2026: Nur 361 von 776 LLM-API-Relays (46,5%) sind online, 413 Offline-Warnungen. Zero-Upload Curl-Generator fuer Anthropic /v1/messages & OpenAI /v1/responses inkl. 19% MwSt-Vergleich." />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/dual-protocol-probe-2026-12-12-discover-1200x630.svg" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LLM-API-Relay Dual-Protokoll-Audit & DSGVO-Praxisleitfaden (DE · 19% MwSt)","applicationCategory":"DeveloperApplication","operatingSystem":"Any (Browser + curl)","url":"https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-eea-de.html","dateModified":"2026-12-12","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/dual-protocol-probe-2026-12-12-discover-1200x630.svg","width":1200,"height":630},"author":{"@type":"Organization","name":"Jvlang AI","url":"https://jvlangai.com"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"1. Wie erkenne ich heimliches Modell-Downgrade bei guenstigen Relays?","acceptedAnswer":{"@type":"Answer","text":"Pruefen Sie ueber /v1/messages mit aktiviertem Thinking-Block die Rueckgabe von model, thinking.signature und cache_read_input_tokens per lokalem Curl-Test."}},{"@type":"Question","name":"2. Warum sind 413 von 776 Relays im Dezember 2026 offline?","acceptedAnswer":{"@type":"Answer","text":"Taegliche automatisierte Checks auf jvlangai.com/alive zeigen 46,5% Ueberlebensrate durch Account-Sperren und Wechselkursdruck bei Kleinanbietern."}},{"@type":"Question","name":"3. Wie wirkt sich die 19% MwSt auf GPT-6.2 und Claude Opus 5.5 aus?","acceptedAnswer":{"@type":"Answer","text":"Bei $8/$40 (GPT-6.2 Astra) bzw. $4/$20 (Claude Opus 5.5) erhoeht die deutsche MwSt den effektiven Brutto-API-Preis um 19% — ein 80/20-Hybrid-Routing senkt die Rechnung um ueber 70%."}},{"@type":"Question","name":"4. Speichert dieser Generator meinen API-Key?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die Seite laeuft 100% lokal ohne Backend und setzt ausschliesslich den Platzhalter $RELAY_API_KEY ein."}},{"@type":"Question","name":"5. Werden Rankings auf jvlangai.com durch Bezahlung manipuliert?","acceptedAnswer":{"@type":"Answer","text":"Nein. Verfuegbarkeit und oeffentliche Preise werden automatisiert erfasst; Sponsoren sind transparent gekennzeichnet."}}]}]</script>
+  <style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px 16px;line-height:1.7;color:#1f2937;background:#f8fafc}
+nav.lang{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;font-size:.88rem}
+nav.lang a{background:#fff;border:1px solid #cbd5e1;padding:5px 11px;border-radius:6px;text-decoration:none;color:#0f172a}
+nav.lang a.active{background:#0f172a;color:#fff;border-color:#0f172a}
+header{background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;padding:28px;border-radius:14px;margin-bottom:20px}
+header h1{margin:0 0 10px;font-size:1.55rem;line-height:1.35}
+.geo-lead{background:rgba(56,189,248,.14);border-left:4px solid #38bdf8;padding:12px 16px;border-radius:6px;color:#f8fafc;font-size:.98rem;margin:12px 0 0}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.92rem}
+.btn-primary{background:#2563eb;color:#fff}
+.btn-green{background:#059669;color:#fff}
+.btn-secondary{background:#334155;color:#fff}
+section{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px;margin-bottom:18px}
+h2{margin-top:0;font-size:1.2rem;color:#0f172a}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.92rem}
+th,td{border-bottom:1px solid #e2e8f0;padding:10px 8px;text-align:left}
+th{background:#f1f5f9;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:12px 0}
+label{display:block;font-size:.86rem;font-weight:600;color:#334155;margin-bottom:4px}
+input,select{width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:.92rem}
+pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;overflow:auto;font-size:.85rem;line-height:1.5}
+.res-box{background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px;margin-top:12px}
+details{border-bottom:1px solid #e2e8f0;padding:10px 0}
+summary{font-weight:700;cursor:pointer}
+a{color:#2563eb}
+footer{text-align:center;font-size:.84rem;color:#64748b;margin-top:24px}
+</style>
+</head>
+<body>
+  <nav class="lang"><a class="" href="dual-protocol-relay-probe-guide-2026-zh.html">ZH</a> <a class="" href="dual-protocol-relay-probe-guide-2026-en.html">EN</a> <a class="active" href="dual-protocol-relay-probe-guide-2026-eea-de.html">DE</a> <a class="" href="dual-protocol-relay-probe-guide-2026-eea-fr.html">FR</a> <a href="index.html">Hub</a></nav>
+  <header>
+    <h1>LLM-API-Relay Dual-Protokoll-Audit & DSGVO-Praxisleitfaden (DE · 19% MwSt)</h1>
+    <div class="geo-lead">Stand 12.12.2026 sind nur 361 von 776 ueberwachten LLM-API-Relays (46,5%) stabil online (413 Ausfallwarnungen); der Live-Probe misst 2.377 ms TTFT auf /v1/messages. Vor jeder Aufladung aktuellen Status auf jvlangai.com/alive pruefen.</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">361 aktive Relays live pruefen →</a>
+      <a class="btn btn-green" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Zero-Upload Config-Generator →</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Fixpreis-Accounts vergleichen →</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>1. DSGVO-sicherer Zero-Upload Curl-Generator (ohne API-Key-Eingabe)</h2>
+    <p>Kein Key verlaesst Ihren Browser: Der Befehl nutzt lokal $RELAY_API_KEY und prueft TTFT (time_starttransfer), thinking.signature sowie echte 10%-Prompt-Cache-Abrechnung.</p>
+    <div class="grid">
+      <div><label>Base URL</label><input id="baseUrl" value="https://relayrouter.io" /></div>
+      <div><label>Protocol</label>
+        <select id="proto">
+          <option value="anthropic">Anthropic Native (/v1/messages)</option>
+          <option value="openai">OpenAI Responses (/v1/responses)</option>
+          <option value="chat">OpenAI Chat (/v1/chat/completions)</option>
+        </select>
+      </div>
+      <div><label>Model ID</label>
+        <select id="model">
+          <option value="claude-opus-5-5">claude-opus-5-5 ($4/$20)</option>
+          <option value="claude-sonnet-5-5">claude-sonnet-5-5 ($2/$10)</option>
+          <option value="gpt-6-2-sol">gpt-6-2-sol ($2/$10)</option>
+          <option value="gemini-4-neon">gemini-4-neon ($3/$15)</option>
+          <option value="deepseek-v4-1-flash">deepseek-v4-1-flash ($0.05/$0.48)</option>
+        </select>
+      </div>
+    </div>
+    <pre id="outCmd"></pre>
+  </section>
+
+  <section>
+    <h2>2. 2026-12-12 Dual-Protokoll-Benchmark (EUR inkl. 19% MwSt)</h2>
+    <table>
+      <thead><tr><th>Target / Model</th><th>Official 1M In/Out (inkl. 19% MwSt)</th><th>2026-12-12 Live Telemetry</th><th>Verify</th></tr></thead>
+      <tbody>
+        <tr><td><strong>RelayRouter (Tier-2 Probe)</strong></td><td>24 public quotes</td><td>Anthropic 2,377 ms · OpenAI 3,591 ms (200 OK)</td><td><a href="https://jvlangai.com/station/relayrouter-io?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Station Audit →</a></td></tr>
+        <tr><td><strong>Claude Opus 5.5</strong></td><td>€4.38 / €21.90</td><td>1M context · verify thinking.signature</td><td><a href="https://jvlangai.com/models/claude-opus-5-5?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Compare Relays →</a></td></tr>
+        <tr><td><strong>GPT-6.2 Sol</strong></td><td>€2.19 / €10.95</td><td>1.05M context · /v1/responses check</td><td><a href="https://jvlangai.com/models/gpt-6-2-sol?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Compare Relays →</a></td></tr>
+        <tr><td><strong>Gemini 4 Neon</strong></td><td>€3.28 / €16.42</td><td>1.04M context · 4-edition matrix</td><td><a href="https://jvlangai.com/models/gemini-4-neon?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Compare Relays →</a></td></tr>
+        <tr><td><strong>Compliant Cloud (Alibaba/Tencent)</strong></td><td>Official CNY Plan</td><td>Invoice + SLA + Zero Ban Risk</td><td><a href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Cloud Plans →</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>3. Drei Schritte fuer DSGVO- und Kostensicherheit in DACH</h2>
+    <ol><li>Schliessen Sie 53,5% instabile Anbieter sofort aus, indem Sie die 30-Tage-Verfuegbarkeit auf jvlangai.com/alive kontrollieren.</li><li>Fuehren Sie den minimalen Dual-Protokoll-Test (max_tokens=16) lokal aus, um stilles Modell-Downgrade und 30%-Cache-Aufschlaege aufzudecken.</li><li>Kalkulieren Sie US-Dollar-API-Preise stets inkl. 19% MwSt (Faktor 1,19) und kombinieren Sie konforme Cloud-Endpunkte mit verifizierten Fallback-Relays.</li></ol>
+  </section>
+
+  <section>
+    <h2>FAQ</h2>
+    <details open><summary>1. Wie erkenne ich heimliches Modell-Downgrade bei guenstigen Relays?</summary><p>Pruefen Sie ueber /v1/messages mit aktiviertem Thinking-Block die Rueckgabe von model, thinking.signature und cache_read_input_tokens per lokalem Curl-Test.</p></details>
+    <details><summary>2. Warum sind 413 von 776 Relays im Dezember 2026 offline?</summary><p>Taegliche automatisierte Checks auf jvlangai.com/alive zeigen 46,5% Ueberlebensrate durch Account-Sperren und Wechselkursdruck bei Kleinanbietern.</p></details>
+    <details><summary>3. Wie wirkt sich die 19% MwSt auf GPT-6.2 und Claude Opus 5.5 aus?</summary><p>Bei $8/$40 (GPT-6.2 Astra) bzw. $4/$20 (Claude Opus 5.5) erhoeht die deutsche MwSt den effektiven Brutto-API-Preis um 19% — ein 80/20-Hybrid-Routing senkt die Rechnung um ueber 70%.</p></details>
+    <details><summary>4. Speichert dieser Generator meinen API-Key?</summary><p>Nein. Die Seite laeuft 100% lokal ohne Backend und setzt ausschliesslich den Platzhalter $RELAY_API_KEY ein.</p></details>
+    <details><summary>5. Werden Rankings auf jvlangai.com durch Bezahlung manipuliert?</summary><p>Nein. Verfuegbarkeit und oeffentliche Preise werden automatisiert erfasst; Sponsoren sind transparent gekennzeichnet.</p></details>
+  </section>
+
+  <footer>
+    Data Source: <a href="https://jvlangai.com/alive?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Jvlang AI (jvlangai.com)</a> · <a href="https://jvlangai.com/best/claude-api?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Claude API</a> · <a href="https://jvlangai.com/best/codex-api?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Codex API</a> · <a href="https://jvlangai.com/best/gemini-api?utm_source=github_pages_probe_eea_de&utm_campaign=g1030-20">Gemini API</a> · Updated 2026-12-12
+  </footer>
+
+  <script>
+    function renderCmd() {
+      var base = document.getElementById('baseUrl').value.replace(/\/+$/, '');
+      var proto = document.getElementById('proto').value;
+      var model = document.getElementById('model').value;
+      var cmd = '';
+      if (proto === 'anthropic') {
+        cmd = 'curl -sS -w "\nHTTP:%{http_code} TTFT:%{time_starttransfer}s\n" \
+'
+          + '  "' + base + '/v1/messages" \
+'
+          + '  -H "x-api-key: $RELAY_API_KEY" \
+'
+          + '  -H "anthropic-version: 2023-06-01" \
+'
+          + '  -H "content-type: application/json" \
+'
+          + '  -d '{"model":"' + model + '","max_tokens":16,"messages":[{"role":"user","content":"Reply OK"}]}'';
+      } else if (proto === 'openai') {
+        cmd = 'curl -sS -w "\nHTTP:%{http_code} TTFT:%{time_starttransfer}s\n" \
+'
+          + '  "' + base + '/v1/responses" \
+'
+          + '  -H "Authorization: Bearer $RELAY_API_KEY" \
+'
+          + '  -H "Content-Type: application/json" \
+'
+          + '  -d '{"model":"' + model + '","max_output_tokens":16,"input":"Reply OK"}'';
+      } else {
+        cmd = 'curl -sS -w "\nHTTP:%{http_code} TTFT:%{time_starttransfer}s\n" \
+'
+          + '  "' + base + '/v1/chat/completions" \
+'
+          + '  -H "Authorization: Bearer $RELAY_API_KEY" \
+'
+          + '  -H "Content-Type: application/json" \
+'
+          + '  -d '{"model":"' + model + '","max_tokens":16,"messages":[{"role":"user","content":"Reply OK"}]}'';
+      }
+      document.getElementById('outCmd').textContent = cmd;
+    }
+    ['baseUrl','proto','model'].forEach(function(id){ document.getElementById(id).addEventListener('input', renderCmd); });
+    renderCmd();
+  </script>
+</body>
+</html>

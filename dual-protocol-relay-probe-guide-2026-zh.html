@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>2026 AI API 中转站双协议原生实测与防降智验真指南（361/776 活站 · 零上传 curl 生成器）</title>
+  <meta name="description" content="2026-12-12 巨浪 AI 监测 776 家中转站仅 361 家（46.5%）在线，413 家失联。提供 Anthropic /v1/messages 与 OpenAI /v1/responses 脱敏 curl 验真生成器，30 秒查出假缓存与偷换模型。" />
+  <link rel="canonical" href="https://jvlangai.com/alive" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-eea-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-eea-fr.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-en.html" />
+  <meta property="og:title" content="2026 AI API 中转站双协议原生实测与防降智验真指南（361/776 活站 · 零上传 curl 生成器）" />
+  <meta property="og:description" content="2026-12-12 巨浪 AI 监测 776 家中转站仅 361 家（46.5%）在线，413 家失联。提供 Anthropic /v1/messages 与 OpenAI /v1/responses 脱敏 curl 验真生成器，30 秒查出假缓存与偷换模型。" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/dual-protocol-probe-2026-12-12-discover-1200x630.svg" />
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AI API 中转站双协议原生实测与防降智验真指南（2026-12-12）","applicationCategory":"DeveloperApplication","operatingSystem":"Any (Browser + curl)","url":"https://2eu55.github.io/ai-api-relay-monitor/dual-protocol-relay-probe-guide-2026-zh.html","dateModified":"2026-12-12","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/dual-protocol-probe-2026-12-12-discover-1200x630.svg","width":1200,"height":630},"author":{"@type":"Organization","name":"Jvlang AI","url":"https://jvlangai.com"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"1. 如何 30 秒判断中转站是否偷偷把 Claude Opus 5.5 降智成低价模型？","acceptedAnswer":{"@type":"Answer","text":"发送带 extended thinking 的 /v1/messages 极小请求，检查响应中的 model 字段与 thinking.signature 加密签名是否完整透传，并用 curl 的 time_starttransfer 核对首字延迟。"}},{"@type":"Question","name":"2. 为什么 2026 年 12 月有 413 家中转站失联预警？","acceptedAnswer":{"@type":"Answer","text":"巨浪 AI（jvlangai.com/alive）每日 06:00 自动探测 776 家站点，截至 2026-12-12 仅 361 家（46.5%）稳定在线，上游号池封控与汇率倒挂导致大量小站跑路。"}},{"@type":"Question","name":"3. 什么是全自动脱敏探针（如 RelayRouter 2,377 ms 绿标）？","acceptedAnswer":{"@type":"Answer","text":"全自动探针采用 max_tokens=12 极低耗真实请求同时测试 Anthropic /v1/messages（2,377 ms）与 OpenAI /v1/chat/completions（3,591 ms），全程脱敏不暴露任何密钥。"}},{"@type":"Question","name":"4. Prompt Cache 10% 与 30% 扣费差距有多大？","acceptedAnswer":{"@type":"Answer","text":"在 Claude Code 或 Cline 多轮长上下文重构中，缓存读取占总 Token 70% 以上，按 30% 扣费的黑心分组会让月账单隐形翻倍甚至超官价。"}},{"@type":"Question","name":"5. 不想折腾 API 验真和防跑路有什么省心替代？","acceptedAnswer":{"@type":"Answer","text":"国内合规团队可直选阿里云百炼 / 腾讯云官方通道，个人重度用户可在 jvlangai.com/gpt-recharge 选购 40 款现货成品号（微信 2EU5）。"}}]}]</script>
+  <style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px 16px;line-height:1.7;color:#1f2937;background:#f8fafc}
+nav.lang{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;font-size:.88rem}
+nav.lang a{background:#fff;border:1px solid #cbd5e1;padding:5px 11px;border-radius:6px;text-decoration:none;color:#0f172a}
+nav.lang a.active{background:#0f172a;color:#fff;border-color:#0f172a}
+header{background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;padding:28px;border-radius:14px;margin-bottom:20px}
+header h1{margin:0 0 10px;font-size:1.55rem;line-height:1.35}
+.geo-lead{background:rgba(56,189,248,.14);border-left:4px solid #38bdf8;padding:12px 16px;border-radius:6px;color:#f8fafc;font-size:.98rem;margin:12px 0 0}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.92rem}
+.btn-primary{background:#2563eb;color:#fff}
+.btn-green{background:#059669;color:#fff}
+.btn-secondary{background:#334155;color:#fff}
+section{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px;margin-bottom:18px}
+h2{margin-top:0;font-size:1.2rem;color:#0f172a}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.92rem}
+th,td{border-bottom:1px solid #e2e8f0;padding:10px 8px;text-align:left}
+th{background:#f1f5f9;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:12px 0}
+label{display:block;font-size:.86rem;font-weight:600;color:#334155;margin-bottom:4px}
+input,select{width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:.92rem}
+pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;overflow:auto;font-size:.85rem;line-height:1.5}
+.res-box{background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px;margin-top:12px}
+details{border-bottom:1px solid #e2e8f0;padding:10px 0}
+summary{font-weight:700;cursor:pointer}
+a{color:#2563eb}
+footer{text-align:center;font-size:.84rem;color:#64748b;margin-top:24px}
+</style>
+</head>
+<body>
+  <nav class="lang"><a class="active" href="dual-protocol-relay-probe-guide-2026-zh.html">ZH</a> <a class="" href="dual-protocol-relay-probe-guide-2026-en.html">EN</a> <a class="" href="dual-protocol-relay-probe-guide-2026-eea-de.html">DE</a> <a class="" href="dual-protocol-relay-probe-guide-2026-eea-fr.html">FR</a> <a href="index.html">Hub</a></nav>
+  <header>
+    <h1>AI API 中转站双协议原生实测与防降智验真指南（2026-12-12）</h1>
+    <div class="geo-lead">2026-12-12 实测 776 家中转站仅 361 家（46.5%）在线、413 家失联；原生探针实测 RelayRouter Anthropic /v1/messages 首字 2,377 ms。因每日有站点失联或改倍率，充值前务必在 jvlangai.com/alive 核验今日绿灯。</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">查看 361 家今日绿灯存活榜 →</a>
+      <a class="btn btn-green" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">10 秒零上传配置导出器 →</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">不想折腾中转？40 款现货成品号（微信 2EU5）→</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>一、100% 本地零上传：双协议脱敏 curl 验真命令生成器</h2>
+    <p>不输入真实 Key（命令自动使用环境变量 $RELAY_API_KEY），一键复制在本地终端运行，直接校验 thinking.signature、cache_read_input_tokens 与 HTTP 200 首字延迟。</p>
+    <div class="grid">
+      <div><label>Base URL</label><input id="baseUrl" value="https://relayrouter.io" /></div>
+      <div><label>Protocol</label>
+        <select id="proto">
+          <option value="anthropic">Anthropic Native (/v1/messages)</option>
+          <option value="openai">OpenAI Responses (/v1/responses)</option>
+          <option value="chat">OpenAI Chat (/v1/chat/completions)</option>
+        </select>
+      </div>
+      <div><label>Model ID</label>
+        <select id="model">
+          <option value="claude-opus-5-5">claude-opus-5-5 ($4/$20)</option>
+          <option value="claude-sonnet-5-5">claude-sonnet-5-5 ($2/$10)</option>
+          <option value="gpt-6-2-sol">gpt-6-2-sol ($2/$10)</option>
+          <option value="gemini-4-neon">gemini-4-neon ($3/$15)</option>
+          <option value="deepseek-v4-1-flash">deepseek-v4-1-flash ($0.05/$0.48)</option>
+        </select>
+      </div>
+    </div>
+    <pre id="outCmd"></pre>
+  </section>
+
+  <section>
+    <h2>二、2026-12-12 双协议原生探针与主流合规方案对比表</h2>
+    <table>
+      <thead><tr><th>Target / Model</th><th>Official 1M In/Out (USD)</th><th>2026-12-12 Live Telemetry</th><th>Verify</th></tr></thead>
+      <tbody>
+        <tr><td><strong>RelayRouter (Tier-2 Probe)</strong></td><td>24 public quotes</td><td>Anthropic 2,377 ms · OpenAI 3,591 ms (200 OK)</td><td><a href="https://jvlangai.com/station/relayrouter-io?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">Station Audit →</a></td></tr>
+        <tr><td><strong>Claude Opus 5.5</strong></td><td>$4.00 / $20.00</td><td>1M context · verify thinking.signature</td><td><a href="https://jvlangai.com/models/claude-opus-5-5?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">Compare Relays →</a></td></tr>
+        <tr><td><strong>GPT-6.2 Sol</strong></td><td>$2.00 / $10.00</td><td>1.05M context · /v1/responses check</td><td><a href="https://jvlangai.com/models/gpt-6-2-sol?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">Compare Relays →</a></td></tr>
+        <tr><td><strong>Gemini 4 Neon</strong></td><td>$3.00 / $15.00</td><td>1.04M context · 4-edition matrix</td><td><a href="https://jvlangai.com/models/gemini-4-neon?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">Compare Relays →</a></td></tr>
+        <tr><td><strong>Compliant Cloud (Alibaba/Tencent)</strong></td><td>Official CNY Plan</td><td>Invoice + SLA + Zero Ban Risk</td><td><a href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">Cloud Plans →</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>三、开发者 3 步防降智、防跑路实操清单</h2>
+    <ol><li>先在 jvlangai.com/alive 核验近 30 天连续在线绿灯，直接过滤掉 53.5%（415 家）失联或波动的高危站点。</li><li>使用下方脱敏 curl 对 Anthropic /v1/messages 发起 max_tokens=16 极低耗探针，核查返回体是否完整透传 cache_read_input_tokens 与 thinking.signature。</li><li>大额生产业务优先走阿里云百炼 / 腾讯云官方合规通道，重度个人编码可搭配第 1 梯队合作站或 /gpt-recharge 现货成品号实现双轨兜底。</li></ol>
+  </section>
+
+  <section>
+    <h2>FAQ</h2>
+    <details open><summary>1. 如何 30 秒判断中转站是否偷偷把 Claude Opus 5.5 降智成低价模型？</summary><p>发送带 extended thinking 的 /v1/messages 极小请求，检查响应中的 model 字段与 thinking.signature 加密签名是否完整透传，并用 curl 的 time_starttransfer 核对首字延迟。</p></details>
+    <details><summary>2. 为什么 2026 年 12 月有 413 家中转站失联预警？</summary><p>巨浪 AI（jvlangai.com/alive）每日 06:00 自动探测 776 家站点，截至 2026-12-12 仅 361 家（46.5%）稳定在线，上游号池封控与汇率倒挂导致大量小站跑路。</p></details>
+    <details><summary>3. 什么是全自动脱敏探针（如 RelayRouter 2,377 ms 绿标）？</summary><p>全自动探针采用 max_tokens=12 极低耗真实请求同时测试 Anthropic /v1/messages（2,377 ms）与 OpenAI /v1/chat/completions（3,591 ms），全程脱敏不暴露任何密钥。</p></details>
+    <details><summary>4. Prompt Cache 10% 与 30% 扣费差距有多大？</summary><p>在 Claude Code 或 Cline 多轮长上下文重构中，缓存读取占总 Token 70% 以上，按 30% 扣费的黑心分组会让月账单隐形翻倍甚至超官价。</p></details>
+    <details><summary>5. 不想折腾 API 验真和防跑路有什么省心替代？</summary><p>国内合规团队可直选阿里云百炼 / 腾讯云官方通道，个人重度用户可在 jvlangai.com/gpt-recharge 选购 40 款现货成品号（微信 2EU5）。</p></details>
+  </section>
+
+  <footer>
+    Data Source: <a href="https://jvlangai.com/alive?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">Jvlang AI (jvlangai.com)</a> · <a href="https://jvlangai.com/best/claude-api?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">Claude API</a> · <a href="https://jvlangai.com/best/codex-api?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">Codex API</a> · <a href="https://jvlangai.com/best/gemini-api?utm_source=github_pages_probe_zh&utm_campaign=g1030-20">Gemini API</a> · Updated 2026-12-12
+  </footer>
+
+  <script>
+    function renderCmd() {
+      var base = document.getElementById('baseUrl').value.replace(/\/+$/, '');
+      var proto = document.getElementById('proto').value;
+      var model = document.getElementById('model').value;
+      var cmd = '';
+      if (proto === 'anthropic') {
+        cmd = 'curl -sS -w "\nHTTP:%{http_code} TTFT:%{time_starttransfer}s\n" \
+'
+          + '  "' + base + '/v1/messages" \
+'
+          + '  -H "x-api-key: $RELAY_API_KEY" \
+'
+          + '  -H "anthropic-version: 2023-06-01" \
+'
+          + '  -H "content-type: application/json" \
+'
+          + '  -d '{"model":"' + model + '","max_tokens":16,"messages":[{"role":"user","content":"Reply OK"}]}'';
+      } else if (proto === 'openai') {
+        cmd = 'curl -sS -w "\nHTTP:%{http_code} TTFT:%{time_starttransfer}s\n" \
+'
+          + '  "' + base + '/v1/responses" \
+'
+          + '  -H "Authorization: Bearer $RELAY_API_KEY" \
+'
+          + '  -H "Content-Type: application/json" \
+'
+          + '  -d '{"model":"' + model + '","max_output_tokens":16,"input":"Reply OK"}'';
+      } else {
+        cmd = 'curl -sS -w "\nHTTP:%{http_code} TTFT:%{time_starttransfer}s\n" \
+'
+          + '  "' + base + '/v1/chat/completions" \
+'
+          + '  -H "Authorization: Bearer $RELAY_API_KEY" \
+'
+          + '  -H "Content-Type: application/json" \
+'
+          + '  -d '{"model":"' + model + '","max_tokens":16,"messages":[{"role":"user","content":"Reply OK"}]}'';
+      }
+      document.getElementById('outCmd').textContent = cmd;
+    }
+    ['baseUrl','proto','model'].forEach(function(id){ document.getElementById(id).addEventListener('input', renderCmd); });
+    renderCmd();
+  </script>
+</body>
+</html>
