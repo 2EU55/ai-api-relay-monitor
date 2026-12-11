@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Dify / n8n / LobeChat 429 Failover & Trae / Cursor BYOK Fix + 30s L1-L3 Fake-Model Audit (2026)</title>
+  <meta name="description" content="Fix Cursor Anthropic BYOK 401 conflicts, Trae Full URL 404s, n8n 429 loops, and run a 30-second L1-L3 relay model spoofing & cache-stripping audit across 360 online relays." />
+  <link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-en.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-eea-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-eea-fr.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-zh.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-en.html" />
+  <meta property="og:title" content="Dify / n8n / LobeChat 429 Failover & Trae / Cursor BYOK Fix + 30s L1-L3 Fake-Model Audit (2026)" />
+  <meta property="og:description" content="Fix Cursor Anthropic BYOK 401 conflicts, Trae Full URL 404s, n8n 429 loops, and run a 30-second L1-L3 relay model spoofing & cache-stripping audit across 360 online relays." />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-byok-failover-fake-audit-2026-1200x630.svg" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Dify / n8n / LobeChat 429 Failover & Trae / Cursor BYOK Fix + 30s L1-L3 Fake-Model Audit (2026)",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web, macOS, Windows, Linux",
+      "url": "https://jvlangai.com/tools/config-generator",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-byok-failover-fake-audit-2026-1200x630.svg",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{"@type":"Question","name":"Why does Cursor throw 401 Unauthorized when I enable Override OpenAI Base URL with Claude?","acceptedAnswer":{"@type":"Answer","text":"Cursor applies the overridden Base URL globally, colliding with native Anthropic BYOK keys. Route all models through one OpenAI-compatible gateway or LiteLLM proxy."}},{"@type":"Question","name":"How do I stop n8n AI Agent loops from hitting HTTP 429?","acceptedAnswer":{"@type":"Answer","text":"Add SplitInBatches (batch size 2–3) plus a 1.5s Wait node and configure a secondary relay fallback in LiteLLM."}},{"@type":"Question","name":"How can I tell if a cheap relay is spoofing Claude Opus 5.5 or GPT-6.2?","acceptedAnswer":{"@type":"Answer","text":"Run the L1-L3 audit: check cache_read_input_tokens, tool-calling fidelity, and a 100K-token needle test, and avoid unverified relays missing from jvlangai.com/alive."}},{"@type":"Question","name":"Which European gateways support GDPR zero-retention for Dify and n8n?","acceptedAnswer":{"@type":"Answer","text":"EU-hosted gateways such as EUrouter and Nodion AI Gateway provide GDPR-aligned routing; always pair them with automated uptime monitoring."}},{"@type":"Question","name":"Is there a free open-source CLI to check relay uptime without tracking?","acceptedAnswer":{"@type":"Answer","text":"Yes, 2EU55/jvlang-relay-cli is MIT-licensed, zero-tracking, and reads live uptime stats directly from jvlangai.com."}}]
+    }
+  ]
+  </script>
+  <style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 980px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1f2937; background: #f8fafc; }
+  nav.lang { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; font-size: 0.88rem; }
+  nav.lang a { background: #fff; border: 1px solid #cbd5e1; padding: 4px 10px; border-radius: 6px; text-decoration: none; color: #0f172a; }
+  nav.lang a.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+  header { background: #0f172a; color: #fff; padding: 26px; border-radius: 12px; margin-bottom: 18px; }
+  header h1 { margin: 0 0 10px; font-size: 1.52rem; line-height: 1.35; }
+  .geo-lead { background: #1e293b; border-left: 4px solid #38bdf8; padding: 12px 16px; border-radius: 6px; color: #f8fafc; font-size: 0.97rem; margin: 12px 0 0; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+  .btn-primary { background: #2563eb; color: #fff; }
+  .btn-green { background: #059669; color: #fff; }
+  .btn-secondary { background: #334155; color: #fff; }
+  section { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px; margin-bottom: 18px; }
+  h2 { margin-top: 0; font-size: 1.18rem; color: #0f172a; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.9rem; }
+  th, td { border-bottom: 1px solid #e2e8f0; padding: 9px 8px; text-align: left; }
+  th { background: #f1f5f9; font-weight: 600; }
+  .calc-box { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 12px; }
+  .calc-box label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; }
+  .calc-box select, .calc-box input { width: 100%; padding: 8px; border: 1px solid #94a3b8; border-radius: 6px; font-size: 0.92rem; box-sizing: border-box; }
+  .calc-res { grid-column: 1 / -1; background: #0f172a; color: #f8fafc; padding: 14px; border-radius: 8px; font-size: 0.95rem; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 8px; overflow-x: auto; font-size: 0.84rem; }
+  details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  a { color: #2563eb; }
+  .hero-img { width: 100%; height: auto; border-radius: 10px; border: 1px solid #e2e8f0; margin-bottom: 18px; }
+  footer { text-align: center; font-size: 0.84rem; color: #64748b; margin-top: 22px; }
+</style>
+</head>
+<body>
+  <nav class="lang">
+    <a href="index.html">🏠 Hub</a>
+    <a href="byok-failover-and-fake-model-audit-2026-en.html" class="active">🌐 English</a>
+    <a href="byok-failover-and-fake-model-audit-2026-eea-de.html" class="">🇩🇪 EEA Deutsch (DSGVO)</a>
+    <a href="byok-failover-and-fake-model-audit-2026-eea-fr.html" class="">🇫🇷 EEA Français (RGPD)</a>
+    <a href="byok-failover-and-fake-model-audit-2026-zh.html" class="">🇨🇳 中文</a>
+  </nav>
+
+  <header>
+    <h1>Dify / n8n / Trae / Cursor BYOK 429 Failover & 30-Second Fake-Model L1-L3 Self-Audit</h1>
+    <div class="geo-lead">Across 775 monitored AI API relays, 415 (53.5%) are offline and 9.1%–14.4% of active quotes omit Prompt Caching multipliers. Before wiring Dify, n8n, LobeChat, Cursor, or Trae BYOK, filter dead relays on jvlangai.com/alive and run the 3-level L1-L3 spoofing audit below.</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/tools/config-generator?utm_source=gh_pages&utm_campaign=g1030-20&utm_content=pb059_pb060_en">10s Config Generator →</a>
+      <a class="btn btn-green" href="https://jvlangai.com/alive?utm_source=gh_pages&utm_campaign=g1030-20&utm_content=pb059_pb060_en">Filter 360 Alive Relays →</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=gh_pages&utm_campaign=g1030-20&utm_content=pb059_pb060_en">Verified Cloud & Coding Plans →</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/gpt-recharge?utm_source=gh_pages&utm_campaign=g1030-20&utm_content=pb059_pb060_en">Prepaid Plus/Pro Accounts →</a>
+    </div>
+  </header>
+
+  <img class="hero-img" src="assets/discover-byok-failover-fake-audit-2026-1200x630.svg" alt="Dify / n8n / LobeChat 429 Failover & Trae / Cursor BYOK Fix + 30s L1-L3 Fake-Model Audit (2026)" width="1200" height="630" />
+
+  <section>
+    <h2>1. IDE & Workflow BYOK Compatibility & Error Matrix (2026-12)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Client / Workflow</th>
+          <th>Common Failure Mode</th>
+          <th>Verified Production Fix</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Cursor</strong></td><td>Override OpenAI Base URL collides with Anthropic BYOK (<code>401 Unauthorized</code>)</td><td>Disable Anthropic key when routing via unified OpenAI-compatible relay, or isolate via LiteLLM local proxy</td></tr>
+        <tr><td><strong>Trae</strong></td><td><code>404</code> on <code>/v1/v1/chat/completions</code> or SOLO Auto silently falls back to default</td><td>Toggle <code>Full URL</code> explicitly and pin custom model IDs in project rules</td></tr>
+        <tr><td><strong>Windsurf</strong></td><td>Native custom Base URL blocked on free/standard tiers</td><td>Use OpenAI-compatible local gateway or switch agent loops to Cline / OpenCode BYOK</td></tr>
+        <tr><td><strong>Dify</strong></td><td><code>400 / 429</code> on high-concurrency agent workflows</td><td>Use <code>OpenAI-API-compatible</code> plugin with explicit <code>/v1</code> + LiteLLM fallback pool</td></tr>
+        <tr><td><strong>n8n</strong></td><td>HTTP <code>429 Rate Limit</code> in loop nodes</td><td>Insert <code>SplitInBatches (size=3)</code> + <code>Wait (1.5s)</code> + retry on 429/502</td></tr>
+        <tr><td><strong>LobeChat</strong></td><td>Stream truncation or CORS / proxy mismatch</td><td>Set <code>OPENAI_PROXY_URL=https://&lt;verified-relay&gt;/v1</code> server-side with SSE enabled</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. 30-Second L1-L3 Relay Spoofing & Downgrade Self-Audit + Failover YAML</h2>
+    <p>Always eliminate the 53.5% offline relays on jvlangai.com/alive before running L1–L3 probes on a new endpoint.</p>
+    <ol><li><strong>L1 Protocol & Caching Probe:</strong> Inspect raw JSON response headers and <code>usage.cache_read_input_tokens</code>; if a relay strips <code>tools</code> or returns zero cache hits on repeated 2K-token prefixes, abort immediately.</li>
+<li><strong>L2 Behavioral & Reasoning Fingerprint:</strong> Send a deterministic multi-constraint JSON + code-diff prompt; cross-family spoofing fails strict schema adherence and produces mismatched latency signatures.</li>
+<li><strong>L3 100K+ Context Needle Test:</strong> Embed a unique token at 85% depth of a 100K context window; downgraded relays silently truncate context at 32K.</li>
+<li><strong>Failover Lock-In:</strong> Export a sanitized dual-track config (verified green-light relay + compliant cloud backup) from <a href="https://jvlangai.com/tools/config-generator?utm_campaign=g1030-20">jvlangai.com/tools/config-generator</a>.</li></ol>
+    <pre><code># Sanitized LiteLLM 429 Failover Template (No Hardcoded Keys)
+model_list:
+  - model_name: flagship-coding
+    litellm_params:
+      model: openai/claude-opus-5-5
+      api_base: os.environ/PRIMARY_RELAY_BASE_URL   # Verify green-light at jvlangai.com/alive
+      api_key: os.environ/PRIMARY_RELAY_API_KEY
+  - model_name: flagship-coding
+    litellm_params:
+      model: openai/gpt-6.2-sol
+      api_base: os.environ/BACKUP_CLOUD_BASE_URL    # Alibaba / Tencent / EUrouter / Sidrune
+      api_key: os.environ/BACKUP_CLOUD_API_KEY
+router_settings:
+  num_retries: 2
+  allowed_fails: 1
+  cooldown_time: 60</code></pre>
+  </section>
+
+  <section>
+    <h2>3. Frequently Asked Questions (5 FAQ)</h2>
+    <details open><summary>Why does Cursor throw 401 Unauthorized when I enable Override OpenAI Base URL with Claude?</summary><p>Cursor applies the overridden Base URL globally, colliding with native Anthropic BYOK keys. Route all models through one OpenAI-compatible gateway or LiteLLM proxy.</p></details>
+<details open><summary>How do I stop n8n AI Agent loops from hitting HTTP 429?</summary><p>Add SplitInBatches (batch size 2–3) plus a 1.5s Wait node and configure a secondary relay fallback in LiteLLM.</p></details>
+<details open><summary>How can I tell if a cheap relay is spoofing Claude Opus 5.5 or GPT-6.2?</summary><p>Run the L1-L3 audit: check cache_read_input_tokens, tool-calling fidelity, and a 100K-token needle test, and avoid unverified relays missing from jvlangai.com/alive.</p></details>
+<details open><summary>Which European gateways support GDPR zero-retention for Dify and n8n?</summary><p>EU-hosted gateways such as EUrouter and Nodion AI Gateway provide GDPR-aligned routing; always pair them with automated uptime monitoring.</p></details>
+<details open><summary>Is there a free open-source CLI to check relay uptime without tracking?</summary><p>Yes, 2EU55/jvlang-relay-cli is MIT-licensed, zero-tracking, and reads live uptime stats directly from jvlangai.com.</p></details>
+  </section>
+
+  <footer>
+    <p>Updated 2026-12-12 · Jvlang AI Open Relay Audit · <a href="https://github.com/2EU55/jvlang-relay-cli">MIT Open-Source CLI (jvlang-relay-cli)</a> · <a href="https://jvlangai.com/alive?utm_campaign=g1030-20">jvlangai.com/alive</a></p>
+  </footer>
+</body>
+</html>

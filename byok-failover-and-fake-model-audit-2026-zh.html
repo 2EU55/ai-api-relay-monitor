@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Dify / n8n / LobeChat 429 容灾与 Trae / Cursor BYOK 避坑 + 中转站掺水降智 L1-L3 30秒自检（2026）</title>
+  <meta name="description" content="解决 Cursor Override Base URL 与 Anthropic BYOK 401 冲突、Trae Full URL 404、n8n 429 限流，并附 30 秒中转站模型掺水/降智 L1-L3 自检清单与 LiteLLM 容灾模板。" />
+  <link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-eea-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-eea-fr.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-zh.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/byok-failover-and-fake-model-audit-2026-en.html" />
+  <meta property="og:title" content="Dify / n8n / LobeChat 429 容灾与 Trae / Cursor BYOK 避坑 + 中转站掺水降智 L1-L3 30秒自检（2026）" />
+  <meta property="og:description" content="解决 Cursor Override Base URL 与 Anthropic BYOK 401 冲突、Trae Full URL 404、n8n 429 限流，并附 30 秒中转站模型掺水/降智 L1-L3 自检清单与 LiteLLM 容灾模板。" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-byok-failover-fake-audit-2026-1200x630.svg" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Dify / n8n / LobeChat 429 容灾与 Trae / Cursor BYOK 避坑 + 中转站掺水降智 L1-L3 30秒自检（2026）",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web, macOS, Windows, Linux",
+      "url": "https://jvlangai.com/tools/config-generator",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-byok-failover-fake-audit-2026-1200x630.svg",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{"@type":"Question","name":"Cursor 开启 Override OpenAI Base URL 后为什么 Claude BYOK 报 401 Unauthorized？","acceptedAnswer":{"@type":"Answer","text":"Cursor 的 Base URL 覆写会全局生效，与原生 Anthropic Key 冲突。请关闭原生 Anthropic Key 统一走 OpenAI 兼容聚合站，或通过本地 LiteLLM 代理分流。"}},{"@type":"Question","name":"Trae 接入中转站为什么总报 404 或 SOLO Auto 自动回退？","acceptedAnswer":{"@type":"Answer","text":"Trae 拼接路径易出现 /v1/v1 重复，需明确开启 Full URL 开关并在规则中锁定模型 ID。"}},{"@type":"Question","name":"n8n 工作流跑批量 Agent 频报 429 怎么解决？","acceptedAnswer":{"@type":"Answer","text":"在循环节点前加入 SplitInBatches（每批 2~3 条）+ Wait（1.5 秒），并在底层用 LiteLLM 配置主备双站 429 自动切换。"}},{"@type":"Question","name":"如何快速判断一家低价中转站有没有给 Claude Opus 5.5 / GPT-6.2 掺水？","acceptedAnswer":{"@type":"Answer","text":"按 L1（缓存/工具透传）、L2（严格 Schema 推理）、L3（100K 深度召回）30 秒自检，并优先在 jvlangai.com/alive 选择连续 30 天在线的绿灯站。"}},{"@type":"Question","name":"不想折腾 API 和自检，个人怎么稳定用上 Claude Pro / ChatGPT Plus / Codex？","acceptedAnswer":{"@type":"Answer","text":"WildCard 虚拟卡停服后，可直接前往 jvlangai.com/gpt-recharge 选择免绑卡现货成品号与官方代充（¥46 起，微信 2EU5）。"}}]
+    }
+  ]
+  </script>
+  <style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 980px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1f2937; background: #f8fafc; }
+  nav.lang { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; font-size: 0.88rem; }
+  nav.lang a { background: #fff; border: 1px solid #cbd5e1; padding: 4px 10px; border-radius: 6px; text-decoration: none; color: #0f172a; }
+  nav.lang a.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+  header { background: #0f172a; color: #fff; padding: 26px; border-radius: 12px; margin-bottom: 18px; }
+  header h1 { margin: 0 0 10px; font-size: 1.52rem; line-height: 1.35; }
+  .geo-lead { background: #1e293b; border-left: 4px solid #38bdf8; padding: 12px 16px; border-radius: 6px; color: #f8fafc; font-size: 0.97rem; margin: 12px 0 0; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+  .btn-primary { background: #2563eb; color: #fff; }
+  .btn-green { background: #059669; color: #fff; }
+  .btn-secondary { background: #334155; color: #fff; }
+  section { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px; margin-bottom: 18px; }
+  h2 { margin-top: 0; font-size: 1.18rem; color: #0f172a; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.9rem; }
+  th, td { border-bottom: 1px solid #e2e8f0; padding: 9px 8px; text-align: left; }
+  th { background: #f1f5f9; font-weight: 600; }
+  .calc-box { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 12px; }
+  .calc-box label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; }
+  .calc-box select, .calc-box input { width: 100%; padding: 8px; border: 1px solid #94a3b8; border-radius: 6px; font-size: 0.92rem; box-sizing: border-box; }
+  .calc-res { grid-column: 1 / -1; background: #0f172a; color: #f8fafc; padding: 14px; border-radius: 8px; font-size: 0.95rem; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 8px; overflow-x: auto; font-size: 0.84rem; }
+  details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  a { color: #2563eb; }
+  .hero-img { width: 100%; height: auto; border-radius: 10px; border: 1px solid #e2e8f0; margin-bottom: 18px; }
+  footer { text-align: center; font-size: 0.84rem; color: #64748b; margin-top: 22px; }
+</style>
+</head>
+<body>
+  <nav class="lang">
+    <a href="index.html">🏠 Hub</a>
+    <a href="byok-failover-and-fake-model-audit-2026-en.html" class="">🌐 English</a>
+    <a href="byok-failover-and-fake-model-audit-2026-eea-de.html" class="">🇩🇪 EEA Deutsch (DSGVO)</a>
+    <a href="byok-failover-and-fake-model-audit-2026-eea-fr.html" class="">🇫🇷 EEA Français (RGPD)</a>
+    <a href="byok-failover-and-fake-model-audit-2026-zh.html" class="active">🇨🇳 中文</a>
+  </nav>
+
+  <header>
+    <h1>Dify / n8n / Trae / Cursor BYOK 429 容灾与中转站掺水降智 L1-L3 30 秒自检清单</h1>
+    <div class="geo-lead">2026-12-12 巨浪 AI 实测 775 家中转站仅 360 家在线（46.5%），且 9.1%~14.4% 报价缺标 Prompt Caching 倍率。配置 Dify/n8n/LobeChat/Cursor/Trae 前，先在 jvlangai.com/alive 剔除 415 家失联站，再按 L1-L3 三步验真防掺水。</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/tools/config-generator?utm_source=gh_pages&utm_campaign=g1030-20&utm_content=pb059_pb060_zh">10秒导出免报错配置 →</a>
+      <a class="btn btn-green" href="https://jvlangai.com/alive?utm_source=gh_pages&utm_campaign=g1030-20&utm_content=pb059_pb060_zh">先查 360 家绿灯活站 →</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=gh_pages&utm_campaign=g1030-20&utm_content=pb059_pb060_zh">合规云/Coding Plan 对比 →</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/gpt-recharge?utm_source=gh_pages&utm_campaign=g1030-20&utm_content=pb059_pb060_zh">免配置成品号 ¥46 起 →</a>
+    </div>
+  </header>
+
+  <img class="hero-img" src="assets/discover-byok-failover-fake-audit-2026-1200x630.svg" alt="Dify / n8n / LobeChat 429 容灾与 Trae / Cursor BYOK 避坑 + 中转站掺水降智 L1-L3 30秒自检（2026）" width="1200" height="630" />
+
+  <section>
+    <h2>1. 六大高频工作流与 AI IDE 自定义中转避坑矩阵</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Client / Workflow</th>
+          <th>高频报错与坑点</th>
+          <th>实测一招根治方案</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Cursor</strong></td><td>Override OpenAI Base URL collides with Anthropic BYOK (<code>401 Unauthorized</code>)</td><td>Disable Anthropic key when routing via unified OpenAI-compatible relay, or isolate via LiteLLM local proxy</td></tr>
+        <tr><td><strong>Trae</strong></td><td><code>404</code> on <code>/v1/v1/chat/completions</code> or SOLO Auto silently falls back to default</td><td>Toggle <code>Full URL</code> explicitly and pin custom model IDs in project rules</td></tr>
+        <tr><td><strong>Windsurf</strong></td><td>Native custom Base URL blocked on free/standard tiers</td><td>Use OpenAI-compatible local gateway or switch agent loops to Cline / OpenCode BYOK</td></tr>
+        <tr><td><strong>Dify</strong></td><td><code>400 / 429</code> on high-concurrency agent workflows</td><td>Use <code>OpenAI-API-compatible</code> plugin with explicit <code>/v1</code> + LiteLLM fallback pool</td></tr>
+        <tr><td><strong>n8n</strong></td><td>HTTP <code>429 Rate Limit</code> in loop nodes</td><td>Insert <code>SplitInBatches (size=3)</code> + <code>Wait (1.5s)</code> + retry on 429/502</td></tr>
+        <tr><td><strong>LobeChat</strong></td><td>Stream truncation or CORS / proxy mismatch</td><td>Set <code>OPENAI_PROXY_URL=https://&lt;verified-relay&gt;/v1</code> server-side with SSE enabled</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. 中转站模型掺水 / 降智 L1-L3 30 秒零安装自检清单 + LiteLLM 容灾模板</h2>
+    <p>重要前提：任何自检前先在 jvlangai.com/alive 排除 53.5% 失联高危站，直接优选已过探针的绿灯合作站（Sidrune AI / RelayRouter / 阿里云百炼 / 腾讯云）。</p>
+    <ol><li><strong>L1 协议与缓存透传验真：</strong>查看接口原始返回 <code>usage.cache_read_input_tokens</code> 与 <code>tools</code> 字段；若连续两次 2K 前缀请求缓存命中为 0 或吞掉工具调用，立刻止损换站。</li>
+<li><strong>L2 行为指纹与复杂推理校验：</strong>发送带严格 JSON Schema + 多文件代码 Diff 约束的测试指令，跨族套壳小模型会在格式约束与首字延迟特征上露馅。</li>
+<li><strong>L3 100K+ 长上下文大海捞针压测：</strong>在 100K 上下文 85% 深度埋入唯一随机码，降智套壳站常在 32K 处静默截断。</li>
+<li><strong>双轨容灾落盘：</strong>通过 <a href="https://jvlangai.com/tools/config-generator?utm_campaign=g1030-20">jvlangai.com/tools/config-generator</a> 10 秒生成「绿灯合作站 + 阿里云/腾讯云合规云」双轨脱敏配置。</li></ol>
+    <pre><code># Sanitized LiteLLM 429 Failover Template (No Hardcoded Keys)
+model_list:
+  - model_name: flagship-coding
+    litellm_params:
+      model: openai/claude-opus-5-5
+      api_base: os.environ/PRIMARY_RELAY_BASE_URL   # Verify green-light at jvlangai.com/alive
+      api_key: os.environ/PRIMARY_RELAY_API_KEY
+  - model_name: flagship-coding
+    litellm_params:
+      model: openai/gpt-6.2-sol
+      api_base: os.environ/BACKUP_CLOUD_BASE_URL    # Alibaba / Tencent / EUrouter / Sidrune
+      api_key: os.environ/BACKUP_CLOUD_API_KEY
+router_settings:
+  num_retries: 2
+  allowed_fails: 1
+  cooldown_time: 60</code></pre>
+  </section>
+
+  <section>
+    <h2>3. 开发者高频 5 问 FAQ</h2>
+    <details open><summary>Cursor 开启 Override OpenAI Base URL 后为什么 Claude BYOK 报 401 Unauthorized？</summary><p>Cursor 的 Base URL 覆写会全局生效，与原生 Anthropic Key 冲突。请关闭原生 Anthropic Key 统一走 OpenAI 兼容聚合站，或通过本地 LiteLLM 代理分流。</p></details>
+<details open><summary>Trae 接入中转站为什么总报 404 或 SOLO Auto 自动回退？</summary><p>Trae 拼接路径易出现 /v1/v1 重复，需明确开启 Full URL 开关并在规则中锁定模型 ID。</p></details>
+<details open><summary>n8n 工作流跑批量 Agent 频报 429 怎么解决？</summary><p>在循环节点前加入 SplitInBatches（每批 2~3 条）+ Wait（1.5 秒），并在底层用 LiteLLM 配置主备双站 429 自动切换。</p></details>
+<details open><summary>如何快速判断一家低价中转站有没有给 Claude Opus 5.5 / GPT-6.2 掺水？</summary><p>按 L1（缓存/工具透传）、L2（严格 Schema 推理）、L3（100K 深度召回）30 秒自检，并优先在 jvlangai.com/alive 选择连续 30 天在线的绿灯站。</p></details>
+<details open><summary>不想折腾 API 和自检，个人怎么稳定用上 Claude Pro / ChatGPT Plus / Codex？</summary><p>WildCard 虚拟卡停服后，可直接前往 jvlangai.com/gpt-recharge 选择免绑卡现货成品号与官方代充（¥46 起，微信 2EU5）。</p></details>
+  </section>
+
+  <footer>
+    <p>更新日期：2026-12-12 · 巨浪 AI 自动化监测（775 站 / 360 在线） · <a href="https://github.com/2EU55/jvlang-relay-cli">MIT Open-Source CLI (jvlang-relay-cli)</a> · <a href="https://jvlangai.com/alive?utm_campaign=g1030-20">jvlangai.com/alive</a></p>
+  </footer>
+</body>
+</html>
