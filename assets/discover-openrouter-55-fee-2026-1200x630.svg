@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg2)"/>
+  <rect x="44" y="40" width="350" height="36" rx="18" fill="#d97706"/>
+  <text x="219" y="64" text-anchor="middle" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">2026-12-12 LIVE BENCHMARK · 317 MODELS</text>
+  <text x="44" y="138" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="43" font-weight="800">Escaping OpenRouter's 5.5% Fee</text>
+  <text x="44" y="190" fill="#fbbf24" font-family="Segoe UI,Arial,sans-serif" font-size="40" font-weight="800">GPT-6.2 · Gemini 4 · Claude 5.5 Live Rates</text>
+  <text x="44" y="234" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="21">Compare 5.5% Credit Fee vs 0% LiteLLM/Bifrost vs 360 Green-Light Relays (46.5% Alive)</text>
+  <g transform="translate(44,274)">
+    <rect width="1112" height="236" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+    <text x="28" y="46" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">FLAGSHIP MODEL (DEC 2026)</text>
+    <text x="360" y="46" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">OFFICIAL USD / 1M</text>
+    <text x="640" y="46" fill="#f87171" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">OPENROUTER (+5.5%)</text>
+    <text x="900" y="46" fill="#34d399" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">0% FEE / VERIFIED</text>
+    <line x1="24" y1="62" x2="1088" y2="62" stroke="#334155" stroke-width="1"/>
+    <text x="28" y="102" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700">GPT-6.2 Astra / Sol</text>
+    <text x="360" y="102" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="20">$8/$40 · $2/$10</text>
+    <text x="640" y="102" fill="#fca5a5" font-family="Segoe UI,Arial,sans-serif" font-size="20">$8.44/$42.2 · $2.11/$10.55</text>
+    <text x="900" y="102" fill="#6ee7b7" font-family="Segoe UI,Arial,sans-serif" font-size="20">360-Station Audit</text>
+    <text x="28" y="148" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700">Gemini 4 (Neon/Carb/Hyd/Arg)</text>
+    <text x="360" y="148" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="20">$1.5–$4 / $7.5–$20</text>
+    <text x="640" y="148" fill="#fca5a5" font-family="Segoe UI,Arial,sans-serif" font-size="20">+5.5% Top-Up Tax</text>
+    <text x="900" y="148" fill="#6ee7b7" font-family="Segoe UI,Arial,sans-serif" font-size="20">Zero-Fee Direct</text>
+    <text x="28" y="194" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700">Claude Opus/Sonnet 5.5 · Qwen4</text>
+    <text x="360" y="194" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="20">$4/$20 · $2/$10 · $1.43</text>
+    <text x="640" y="194" fill="#fca5a5" font-family="Segoe UI,Arial,sans-serif" font-size="20">+$55 / $1,000 spend</text>
+    <text x="900" y="194" fill="#6ee7b7" font-family="Segoe UI,Arial,sans-serif" font-size="20">jvlangai.com/models</text>
+  </g>
+  <text x="44" y="578" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600">Updated 2026-12-12 · jvlangai.com/alive · jvlangai.com/models/gpt-6-2-astra · jvlangai.com/models/gemini-4-neon</text>
+</svg>

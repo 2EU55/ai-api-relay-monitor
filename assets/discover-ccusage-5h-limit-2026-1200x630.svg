@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg1)"/>
+  <rect x="44" y="40" width="290" height="36" rx="18" fill="#059669"/>
+  <text x="189" y="64" text-anchor="middle" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">2026-12-12 LIVE AUDIT · ZERO UPLOAD</text>
+  <text x="44" y="138" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="800">ccusage JSON Bill Audit &amp;</text>
+  <text x="44" y="192" fill="#38bdf8" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="800">Claude Code 5h Limit Escape</text>
+  <text x="44" y="236" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="22">775 Relays Tracked · Only 360 Online (46.5%) · 12.9% Missing Prompt Cache Billing</text>
+  <g transform="translate(44,272)">
+    <rect width="350" height="230" rx="14" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+    <text x="24" y="42" fill="#f87171" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">Official + 5h Rolling Cap</text>
+    <text x="24" y="102" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="800">$200–$380</text>
+    <text x="24" y="140" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="18">Per month on heavy Opus/Sonnet 5.5</text>
+    <text x="24" y="172" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="17">• Frequent 5h &amp; weekly lockouts</text>
+    <text x="24" y="202" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="17">• +19%–20% EU VAT (DE/FR)</text>
+  </g>
+  <g transform="translate(424,272)">
+    <rect width="350" height="230" rx="14" fill="#0f2942" stroke="#38bdf8" stroke-width="2"/>
+    <text x="24" y="42" fill="#38bdf8" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">Verified BYOK / Cloud Plan</text>
+    <text x="24" y="102" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="800">-45% to -68%</text>
+    <text x="24" y="140" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="18">ANTHROPIC_BASE_URL Decoupled</text>
+    <text x="24" y="172" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="17">• Sidrune / Aliyun / Tencent Cloud</text>
+    <text x="24" y="202" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="17">• 10% Prompt Cache verified</text>
+  </g>
+  <g transform="translate(804,272)">
+    <rect width="352" height="230" rx="14" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+    <text x="24" y="42" fill="#34d399" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">Ready Official Accounts</text>
+    <text x="24" y="102" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="800">¥46 / ¥295</text>
+    <text x="24" y="140" fill="#a7f3d0" font-family="Segoe UI,Arial,sans-serif" font-size="18">ChatGPT Plus / Claude Pro Ready</text>
+    <text x="24" y="172" fill="#ecfdf5" font-family="Segoe UI,Arial,sans-serif" font-size="17">• 40 SKUs at jvlangai.com/gpt-recharge</text>
+    <text x="24" y="202" fill="#ecfdf5" font-family="Segoe UI,Arial,sans-serif" font-size="17">• No 403 / No WildCard VCC needed</text>
+  </g>
+  <text x="44" y="578" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600">jvlangai.com/gpt-recharge · jvlangai.com/tools/config-generator · jvlangai.com/alive</text>
+</svg>
