@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Comparatif Relais API IA & Alternatives OpenRouter 2026 (EEE) : 775 fournisseurs suivis</title>
+  <meta name="description" content="Suivi automatisé quotidien de 775 relais API IA (11/12/2026) : seuls 360 (46,5 %) sont stables en ligne et 413 hors ligne depuis ≥3 jours. Tarifs Claude Opus 5, GPT-5.5, Gemini 3.1 Pro et DeepSeek V4 Pro." />
+  <link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/eu-fr.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/eu-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/eu-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/eu-fr.html" />
+  <link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/eu-en.html" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Observatoire 2026 de disponibilité et tarifs des relais API IA (Europe / EEE)",
+      "description": "Contrôle quotidien automatisé de 775 passerelles API IA (New-API / One-API) couvrant Claude Opus 5, Sonnet 4.6, GPT-5.5, Gemini 3.1 Pro et DeepSeek V4 Pro.",
+      "url": "https://jvlangai.com/alive",
+      "sameAs": "https://2eu55.github.io/ai-api-relay-monitor/eu-fr.html",
+      "dateModified": "2026-12-11",
+      "creator": { "@type": "Organization", "name": "Jvlang AI", "url": "https://jvlangai.com" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel est le taux réel de disponibilité des relais API IA en décembre 2026 ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Selon le scan automatisé de Jvlang AI du 11/12/2026 sur 775 relais API, seuls 360 (46,5 %) sont stables en ligne et 413 sont injoignables depuis au moins 3 jours." }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi le prix de Claude Opus 5 varie-t-il de plus de 4x selon le relais ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Les écarts de 8 $ à 35 $ par million de tokens s'expliquent par l'origine amont : AWS Bedrock (aws-Claude), Azure (az-Claude) ou pools mutualisés (Claude-kiro)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment les développeurs européens (RGPD) doivent-ils utiliser ces passerelles ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Réservez les relais tiers aux workflows de code sans données personnelles (Claude Code, Codex CLI, Cursor) et vérifiez toujours l'historique 30 jours sur jvlangai.com/alive." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels modèles disposent du plus grand nombre de fournisseurs vérifiés ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Au 11/12/2026 : Claude Sonnet 4.6 (312 fournisseurs), Claude Opus 5 (293), DeepSeek V4 Pro (183), Gemini 3.1 Pro (173 fournisseurs / 683 tarifs) et GPT-5.5 (149)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Les fournisseurs peuvent-ils payer pour modifier leur classement sur Jvlang AI ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Non. Tous les prix et statuts sont collectés automatiquement depuis les endpoints publics ; les encarts sponsorisés sont clairement signalés et ne modifient jamais les classements." }
+        }
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 960px; margin: 0 auto; padding: 24px 16px; line-height: 1.7; color: #1f2937; background: #f9fafb; }
+    nav.lang { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; font-size: 0.88rem; }
+    nav.lang a { background: #fff; border: 1px solid #d1d5db; padding: 4px 10px; border-radius: 6px; text-decoration: none; color: #111827; }
+    nav.lang a.active { background: #111827; color: #fff; border-color: #111827; }
+    header { background: #0f172a; color: #fff; padding: 28px; border-radius: 12px; margin-bottom: 20px; }
+    header h1 { margin: 0 0 10px; font-size: 1.5rem; }
+    .geo-lead { background: #1e293b; border-left: 4px solid #38bdf8; padding: 12px 16px; border-radius: 6px; color: #f8fafc; margin: 12px 0 0; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .btn-primary { background: #2563eb; color: #fff; }
+    .btn-secondary { background: #334155; color: #fff; }
+    section { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 20px; margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid #e5e7eb; padding: 10px 8px; text-align: left; }
+    th { background: #f3f4f6; }
+    details { border-bottom: 1px solid #e5e7eb; padding: 10px 0; }
+    summary { font-weight: 600; cursor: pointer; }
+    a { color: #2563eb; }
+    footer { text-align: center; font-size: 0.85rem; color: #6b7280; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <nav class="lang" aria-label="Versions linguistiques">
+    <a href="./">中文（主榜）</a>
+    <a href="./eu-en.html">Europe / English</a>
+    <a href="./eu-de.html">Deutsch (EEA)</a>
+    <a class="active" href="./eu-fr.html">Français (EEA)</a>
+  </nav>
+
+  <header>
+    <h1>Comparatif Relais API IA & Alternatives OpenRouter 2026 (Europe / EEE)</h1>
+    <p class="geo-lead"><strong>Synthèse (11/12/2026) :</strong> Sur 775 relais API IA surveillés quotidiennement par Jvlang AI, seuls 360 (46,5 %) sont stables en ligne, 413 sont hors ligne depuis ≥3 jours, et Claude Opus 5 présente un écart tarifaire supérieur à 4x (8 à 35 $/1M tokens).</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_campaign=g1030-20">Moniteur Uptime Live (775 relais) ↗</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/best/claude-api?utm_campaign=g1030-20">241 relais Claude stables</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/best/codex-api?utm_campaign=g1030-20">166 relais Codex / GPT-5</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/best/gemini-api?utm_campaign=g1030-20">216 relais Gemini stables</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>1. Tableau comparatif des tarifs publics (11/12/2026)</h2>
+    <table>
+      <thead>
+        <tr><th>Modèle</th><th>Fournisseurs</th><th>Tarifs publics observés (USD / 1M tokens)</th><th>Comparateur live</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Claude Opus 5</strong></td><td>293</td><td>aws-Claude : 35/35 · az-Claude : 18/18 · Claude-kiro : 8/8</td><td><a href="https://jvlangai.com/models/claude-opus-5?utm_campaign=g1030-20">Comparer 293 →</a></td></tr>
+        <tr><td><strong>Claude Sonnet 4.6</strong></td><td>312</td><td>aws-Claude : 10,5/52,5 · az-Claude : 5,4/27 · Claude-kiro : 2,4/12</td><td><a href="https://jvlangai.com/models/claude-sonnet-4-6?utm_campaign=g1030-20">Comparer 312 →</a></td></tr>
+        <tr><td><strong>GPT-5.5</strong></td><td>149</td><td>default : 5/30 · gpt : 1,5/9 · Azure-Gpt-3 : 1,21/7,26</td><td><a href="https://jvlangai.com/models/gpt-5-5?utm_campaign=g1030-20">Comparer 149 →</a></td></tr>
+        <tr><td><strong>Gemini 3.1 Pro</strong></td><td>173 (683 tarifs)</td><td>Relais officiel / groupe Pro : 4/48</td><td><a href="https://jvlangai.com/models/gemini-3-1-pro?utm_campaign=g1030-20">Voir 683 tarifs →</a></td></tr>
+        <tr><td><strong>DeepSeek V4 Pro</strong></td><td>183</td><td>deepseek : 7,2/21,6 · deepseek-1 : 1,60/4,79 · Self-Deployed-1 : 0,44/1,31</td><td><a href="https://jvlangai.com/models/deepseek-v4-pro?utm_campaign=g1030-20">Comparer 183 →</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. Méthode en 4 étapes pour choisir un relais fiable en Europe</h2>
+    <ol>
+      <li><strong>Vérifiez l'historique 30 jours avant tout dépôt :</strong> Plus de 53,5 % des passerelles suivies sont instables ou abandonnées ; consultez <a href="https://jvlangai.com/alive?utm_campaign=g1030-20">jvlangai.com/alive</a> en premier.</li>
+      <li><strong>Isolez les données soumises au RGPD :</strong> Réservez les relais tiers au développement de code non personnel (Claude Code, Codex CLI, Cursor) et gardez les données utilisateurs UE sur des endpoints directs conformes.</li>
+      <li><strong>Contrôlez la facturation du Prompt Caching :</strong> Vérifiez que `cache_read_input_tokens` est facturé autour de 10 % du prix d'entrée et non majoré à 30 %.</li>
+      <li><strong>Limitez vos recharges initiales à 5–10 € sur deux fournisseurs distincts :</strong> Un relais principal plus un secours élimine les blocages 429/529 en production.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. Relevés exclusifs du 11/12/2026</h2>
+    <ul>
+      <li><strong>Nouveaux hors ligne cette semaine (2) :</strong> Qingfengge API (清风阁API) et LinkAPI ont déclenché une alerte d'indisponibilité.</li>
+      <li><strong>Nouveau relais indexé :</strong> <a href="https://jvlangai.com/station/tokendos-com?utm_campaign=g1030-20">TokenDos</a> (101 tarifs publics collectés automatiquement).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Foire aux questions (FAQ)</h2>
+    <details open><summary>1. Quel pourcentage de relais API IA est réellement actif en décembre 2026 ?</summary><p>360 sur 775 fournisseurs suivis (46,5 %) sont stables en ligne le 11/12/2026 ; 413 sont hors ligne depuis ≥3 jours.</p></details>
+    <details><summary>2. Pourquoi Claude Opus 5 varie-t-il de 8 $ à 35 $ par million de tokens ?</summary><p>Selon que le relais utilise AWS Bedrock, Azure ou des pools mutualisés, combinés aux multiplicateurs de groupe et taux de change.</p></details>
+    <details><summary>3. Ces relais sont-ils compatibles avec Claude Code, Codex CLI et Cursor ?</summary><p>Oui, via une Base URL OpenAI/Anthropic personnalisée. Consultez notre <a href="https://2eu55.github.io/claude-code-codex-api-relay-guide/">guide de dépannage 401/404/429</a>.</p></details>
+    <details><summary>4. Comment éviter les faux relais ou les fermetures soudaines ?</summary><p>Contrôlez la disponibilité continue 30 jours sur jvlangai.com/alive, vérifiez la transparence de `/api/pricing` et testez avec 5–10 €.</p></details>
+    <details><summary>5. Les données Jvlang AI sont-elles neutres ?</summary><p>Oui, toutes les mesures proviennent de sondes automatisées quotidiennes sans aucune modification manuelle des tarifs ou classements.</p></details>
+  </section>
+
+  <footer>
+    Source canonique : <a href="https://jvlangai.com/alive?utm_campaign=g1030-20">Jvlang AI (jvlangai.com)</a> · Dépôt open source : <a href="https://github.com/2EU55/ai-api-relay-monitor">2EU55/ai-api-relay-monitor</a> · Mis à jour le 11/12/2026
+  </footer>
+</body>
+</html>
