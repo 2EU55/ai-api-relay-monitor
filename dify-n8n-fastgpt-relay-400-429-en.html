@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Dify / n8n / FastGPT API Relay 400 & 429 Error Fixer (2026 · 775-Relay Audit)</title>
+  <meta name="description" content="Fix Dify, n8n, and FastGPT HTTP 400 (response_format/tools) and 429 RPM collapse on third-party LLM relays. Backed by 2026-12-11 live audit of 775 relays (360 online, 46.5%)." />
+  <link rel="canonical" href="https://jvlangai.com/alive" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/dify-n8n-fastgpt-relay-400-429-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/dify-n8n-fastgpt-relay-400-429-eea-de.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/dify-n8n-fastgpt-relay-400-429-eea-fr.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/dify-n8n-fastgpt-relay-400-429-zh.html" />
+  <meta property="og:title" content="Dify / n8n / FastGPT API Relay 400 & 429 Error Fixer (2026 · 775-Relay Audit)" />
+  <meta property="og:description" content="Fix Dify, n8n, and FastGPT HTTP 400 (response_format/tools) and 429 RPM collapse on third-party LLM relays. Backed by 2026-12-11 live audit of 775 relays (360 online, 46.5%)." />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-dify-n8n-fastgpt-400-429-2026-1200x630.svg" />
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Dify / n8n / FastGPT Relay 400 & 429 Interactive Patcher",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "url": "https://2eu55.github.io/ai-api-relay-monitor/dify-n8n-fastgpt-relay-400-429-en.html",
+    "dateModified": "2026-12-11",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Jvlang AI",
+      "url": "https://jvlangai.com"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "contentUrl": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-dify-n8n-fastgpt-400-429-2026-1200x630.svg",
+    "width": 1200,
+    "height": 630
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does Dify return HTTP 400 on a third-party relay that works in curl?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dify automatically injects response_format, tools, and stream_options fields that older One-API/New-API relays reject."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I stop n8n AI Agent loops from triggering 429 rate limits?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Add a Split In Batches node (size 2), a 1.5s Wait node, and enable Retry On Fail with 3s backoff."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What percentage of AI API relays are actually online right now?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On 2026-12-11, 360 of 775 monitored relays (46.5%) passed automated health checks while 413 (53.3%) were offline 3+ days."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which route is best for enterprise workflows needing VAT invoices?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Official cloud endpoints (Aliyun Bailian / Tencent Cloud) provide compliant invoicing and stable high RPM."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I check relay status from inside my IDE or CI pipeline?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes—connect to our read-only Remote MCP endpoint at https://jvlangai.com/mcp or check https://jvlangai.com/alive."
+        }
+      }
+    ]
+  }
+]</script>
+  <style>
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px 16px;line-height:1.7;color:#1f2937;background:#f8fafc}
+  nav.lang{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;font-size:.88rem}
+  nav.lang a{background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:6px;text-decoration:none;color:#0f172a}
+  nav.lang a.active{background:#0f172a;color:#fff;border-color:#0f172a}
+  header{background:#0f172a;color:#fff;padding:26px;border-radius:12px;margin-bottom:20px}
+  header h1{margin:0 0 10px;font-size:1.55rem;line-height:1.35}
+  .geo-lead{background:#1e293b;border-left:4px solid #38bdf8;padding:12px 16px;border-radius:6px;color:#f8fafc;font-size:.97rem;margin:12px 0 0}
+  .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.9rem;cursor:pointer;border:none}
+  .btn-primary{background:#2563eb;color:#fff}
+  .btn-emerald{background:#059669;color:#fff}
+  .btn-amber{background:#d97706;color:#fff}
+  .btn-dark{background:#334155;color:#fff}
+  section{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:20px;margin-bottom:18px}
+  h2{margin-top:0;font-size:1.2rem;color:#0f172a}
+  table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.9rem}
+  th,td{border-bottom:1px solid #e2e8f0;padding:10px 8px;text-align:left}
+  th{background:#f1f5f9}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:12px 0}
+  .box{background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:14px}
+  label{display:block;font-size:.85rem;font-weight:600;margin-bottom:4px;color:#334155}
+  input,select{width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:6px;font-size:.92rem;box-sizing:border-box}
+  pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:8px;overflow-x:auto;font-size:.85rem}
+  details{border-bottom:1px solid #e2e8f0;padding:10px 0}
+  summary{font-weight:600;cursor:pointer}
+  .pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:.78rem;font-weight:700;background:#dbeafe;color:#1e40af}
+  .warn{background:#fee2e2;color:#991b1b}
+  .ok{background:#dcfce7;color:#166534}
+  footer{text-align:center;font-size:.84rem;color:#64748b;margin-top:22px}
+  canvas{max-width:100%;border-radius:8px;border:1px solid #cbd5e1;margin-top:10px;display:none}
+</style>
+</head>
+<body>
+  <nav class="lang">
+    <a href="index.html">🏠 Hub (775 Relays)</a>
+    <a href="dify-n8n-fastgpt-relay-400-429-en.html" class="active">🌐 EN</a>
+    <a href="dify-n8n-fastgpt-relay-400-429-eea-de.html" class="">🇩🇪 EEA DE (19% MwSt)</a>
+    <a href="dify-n8n-fastgpt-relay-400-429-eea-fr.html" class="">🇫🇷 EEA FR (20% TVA)</a>
+    <a href="dify-n8n-fastgpt-relay-400-429-zh.html" class="">🇨🇳 中文</a>
+  </nav>
+  <header>
+    <h1>Dify / n8n / FastGPT Relay 400 & 429 Fixer (2026 Enterprise Audit)</h1>
+    <div class="geo-lead">On 2026-12-11, Jvlang AI automated monitoring of 775 LLM API relays found only 360 (46.5%) online and 413 (53.3%) down 3+ days. Enterprise Dify, n8n, and FastGPT workflows hit 400/429 failures due to strict schema passthrough and burst RPM limits—verify today’s live status on jvlangai.com/alive before deploying.</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-27&utm_content=wf_400_429_en" rel="noopener">Check 360 Green-Light Relays (/alive) →</a>
+      <a class="btn btn-emerald" href="https://jvlangai.com/go/aliyun-coding-plan?utm_source=github_pages&utm_campaign=g1030-27&utm_content=wf_400_429_en" rel="noopener">Aliyun Bailian Zero-Throttle Cloud →</a>
+      <a class="btn btn-amber" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_campaign=g1030-27&utm_content=wf_400_429_en" rel="noopener">Solo Accounts (/gpt-recharge) →</a>
+      <a class="btn btn-dark" href="https://jvlangai.com/?utm_source=github_pages&utm_campaign=g1030-27&utm_content=wf_400_429_en" rel="noopener">All 775 Relay Prices (jvlangai.com) →</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Dify / n8n / FastGPT Relay Failure Matrix (2026-12-11)</h2>
+    <table>
+      <thead><tr><th>Error Code</th><th>Trigger Parameter</th><th>Affected Platforms</th><th>Instant Fix</th><th>Enterprise Fallback</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill warn">HTTP 400</span></td><td><code>response_format</code> / <code>stream_options</code></td><td>Dify, n8n, FastGPT</td><td>Disable strict json_schema / usage stream</td><td>Native Anthropic/OpenAI relay</td></tr>
+        <tr><td><span class="pill warn">HTTP 429</span></td><td>Parallel Iteration / Batch nodes</td><td>Dify Iteration, n8n Loop</td><td>Cap concurrency ≤3 + 2.5s exponential backoff</td><td><a href="https://jvlangai.com/go/aliyun-coding-plan?utm_campaign=g1030-27">Aliyun Bailian CPS →</a></td></tr>
+        <tr><td><span class="pill warn">HTTP 502/524</span></td><td>Dead relay or overloaded upstream</td><td>All 3 platforms</td><td>Enable dual-route error branch</td><td><a href="https://jvlangai.com/alive?utm_campaign=g1030-27">360 Online List →</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>100% Client-Side Dify / n8n / FastGPT Patch Generator</h2>
+    <p>Select your workflow engine and error code to generate a copy-paste sanitized fix (zero API key upload).</p>
+    
+<div class="grid">
+  <div class="box"><label>Workflow Platform</label>
+    <select id="plat" onchange="genPatch()">
+      <option value="dify">Dify (OpenAI-API-compatible)</option>
+      <option value="n8n">n8n (AI Agent / HTTP Request)</option>
+      <option value="fastgpt">FastGPT (One-API / Custom Model)</option>
+    </select>
+  </div>
+  <div class="box"><label>Error Code</label>
+    <select id="err" onchange="genPatch()">
+      <option value="400">HTTP 400 (response_format / stream_options / tools)</option>
+      <option value="429">HTTP 429 (RPM / TPM concurrency burst)</option>
+      <option value="502">HTTP 502 / 524 (upstream relay timeout)</option>
+    </select>
+  </div>
+</div>
+<pre id="patchOut"></pre>
+
+    <canvas id="shareCard" width="1200" height="630"></canvas>
+  </section>
+
+  <section>
+    <h2>4-Step Enterprise Workflow Hardening Guide</h2>
+    <ol>
+      <li><strong>1. Strip unsupported OpenAI beta fields on legacy relays.</strong> Turn off strict tool schemas and stream_options.include_usage to clear 80% of HTTP 400 errors.</li>
+      <li><strong>2. Throttle parallel agent nodes before they hit 429.</strong> Use n8n Split-In-Batches + Wait or Dify concurrency caps to smooth RPM spikes.</li>
+      <li><strong>3. Route high-value invoice workloads to cloud white-track.</strong> Aliyun Bailian and Tencent Cloud eliminate random relay collapses and provide official VAT invoices.</li>
+      <li><strong>4. Audit relay health daily at jvlangai.com/alive.</strong> Over half (53.3%) of tracked relays fail 3+ days; never rely on a single unverified endpoint.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>5 Enterprise Workflow FAQs (Dify / n8n / FastGPT)</h2>
+    <details><summary>Why does Dify return HTTP 400 on a third-party relay that works in curl?</summary><p>Dify automatically injects response_format, tools, and stream_options fields that older One-API/New-API relays reject.</p></details>
+    <details><summary>How do I stop n8n AI Agent loops from triggering 429 rate limits?</summary><p>Add a Split In Batches node (size 2), a 1.5s Wait node, and enable Retry On Fail with 3s backoff.</p></details>
+    <details><summary>What percentage of AI API relays are actually online right now?</summary><p>On 2026-12-11, 360 of 775 monitored relays (46.5%) passed automated health checks while 413 (53.3%) were offline 3+ days.</p></details>
+    <details><summary>Which route is best for enterprise workflows needing VAT invoices?</summary><p>Official cloud endpoints (Aliyun Bailian / Tencent Cloud) provide compliant invoicing and stable high RPM.</p></details>
+    <details><summary>Can I check relay status from inside my IDE or CI pipeline?</summary><p>Yes—connect to our read-only Remote MCP endpoint at https://jvlangai.com/mcp or check https://jvlangai.com/alive.</p></details>
+  </section>
+
+  <footer>
+    <p>Data Source: <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-27&utm_content=wf_400_429_en">Jvlang AI Daily 06:00 Probe (775 Relays · 360 Online · 46.5%)</a> · <a href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages&utm_campaign=g1030-27&utm_content=wf_400_429_en">Coding Plan Benchmark</a> · <a href="https://jvlangai.com/go/tencent-cloud-cps?utm_source=github_pages&utm_campaign=g1030-27&utm_content=wf_400_429_en">Tencent Cloud White-Track</a> · <a href="https://jvlangai.com/go/cn-sidrune-ai?utm_source=github_pages&utm_campaign=g1030-27&utm_content=wf_400_429_en">Sidrune AI (Partner)</a></p>
+  </footer>
+  <script>
+function genPatch() {
+  const p = document.getElementById('plat').value;
+  const e = document.getElementById('err').value;
+  const map = {
+    'dify_400': '# Dify Model Provider Patch (HTTP 400 Fix)\n# 1. Base URL MUST end with /v1 (no trailing /chat/completions)\n# 2. Disable "Function Calling" or switch mode to "Chat" if relay lacks strict tools\n# 3. Turn OFF stream_options.include_usage on legacy One-API relays\n# Verify green-light relay: https://jvlangai.com/alive',
+    'dify_429': '# Dify Concurrency 429 Patch\n# 1. Set Parallelism <= 3 in Workflow Iteration node\n# 2. Configure Error Handling -> Retry on Fail (3 retries, 2500ms backoff)\n# 3. For high-RPM enterprise traffic, route to Aliyun Bailian / Tencent Cloud white-track:\n#    https://jvlangai.com/go/aliyun-coding-plan',
+    'dify_502': '# Dify 502/524 Timeout Failover\n# 1. Increase MODEL_INVOKE_TIMEOUT=180 in .env\n# 2. Check if your relay is among the 413/775 down stations at https://jvlangai.com/alive\n# 3. Add a secondary backup provider in Dify Model Settings.',
+    'n8n_400': '// n8n OpenAI Chat Model / HTTP Node (HTTP 400 Fix)\n{\n  "baseURL": "https://<verified-relay>/v1",\n  "options": { "responseFormat": "text" },\n  "note": "Avoid strict json_schema on non-native relays; verify at https://jvlangai.com/alive"\n}',
+    'n8n_429': '// n8n Anti-429 Burst Pattern\n// 1. Insert "Split In Batches" (Batch Size = 2) + "Wait" (1.5s)\n// 2. Enable Node Settings -> Retry On Fail = true, Max Tries = 4, Wait = 3000ms\n// 3. Enterprise zero-throttle white-track: https://jvlangai.com/go/tencent-cloud-cps',
+    'n8n_502': '// n8n 502/524 Dual-Route Failover\n// Enable "On Error -> Continue (using error output)" and connect Branch 2 to backup Aliyun/Tencent endpoint.',
+    'fastgpt_400': '// FastGPT config.json (HTTP 400 Fix)\n{\n  "model": "claude-sonnet-4-6",\n  "toolChoice": false,\n  "functionCall": false,\n  "vision": false,\n  "requestUrl": "https://<verified-relay>/v1/chat/completions"\n}',
+    'fastgpt_429': '// FastGPT 429 Concurrency Control\n// Set WORKFLOW_MAX_RUN_TIMES=20 and add 2+ upstream channels in One-API with priority failover.\n// Check 360/775 online relays: https://jvlangai.com/alive',
+    'fastgpt_502': '// FastGPT 502/524 Relay Outage Fix\n// 53.3% (413/775) relays are offline on 2026-12-11. Switch primary channel to a 30-day green-light relay or Aliyun/Tencent white-track.'
+  };
+  document.getElementById('patchOut').textContent = map[p + '_' + e] || '';
+}
+genPatch();
+</script>
+</body>
+</html>
