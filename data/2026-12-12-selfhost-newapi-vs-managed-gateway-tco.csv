@@ -1,0 +1,7 @@
+architecture,region,fixed_monthly_usd,ops_hours_per_month,markup_pct,invoice_compliant,ideal_monthly_token_spend_usd,guide_url
+Tencent_Lighthouse_NewAPI_SelfHost,CN_HK_SG,4.14,2.5,0,true,150-2000,https://jvlangai.com/guides/tencent-hai-lighthouse-vs-aliyun-bailian-api-gateway
+Hetzner_CX22_NewAPI_SelfHost,EU_DE_FI,4.90,2.5,0,true,200-5000,https://jvlangai.com/guides/tencent-hai-lighthouse-vs-aliyun-bailian-api-gateway
+Aliyun_Bailian_Lite_Managed,CN_Global,5.52,0.1,0,true,20-150,https://jvlangai.com/guides/tencent-hai-lighthouse-vs-aliyun-bailian-api-gateway
+Aliyun_Bailian_Pro_Managed,CN_Global,27.59,0.1,0,true,100-600,https://jvlangai.com/guides/tencent-hai-lighthouse-vs-aliyun-bailian-api-gateway
+Tencent_HAI_Private_Compute,CN,45.00,1.0,0,true,500-3000,https://jvlangai.com/guides/tencent-hai-lighthouse-vs-aliyun-bailian-api-gateway
+Verified_API_Relay_Pool,Global_CN,0.00,0.0,15,false,5-200,https://jvlangai.com/alive

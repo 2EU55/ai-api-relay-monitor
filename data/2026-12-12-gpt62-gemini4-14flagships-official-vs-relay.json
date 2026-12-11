@@ -1,0 +1,193 @@
+{
+  "license": "CC-BY-4.0",
+  "source": "https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison",
+  "snapshotDate": "2026-12-12",
+  "relaySurvival": {
+    "totalTracked": 776,
+    "online": 361,
+    "offline3dPlus": 413,
+    "survivalRatePct": 46.5
+  },
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "slug": "gpt-6-3-astra",
+      "inUsd": 8,
+      "outUsd": 40,
+      "ctx": "1.05M",
+      "rel": "2026-12-11",
+      "tier": "Reasoning Flagship",
+      "monthly50MIn10MOutUsd": 800,
+      "liveQuoteUrl": "https://jvlangai.com/models/gpt-6-3-astra"
+    },
+    {
+      "name": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "slug": "gpt-6-2-astra",
+      "inUsd": 8,
+      "outUsd": 40,
+      "ctx": "1.05M",
+      "rel": "2026-11-17",
+      "tier": "Flagship",
+      "monthly50MIn10MOutUsd": 800,
+      "liveQuoteUrl": "https://jvlangai.com/models/gpt-6-2-astra"
+    },
+    {
+      "name": "GPT-6.2 Astra Pro",
+      "vendor": "OpenAI",
+      "slug": "gpt-6-2-astra-pro",
+      "inUsd": 8,
+      "outUsd": 40,
+      "ctx": "1.05M",
+      "rel": "2026-11-17",
+      "tier": "Pro Reasoning",
+      "monthly50MIn10MOutUsd": 800,
+      "liveQuoteUrl": "https://jvlangai.com/models/gpt-6-2-astra-pro"
+    },
+    {
+      "name": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "slug": "gpt-6-2-sol",
+      "inUsd": 2,
+      "outUsd": 10,
+      "ctx": "1.05M",
+      "rel": "2026-11-17",
+      "tier": "High-Value Workhorse",
+      "monthly50MIn10MOutUsd": 200,
+      "liveQuoteUrl": "https://jvlangai.com/models/gpt-6-2-sol"
+    },
+    {
+      "name": "GPT-6.2 Sol Pro",
+      "vendor": "OpenAI",
+      "slug": "gpt-6-2-sol-pro",
+      "inUsd": 2,
+      "outUsd": 10,
+      "ctx": "1.05M",
+      "rel": "2026-11-17",
+      "tier": "Coding Workhorse",
+      "monthly50MIn10MOutUsd": 200,
+      "liveQuoteUrl": "https://jvlangai.com/models/gpt-6-2-sol-pro"
+    },
+    {
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "slug": "gemini-4-hydrogen",
+      "inUsd": 1.5,
+      "outUsd": 7.5,
+      "ctx": "1.05M",
+      "rel": "2026-11-12",
+      "tier": "Fast 1M",
+      "monthly50MIn10MOutUsd": 150,
+      "liveQuoteUrl": "https://jvlangai.com/models/gemini-4-hydrogen"
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "vendor": "Google",
+      "slug": "gemini-4-neon",
+      "inUsd": 3,
+      "outUsd": 15,
+      "ctx": "1.05M",
+      "rel": "2026-11-18",
+      "tier": "Balanced Multimodal",
+      "monthly50MIn10MOutUsd": 300,
+      "liveQuoteUrl": "https://jvlangai.com/models/gemini-4-neon"
+    },
+    {
+      "name": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "slug": "gemini-4-carbon",
+      "inUsd": 4,
+      "outUsd": 20,
+      "ctx": "1.05M",
+      "rel": "2026-11-10",
+      "tier": "Deep Reasoning",
+      "monthly50MIn10MOutUsd": 400,
+      "liveQuoteUrl": "https://jvlangai.com/models/gemini-4-carbon"
+    },
+    {
+      "name": "Gemini 4 Argon",
+      "vendor": "Google",
+      "slug": "gemini-4-argon",
+      "inUsd": 4,
+      "outUsd": 20,
+      "ctx": "1.05M",
+      "rel": "2026-10-13",
+      "tier": "Enterprise 1M",
+      "monthly50MIn10MOutUsd": 400,
+      "liveQuoteUrl": "https://jvlangai.com/models/gemini-4-argon"
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "slug": "claude-opus-5-5",
+      "inUsd": 4,
+      "outUsd": 20,
+      "ctx": "1.00M",
+      "rel": "2026-09-22",
+      "tier": "Coding Flagship",
+      "monthly50MIn10MOutUsd": 400,
+      "liveQuoteUrl": "https://jvlangai.com/models/claude-opus-5-5"
+    },
+    {
+      "name": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "slug": "claude-sonnet-5-5",
+      "inUsd": 2,
+      "outUsd": 10,
+      "ctx": "1.00M",
+      "rel": "2026-09-28",
+      "tier": "Daily Agent",
+      "monthly50MIn10MOutUsd": 200,
+      "liveQuoteUrl": "https://jvlangai.com/models/claude-sonnet-5-5"
+    },
+    {
+      "name": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "slug": "claude-fable-5-2",
+      "inUsd": 8,
+      "outUsd": 40,
+      "ctx": "1.00M",
+      "rel": "2026-11-09",
+      "tier": "Long-Form / Narrative",
+      "monthly50MIn10MOutUsd": 800,
+      "liveQuoteUrl": "https://jvlangai.com/models/claude-fable-5-2"
+    },
+    {
+      "name": "Claude Mythos 5.2",
+      "vendor": "Anthropic",
+      "slug": "claude-mythos-5-2",
+      "inUsd": 8,
+      "outUsd": 40,
+      "ctx": "1.00M",
+      "rel": "2026-11-09",
+      "tier": "Deep Synthesis",
+      "monthly50MIn10MOutUsd": 800,
+      "liveQuoteUrl": "https://jvlangai.com/models/claude-mythos-5-2"
+    },
+    {
+      "name": "GLM 5.4",
+      "vendor": "Zhipu",
+      "slug": "glm-5-4",
+      "inUsd": 1.4,
+      "outUsd": 4.4,
+      "ctx": "1.05M",
+      "rel": "2026-12-02",
+      "tier": "CN Coding Value",
+      "monthly50MIn10MOutUsd": 114,
+      "liveQuoteUrl": "https://jvlangai.com/models/glm-5-4"
+    },
+    {
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "slug": "minimax-m4",
+      "inUsd": 0.8,
+      "outUsd": 3.1,
+      "ctx": "1.00M",
+      "rel": "2026-12-03",
+      "tier": "Budget 1M Agent",
+      "monthly50MIn10MOutUsd": 71,
+      "liveQuoteUrl": "https://jvlangai.com/models/minimax-m4"
+    }
+  ]
+}

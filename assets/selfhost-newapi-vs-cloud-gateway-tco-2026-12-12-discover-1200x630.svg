@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="44" y="44" width="1112" height="542" rx="20" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <text x="84" y="114" fill="#4ade80" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">JVLANG AI · 2026-12-12 GATEWAY ARCHITECTURE &amp; TCO BENCHMARK</text>
+  <text x="84" y="176" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="800">Self-Hosted New-API vs Bailian / HAI TCO</text>
+  <text x="84" y="220" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="24">Monthly Fixed Ops Cost vs Token Spend Break-Even (CN / EEA / Global Teams)</text>
+  <rect x="84" y="264" width="330" height="210" rx="14" fill="#0f172a" stroke="#38bdf8"/>
+  <text x="108" y="310" fill="#38bdf8" font-size="22" font-weight="700" font-family="Segoe UI,Arial">1. Self-Host New-API VPS</text>
+  <text x="108" y="364" fill="#f8fafc" font-size="34" font-weight="800" font-family="Segoe UI,Arial">¥20–¥40 / €4.5 mo</text>
+  <text x="108" y="408" fill="#cbd5e1" font-size="19" font-family="Segoe UI,Arial">Zero markup on official keys</text>
+  <text x="108" y="444" fill="#94a3b8" font-size="18" font-family="Segoe UI,Arial">Best if spend &gt; $300/mo</text>
+  <rect x="435" y="264" width="330" height="210" rx="14" fill="#0f172a" stroke="#4ade80"/>
+  <text x="459" y="310" fill="#4ade80" font-size="22" font-weight="700" font-family="Segoe UI,Arial">2. Managed Cloud Plan</text>
+  <text x="459" y="364" fill="#f8fafc" font-size="34" font-weight="800" font-family="Segoe UI,Arial">¥40–¥200 / mo</text>
+  <text x="459" y="408" fill="#cbd5e1" font-size="19" font-family="Segoe UI,Arial">Aliyun Bailian / Tencent HAI</text>
+  <text x="459" y="444" fill="#94a3b8" font-size="18" font-family="Segoe UI,Arial">Zero-ops SLA + Invoice</text>
+  <rect x="786" y="264" width="330" height="210" rx="14" fill="#0f172a" stroke="#fbbf24"/>
+  <text x="810" y="310" fill="#fbbf24" font-size="22" font-weight="700" font-family="Segoe UI,Arial">3. Verified Relay Pool</text>
+  <text x="810" y="364" fill="#f8fafc" font-size="34" font-weight="800" font-family="Segoe UI,Arial">Pay-As-You-Go</text>
+  <text x="810" y="408" fill="#cbd5e1" font-size="19" font-family="Segoe UI,Arial">361 / 776 Live (46.5%)</text>
+  <text x="810" y="444" fill="#94a3b8" font-size="18" font-family="Segoe UI,Arial">Verify green light before pay</text>
+  <text x="84" y="544" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="22">Full TCO Guide: https://jvlangai.com/guides/tencent-hai-lighthouse-vs-aliyun-bailian-api-gateway</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="44" y="44" width="1112" height="542" rx="20" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <text x="84" y="114" fill="#38bdf8" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">JVLANG AI · 2026-12-12 LIVE BENCHMARK (361/776 RELAYS ONLINE · 46.5%)</text>
+  <text x="84" y="176" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="800">GPT-6.2/6.3 vs Gemini 4 Four-Tier Matrix</text>
+  <text x="84" y="220" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="24">15 New Flagships Official USD / 1M Tokens · EU-15 VAT &amp; Live Relay Floor Quotes</text>
+  <rect x="84" y="264" width="240" height="210" rx="14" fill="#0f172a" stroke="#38bdf8"/>
+  <text x="104" y="308" fill="#94a3b8" font-size="20" font-family="Segoe UI,Arial">GPT-6.3 / 6.2 Astra</text>
+  <text x="104" y="362" fill="#f8fafc" font-size="38" font-weight="800" font-family="Segoe UI,Arial">$8 / $40</text>
+  <text x="104" y="406" fill="#38bdf8" font-size="18" font-family="Segoe UI,Arial">1.05M ctx · Top Tier</text>
+  <text x="104" y="442" fill="#4ade80" font-size="18" font-family="Segoe UI,Arial">50M+10M = $800/mo</text>
+  <rect x="348" y="264" width="240" height="210" rx="14" fill="#0f172a" stroke="#a78bfa"/>
+  <text x="368" y="308" fill="#94a3b8" font-size="20" font-family="Segoe UI,Arial">Gemini 4 Neon</text>
+  <text x="368" y="362" fill="#f8fafc" font-size="38" font-weight="800" font-family="Segoe UI,Arial">$3 / $15</text>
+  <text x="368" y="406" fill="#c4b5fd" font-size="18" font-family="Segoe UI,Arial">1.05M ctx · Balanced</text>
+  <text x="368" y="442" fill="#4ade80" font-size="18" font-family="Segoe UI,Arial">50M+10M = $300/mo</text>
+  <rect x="612" y="264" width="240" height="210" rx="14" fill="#0f172a" stroke="#34d399"/>
+  <text x="632" y="308" fill="#94a3b8" font-size="20" font-family="Segoe UI,Arial">Gemini 4 Hydrogen</text>
+  <text x="632" y="362" fill="#f8fafc" font-size="38" font-weight="800" font-family="Segoe UI,Arial">$1.5 / $7.5</text>
+  <text x="632" y="406" fill="#6ee7b7" font-size="18" font-family="Segoe UI,Arial">1.05M ctx · Fast 1M</text>
+  <text x="632" y="442" fill="#4ade80" font-size="18" font-family="Segoe UI,Arial">50M+10M = $150/mo</text>
+  <rect x="876" y="264" width="240" height="210" rx="14" fill="#0f172a" stroke="#fbbf24"/>
+  <text x="896" y="308" fill="#94a3b8" font-size="20" font-family="Segoe UI,Arial">Claude Opus 5.5</text>
+  <text x="896" y="362" fill="#f8fafc" font-size="38" font-weight="800" font-family="Segoe UI,Arial">$4 / $20</text>
+  <text x="896" y="406" fill="#fde68a" font-size="18" font-family="Segoe UI,Arial">1.00M ctx · Coding</text>
+  <text x="896" y="442" fill="#4ade80" font-size="18" font-family="Segoe UI,Arial">50M+10M = $400/mo</text>
+  <text x="84" y="544" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="22">Live Quotes &amp; Uptime Verification: https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison</text>
+</svg>
