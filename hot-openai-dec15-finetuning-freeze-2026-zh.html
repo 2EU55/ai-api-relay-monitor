@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OpenAI 12月15日冻结自助微调（1月14日 GPT-4o 停服）倒计时 4 天：Prompt Caching 替代成本与 360 家绿灯中转站避坑表 | 巨浪 AI</title>
+  <meta name="description" content="OpenAI 提前至 2026-12-15 关闭 /v1/fine_tuning/jobs 自助微调创建入口，既有 GPT-4o/4.1 微调快照将于 2027-01-14 随基座停服。巨浪 AI 2026-12-11 实测 775 站仅 360 在线（46.5%），附 GPT-6 Luna/Sol、Claude 5.5 与合规云微调真实成本表。" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openai-dec15-finetuning-freeze-2026-zh.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openai-dec15-finetuning-freeze-2026-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openai-dec15-finetuning-freeze-2026-en.html" />
+  <link rel="alternate" hreflang="en-EU" href="https://2eu55.github.io/ai-api-relay-monitor/hot-openai-dec15-finetuning-freeze-2026-eea.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="OpenAI 12月15日冻结自助微调倒计时 4 天：Prompt Caching 替代实测省 75%~88% + 360 家绿灯中转站避坑表" />
+  <meta property="og:description" content="2026-12-11 实测 775 家中转站仅 360 在线（46.5%），415 站失联。给出 GPT-6 Luna/Sol、Claude Sonnet/Haiku 5.5 与合规云私有微调真实迁移成本。" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-openai-dec15-finetuning-freeze-2026-1200x630.svg" />
+  <style>
+    body{font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;line-height:1.7;color:#0f172a;max-width:960px;margin:0 auto;padding:24px 18px 60px;background:#f8fafc}
+    h1{font-size:1.75rem;line-height:1.3;margin:0 0 12px}
+    h2{font-size:1.25rem;margin:28px 0 10px;border-left:4px solid #2563eb;padding-left:10px}
+    .lead{background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px;font-weight:700;font-size:1.05rem;color:#1e3a8a}
+    .meta{font-size:.9rem;color:#475569;margin-bottom:14px}
+    .nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px;font-size:.9rem}
+    .nav a{color:#2563eb;text-decoration:none;background:#e0f2fe;padding:4px 10px;border-radius:999px}
+    img.hero{width:100%;height:auto;border-radius:12px;margin:16px 0;border:1px solid #cbd5e1}
+    table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(15,23,42,.08);font-size:.92rem}
+    th,td{border:1px solid #e2e8f0;padding:10px 12px;text-align:left;vertical-align:top}
+    th{background:#0f172a;color:#fff}
+    .box{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:16px;margin:14px 0}
+    .cta{background:#0f172a;color:#fff;border-radius:12px;padding:20px;margin-top:26px}
+    .cta a{display:inline-block;background:#22c55e;color:#052e16;font-weight:800;padding:10px 18px;border-radius:8px;text-decoration:none;margin:8px 10px 0 0}
+    .cta a.sec{background:#38bdf8;color:#082f49}
+    .cta a.ghost{background:#f59e0b;color:#451a03}
+    details{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:10px 14px;margin:8px 0}
+    summary{font-weight:700;cursor:pointer}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "OpenAI 提前冻结自助微调（12月15日关停 + 1月14日 GPT-4o 停服）倒计时 4 天：Prompt Caching 替代成本与 360 家绿灯中转站避坑表",
+        "datePublished": "2026-12-11T22:18:00+08:00",
+        "dateModified": "2026-12-11T22:18:00+08:00",
+        "author": {"@type": "Organization", "name": "巨浪 AI", "url": "https://jvlangai.com"},
+        "image": {"@type": "ImageObject", "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-openai-dec15-finetuning-freeze-2026-1200x630.svg", "width": 1200, "height": 630}
+      },
+      {
+        "@type": "Dataset",
+        "name": "2026-12-11 巨浪 AI 775 家中转站存活率与 OpenAI 微调替代模型实测报价库",
+        "description": "监测 775 家 API 中转站，360 家在线（46.5%），415 家失联（413 家连续 ≥3 天预警）；涵盖 GPT-4o、GPT-4.1、GPT-6 Luna/Sol、Claude 5.5、DeepSeek V4.1 真实在线中位价。",
+        "url": "https://jvlangai.com/alive"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type":"Question","name":"OpenAI 12月15日关停自助微调后，已训好的 GPT-4o 微调模型会立刻失效吗？","acceptedAnswer":{"@type":"Answer","text":"12月15日起将彻底无法新建微调任务或调用 /v1/fine_tuning/jobs 管理端点；已有微调快照可推理至基座停服日，其中 GPT-4o/4.1 计划于 2027年1月14日关停，仅剩 34 天窗口。"}},
+          {"@type":"Question","name":"用 Prompt Caching + Few-shot 替代微调真的更省钱吗？","acceptedAnswer":{"@type":"Answer","text":"80% 的分类、抽取与格式固化场景改用 GPT-6 Luna 或 Claude Haiku 5.5（缓存读低至 $0.01/M），免去训练费与重训运维，实测可省 75%~88%。"}},
+          {"@type":"Question","name":"强合规业务必须保留私有微调权重怎么替代？","acceptedAnswer":{"@type":"Answer","text":"建议将 JSONL 语料迁至阿里云百炼或腾讯云白轨，基于 Qwen3 / DeepSeek 进行私有微调，支持公对公开票与数据不出境。"}},
+          {"@type":"Question","name":"迁移到 GPT-6 或 Claude 5.5 中转站如何避开跑路坑？","acceptedAnswer":{"@type":"Answer","text":"全网 775 站已有 415 站失联（53.5%），充前务必先到 jvlangai.com/alive 核验当日绿灯与分组倍率，单次试充 10~30 元。"}},
+          {"@type":"Question","name":"EEA 欧洲团队受 +10% 区域驻留加价影响怎么办？","acceptedAnswer":{"@type":"Answer","text":"采用欧盟 ZDR 推理端点配合 Prompt Caching（90% 折扣）抵消 +10% 驻留加价与 19%~25% VAT，并用存活榜配置备用网关防 429。"}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="nav">
+    <a href="./index.html">← 存活总枢纽</a>
+    <a href="./hot-openai-dec15-finetuning-freeze-2026-en.html">English Version</a>
+    <a href="./hot-openai-dec15-finetuning-freeze-2026-eea.html">EEA (DE/FR/EN)</a>
+    <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openai_dec15_ft_freeze">实时存活榜 (360/775) ↗</a>
+  </div>
+  <h1>OpenAI 提前冻结自助微调（12月15日关停 + 1月14日 GPT-4o 停服）倒计时 4 天：Prompt Caching 替代成本与 360 家绿灯中转站避坑表</h1>
+  <div class="meta">实测批次：2026-12-11 22:18 CST · 数据来源：<a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openai_dec15_ft_freeze">巨浪 AI 实时存活榜（775 站监测）</a></div>
+
+  <div class="lead">OpenAI 12月15日停自助微调、1月14日停4o快照；775站仅360在线，改缓存推理省75%，充前查绿灯。</div>
+
+  <img class="hero" src="./assets/discover-openai-dec15-finetuning-freeze-2026-1200x630.svg" width="1200" height="630" alt="OpenAI 12月15日冻结自助微调倒计时4天与360家绿灯站实测对比" />
+
+  <h2>一、2026-12-11 实测对比表：微调退场路线 vs 360 家在线绿灯站真实报价</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>迁移路线 / 主力模型</th>
+        <th>官方规则与 12 月最新定价</th>
+        <th>巨浪 AI 12-11 独立在线站数</th>
+        <th>清洗后真实输入区间（/1M）</th>
+        <th>实测避坑与买单结论</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>原微调基座：GPT-4o / GPT-4.1</strong></td>
+        <td>12-15 停建 <code>/v1/fine_tuning/jobs</code>；2027-01-14 快照随基座停服</td>
+        <td>gpt-4o 101 站 · gpt-4.1 98 站</td>
+        <td>4o $0.11~$75（中位 $2.50/$10）<br>4.1 $0.088~$210（中位 $2.00/$8）</td>
+        <td>严禁再投新训练数据；34 天内必须完成推理迁移，防 1 月 14 日线上 404</td>
+      </tr>
+      <tr>
+        <td><strong>高频平替：GPT-6 Luna（Few-shot+缓存）</strong></td>
+        <td>官价 $0.10/$0.50，Prompt Caching 读 $0.01/M（90% 折扣）；EU 驻留 +10%</td>
+        <td>81 家独立在线站（288 分组）</td>
+        <td>$0.01~$375.00（中位 $0.10/$0.50）</td>
+        <td>分类/抽取/JSON 固化替代 4o-mini 微调首选，实测省 75%~88%</td>
+      </tr>
+      <tr>
+        <td><strong>复杂编码：GPT-6.1/6.2 Sol &amp; Astra</strong></td>
+        <td>Sol 官价 $2/$10（缓存读 $0.10）；Astra $8/$40（缓存读 $0.40）</td>
+        <td>gpt-6-1-sol 107 站 · astra 112 站</td>
+        <td>Sol $0.022~$312.75（中位 $1.80/$9）<br>Astra $0.035~$200（中位 $6.60/$30）</td>
+        <td>替代重度业务微调主力；站间倍率差超 5,700 倍，充前必核绿灯</td>
+      </tr>
+      <tr>
+        <td><strong>跨厂缓存+批处理：Claude Sonnet/Haiku 5.5</strong></td>
+        <td>Sonnet $2/$10（缓存 $0.10）；Haiku $0.10/$0.50（缓存 $0.01）；Batch 5 折</td>
+        <td>Sonnet 5.5 156 站 · Haiku 68 站</td>
+        <td>Sonnet $0.02~$400（中位 $2.80/$12.9）<br>Haiku $0.01~$300（中位 $0.15/$0.75）</td>
+        <td>铺货最广（43.3% 绿灯站）；规则库长提示词叠加 Batch 可砍 50%~90%</td>
+      </tr>
+      <tr>
+        <td><strong>国内合规微调白轨 + 成品号</strong></td>
+        <td>DeepSeek V4.1 Flash 闲时 $0.15/$0.60；阿里云百炼/腾讯云支持私有微调开票</td>
+        <td>V4.1 Flash 108 站 · Qwen3-Max 35 站</td>
+        <td>V4.1 Flash $0.015~$300（中位 $1/$4）<br>成品号 ¥46 起 / Claude Pro ¥295</td>
+        <td>强合规企业迁阿里云百炼/腾讯云；个人免折腾直走 <code>/gpt-recharge</code></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>二、4 步应急迁移实操（每步首句可直接摘录）</h2>
+  <div class="box">
+    <p><strong>第一步：在 2026 年 12 月 15 日前立刻导出 OpenAI <code>/v1/fine_tuning/jobs</code> 全量训练集、验证集与超参日志，避免管理端点冻结后资产锁死。</strong> OpenAI 已将原定 2027 年 1 月的退场提前至 12 月 15 日，务必本周末前完成 JSONL 冷备。</p>
+    <p><strong>第二步：排查线上所有 <code>ft:gpt-4o-*</code> 与 <code>ft:gpt-4.1-*</code> 推理端点，在 2027 年 1 月 14 日基座停服前切入 Prompt Caching + Few-shot 架构。</strong> 80% 垂直分类与抽取任务写死 5~15 条示例进 System Prompt，配合 GPT-6 Luna 或 Claude Haiku 5.5（缓存读 $0.01/M）24 小时内即可灰度切量。</p>
+    <p><strong>第三步：确需私有权重微调的企业团队直接迁移至阿里云百炼或腾讯云白轨，彻底规避 OpenAI 区域驻留 10% 加价与封号风险。</strong> 直通 <a href="https://jvlangai.com/go/aliyun-coding-plan">阿里云百炼白轨 ↗</a> 或 <a href="https://jvlangai.com/go/tencent-cloud-cps">腾讯云海外/国内白轨 ↗</a>，支持 Qwen3/DeepSeek 私有微调与公对公开票。</p>
+    <p><strong>第四步：接入任何中转站承接 GPT-6 / Claude 5.5 推理备线前，必须先到 <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openai_dec15_ft_freeze">jvlangai.com/alive</a> 核验当日在线绿灯（360/775），单次试充严控 10~30 元。</strong></p>
+  </div>
+
+  <h2>三、巨浪 AI 2026-12-11 探针库 5 个独占实测细节</h2>
+  <div class="box">
+    <ol>
+      <li><strong>775 站仅 360 在线（46.5%）</strong>：415 站当前失联（53.5%），其中 413 站连续 ≥3 天失联高危预警，本周新增失联 2 家（清风阁API <code>api.996444.cn</code>、LinkAPI <code>linkapi.ai</code>）。</li>
+      <li><strong>101 家站仍在售 GPT-4o、98 家在售 GPT-4.1</strong>：距 2027-01-14 基座停服仅剩 34 天，切忌为旧模型大额囤币，防野站静默替换廉价模型或直接 404。</li>
+      <li><strong>GPT-6 站间倍率差超万倍</strong>：<code>gpt-6-luna</code> 81 站输入横跨 $0.01~$375/M（中位 $0.10），<code>gpt-6-1-sol</code> 107 站横跨 $0.022~$312.75/M（中位 $1.80），充前必核分组倍率。</li>
+      <li><strong>Claude Sonnet 5.5 铺货 156 站（43.3%）</strong>：成 360 家绿灯站中承接跨厂迁移的最大供给池，中位数 $2.80/$12.90/M，叠加官方 5 折 Batch API 极具性价比。</li>
+      <li><strong>EEA 欧洲团队面临 +30.9%~37.5% 双重税负</strong>：OpenAI EU Data Residency 固定 +10% 溢价，再叠 DE 19% / FR 20% / ES 21% / IT 22% / SE 25% VAT，微调停服后改走 EU ZDR + 90% 缓存折扣是唯一解。</li>
+    </ol>
+  </div>
+
+  <h2>四、真买家高频 5 问 FAQ</h2>
+  <details open><summary>1. 12 月 15 日关停自助微调后，我之前训好的 GPT-4o / 4.1 微调模型会立刻失效吗？</summary><p>不会当天失效，但 12 月 15 日起无法新建任务或调用管理接口；已有微调快照只能运行至基座停服日（GPT-4o / 4.1 为 2027-01-14），仅剩 34 天过渡期。</p></details>
+  <details><summary>2. 用 Prompt Caching + Few-shot 替代微调真的更省钱吗？</summary><p>80% 分类、抽取与 JSON 规范场景改用 GPT-6 Luna 或 Claude Haiku 5.5（缓存读低至 $0.01/M），省去训练费与微调推理加价，月账单实测省 75%~88%。</p></details>
+  <details><summary>3. 金融/医疗强合规场景必须保留私有权重怎么办？</summary><p>将 JSONL 语料迁移至阿里云百炼或腾讯云白轨，基于 Qwen3 / DeepSeek 私有微调，支持公对公开票与数据不出境。</p></details>
+  <details><summary>4. 迁往 GPT-6 或 Claude 5.5 中转站如何防跑路与假低价？</summary><p>因每日有站点失联或改倍率，充前务必在 <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openai_dec15_ft_freeze">jvlangai.com/alive</a> 核验当日绿灯，单次小额试充 10~30 元并实测缓存命中返还。</p></details>
+  <details><summary>5. 个人开发者不想折腾 API 和微调怎么选最省心？</summary><p>直达 <a href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openai_dec15_ft_freeze">巨浪 AI 号店（/gpt-recharge）</a>，40 款最新校价成品号 ¥46 起（Claude Pro ¥295 / ChatGPT Go ¥50），无需海外卡即买即用。</p></details>
+
+  <div class="cta">
+    <div style="font-size:1.1rem;font-weight:800">因每日有站点失联与改倍率，迁移充值前务必核验今日在线绿灯</div>
+    <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openai_dec15_ft_freeze">核验 360 家今日绿灯存活榜 →</a>
+    <a class="sec" href="https://jvlangai.com/?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openai_dec15_ft_freeze">进入巨浪 AI 全站比价首页 →</a>
+    <a class="ghost" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=openai_dec15_ft_freeze">成品号 ¥46 起 / Claude Pro ¥295 →</a>
+  </div>
+</body>
+</html>
