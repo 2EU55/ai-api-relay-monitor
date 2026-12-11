@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>EEA Europe Guide (EN/DE/FR): Cursor → Grok Build Pricing (€33–€220 incl. EU VAT) vs GDPR-Safe LiteLLM &amp; 360 Live API Relays</title>
+  <meta name="description" content="European Economic Area (EEA) developer audit: Cursor renamed to Grok Build ($30–$200 + 19%–23% EU VAT + API list price for Claude/GPT). Compare EUR total cost, Frankfurt eu-central-1 GDPR latency, and 360/775 live relays (2026-12-11)." />
+  <link rel="canonical" href="https://jvlangai.com/guides/cursor-grok-build-x-subscription-pricing-vs-china-coding-plan-relay-audit" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-en.html" />
+  <link rel="alternate" hreflang="en-GB" href="https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-eea.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-eea.html" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-cursor-grok-build-2026-1200x630.svg" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "EEA / EU Developer Audit: Grok Build (ex-Cursor) EUR + VAT Cost vs GDPR Cloud & 775 LLM Relays (2026-12-11)",
+      "description": "Independent EEA benchmark comparing Grok Build X Subscription EUR+VAT billing against Frankfurt eu-central-1 / Azure Sweden Central and 360/775 live API relays.",
+      "dateModified": "2026-12-11",
+      "url": "https://jvlangai.com/alive"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How much does Grok Build (ex-Cursor) actually cost in Germany or France with EU VAT?", "acceptedAnswer": { "@type": "Answer", "text": "Premium ($30) reaches ~€33–€35/mo with 19%–20% EU VAT, Super ($100) reaches ~€110–€115/mo, and Ultra ($200) exceeds €220/mo—before paying separate API list prices for Claude or GPT models." } },
+        { "@type": "Question", "name": "Ist Grok Build für DSGVO/GDPR-Projekte in Deutschland und der EU geeignet?", "acceptedAnswer": { "@type": "Answer", "text": "Für streng regulierte DSGVO-Teams empfiehlt sich AWS Bedrock eu-central-1 (Frankfurt) oder Azure Sweden Central kombiniert mit einem selbst gehosteten LiteLLM-Gateway statt US-gebundener X-Subscription-Drittanbieter-Routing." } },
+        { "@type": "Question", "name": "Pourquoi les développeurs français et européens migrent-ils de Cursor vers Cline + LiteLLM ?", "acceptedAnswer": { "@type": "Answer", "text": "La suppression du forfait Pro à 20 $ et la facturation séparée de Claude/GPT au tarif API officiel alourdissent la facture TTC (TVA 20 %), alors qu'un routage hybride européen + relais vérifiés réduit les coûts de 50 % à 70 %." } },
+        { "@type": "Question", "name": "How many third-party API relays are genuinely online today (2026-12-11)?", "acceptedAnswer": { "@type": "Answer", "text": "Only 360 of 775 monitored relays (46.5%) passed Jvlang AI's 2026-12-11 probe; 413 have been offline for 3+ consecutive days." } },
+        { "@type": "Question", "name": "Can EEA engineers check relay status without uploading API keys?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Both https://jvlangai.com/alive and the read-only Remote HTTP MCP (https://jvlangai.com/mcp) require zero login and zero API key uploads." } }
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px 16px;line-height:1.7;color:#1f2937;background:#f8fafc}
+    nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;font-size:.88rem}
+    nav a{background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:6px;text-decoration:none;color:#0f172a}
+    nav a.active{background:#065f46;color:#fff;border-color:#065f46}
+    header{background:#064e3b;color:#fff;padding:26px;border-radius:12px;margin-bottom:18px}
+    header h1{margin:0 0 10px;font-size:1.48rem}
+    .lead{background:#065f46;border-left:4px solid #34d399;padding:12px 16px;border-radius:6px;color:#ecfdf5;font-weight:600}
+    .lang-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px;margin:14px 0}
+    .lang-card{background:#fff;border:1px solid #d1fae5;border-radius:10px;padding:14px}
+    section{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:20px;margin-bottom:16px}
+    table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:10px}
+    th,td{border-bottom:1px solid #e2e8f0;padding:10px 8px;text-align:left;vertical-align:top}
+    th{background:#ecfdf5}
+    .cta-box{background:#ecfdf5;border:2px solid #059669;border-radius:12px;padding:18px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;margin:6px 8px 0 0;font-size:.92rem}
+    .btn-primary{background:#059669;color:#fff}
+    .btn-dark{background:#0f172a;color:#fff}
+    img.discover{width:100%;height:auto;border-radius:10px;margin-bottom:16px}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./eu-en.html">← EEA Hub</a>
+    <a href="./hot-cursor-grok-build-2026-zh.html">中文版</a>
+    <a href="./hot-cursor-grok-build-2026-en.html">Global English</a>
+    <a class="active" href="./hot-cursor-grok-build-2026-eea.html">🇪🇺 EEA Europe (EN/DE/FR)</a>
+  </nav>
+
+  <header>
+    <h1>🇪🇺 EEA Europe Developer Audit: Cursor → Grok Build (€33–€220/mo incl. EU VAT) vs GDPR Frankfurt Cloud &amp; 360 Live API Relays</h1>
+    <p class="lead">EEA Summary (2026-12-11): Cursor's Grok Build shift retires $20 Pro and bills Claude/GPT separately at API list prices plus 19%–23% EU VAT; Jvlang AI verified only 360 of 775 relays online (46.5%)—use Frankfurt GDPR primary rails + live-checked backups.</p>
+  </header>
+
+  <div class="lang-grid">
+    <div class="lang-card">
+      <strong>🇬🇧 English (EEA / UK)</strong>
+      <p>Grok Build Premium ($30 → ~€34 TTC) and Super ($100 → ~€112 TTC) no longer bundle Claude/GPT. Combine AWS Bedrock <code>eu-central-1</code> with Cline + verified relays to cut spend by 60%+.</p>
+    </div>
+    <div class="lang-card">
+      <strong>🇩🇪 Deutsch (DACH · 19% MwSt.)</strong>
+      <p>Cursor heißt jetzt Grok Build: Kein 20-$-Pro mehr, Drittanbieter-Modelle (Claude/GPT) kosten zusätzlich den vollen API-Listenpreis zzgl. 19 % MwSt. DSGVO-sicherer Ausweg: Frankfurt <code>eu-central-1</code> + selbst gehostetes LiteLLM.</p>
+    </div>
+    <div class="lang-card">
+      <strong>🇫🇷 Français (France / Benelux · 20% TVA)</strong>
+      <p>Avec Grok Build (ex-Cursor), Claude et GPT sont facturés en sus au tarif API officiel + 20 % TVA. L'alternative RGPD : Azure Sweden Central / AWS Francfort + Cline et vérification quotidienne sur jvlangai.com/alive.</p>
+    </div>
+  </div>
+
+  <img class="discover" src="./assets/discover-cursor-grok-build-2026-1200x630.svg" width="1200" height="630" alt="EEA EUR and GDPR comparison for Grok Build vs Cloud and 360 live relays" />
+
+  <section>
+    <h2>1. EEA Cost (EUR / USD + EU VAT) &amp; GDPR Latency Matrix (2026-12-11)</h2>
+    <table>
+      <thead>
+        <tr><th>Option for EEA Teams</th><th>USD / EUR Real Cost (incl. ~20% EU VAT)</th><th>EU Latency &amp; GDPR Residency</th><th>Jvlang AI Probe Signal</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Grok Build Premium / Super / Ultra</strong></td><td>$30 (~€34) / $100 (~€112) / $200 (~€224) + 3rd-party API list price</td><td>US-centric routing; cross-border DPA review needed for EU enterprise</td><td>Legacy $20 Pro switch is irreversible; peak throttling reported</td></tr>
+        <tr><td><strong>AWS Bedrock <code>eu-central-1</code> / Azure Sweden</strong></td><td>Direct list API (~€0.93/$1) + 0% middleman markup; EU VAT invoice</td><td>12–28ms from Frankfurt/Paris/Amsterdam; strict EU data residency</td><td>Recommended GDPR primary rail for production EU repos</td></tr>
+        <tr><td><strong>Self-Hosted LiteLLM + Cloud VPS</strong></td><td>€4–€6/mo VPS + direct keys or compliant coding plans</td><td>Full audit logs, zero key sharing, custom Prompt Cache TTL control</td><td>Zero-upload config exported via <a href="https://jvlangai.com/tools/config-generator?utm_source=gh_hot_eea&utm_campaign=cursor-grok-build">/tools/config-generator</a></td></tr>
+        <tr><td><strong>360 Live Verified Relays (Non-PII R&amp;D)</strong></td><td>Micro top-ups (€2–€5); DeepSeek V4 Pro from $0.4356/$1.3068</td><td>Use strictly for non-PII prototyping &amp; open-source benchmarks</td><td>Only 360/775 online (46.5%), 413 down ≥3d, 5.5x–10.8x Claude spreads</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. 4-Step EEA Migration &amp; GDPR Safeguard</h2>
+    <ol>
+      <li><strong>Do not migrate legacy $20 Cursor Pro accounts into The X Subscription, because EU teams immediately lose bundled third-party model pricing permanently.</strong></li>
+      <li><strong>Split workloads into "EU GDPR Primary Rail (Frankfurt/Sweden)" for client code and "Low-Cost Open-Weight / Verified Relay" for non-PII boilerplate.</strong></li>
+      <li><strong>Audit Prompt Cache 5m (1.25x) vs 1h (2.0x) write premiums locally via Jvlang AI's zero-network calculator before switching IDE agents.</strong></li>
+      <li><strong>Connect the read-only Remote HTTP MCP (https://jvlangai.com/mcp) to verify relay green status inside Cline or Claude Code with zero key uploads.</strong></li>
+    </ol>
+  </section>
+
+  <section class="cta-box">
+    <h2>3. Live EEA Verification &amp; Zero-Upload Tools</h2>
+    <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=gh_hot_eea&utm_campaign=cursor-grok-build">Check 360/775 Live Relays ↗</a>
+    <a class="btn btn-dark" href="https://jvlangai.com/tools/cache-roi-calc?utm_source=gh_hot_eea&utm_campaign=cursor-grok-build">Zero-Upload Prompt Cache Calculator ↗</a>
+    <a class="btn btn-dark" href="https://jvlangai.com/mcp">Zero-Install Remote HTTP MCP ↗</a>
+  </section>
+</body>
+</html>

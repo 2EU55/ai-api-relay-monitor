@@ -5,6 +5,8 @@
 [![Warning](https://img.shields.io/badge/3%2B%20Days%20Down-413%20Providers-red?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![License](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey?style=flat-square)](https://jvlangai.com/?utm_campaign=g1030-20)
 
+> **🔥 [2026-12-11 19:20 突发实测：Cursor 更名 Grok Build 取消 $20 Pro vs 阿里云百炼双十二 & 360 家在线中转站避坑](https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-en.html)** | **[🇪🇺 EEA Europe (EN/DE/FR · EUR & GDPR)](https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-eea.html)**
+>
 > **🔥 [2026-12-11 突发实测：OpenAI 下线 GPT-5 与 o3 迁移避坑与 166 家稳定替代报价](./docs/hot-2026-12-11-gpt5-o3-sunset-zh.md)** | **[English Hot Audit](./docs/hot-2026-12-11-gpt5-o3-sunset-en.md)** | **[Europe EEA (EN/DE/FR · EUR)](https://2eu55.github.io/ai-api-relay-monitor/hot-gpt5-o3-eea.html)**
 >
 > **🛡️ [Claude Code 防降智、5h 限流与验真专题站 (ZH/EN/EEA)](https://2eu55.github.io/claude-code-anti-nerf-and-relay-audit/)** | **[三轨省钱对比站](https://2eu55.github.io/llm-api-pricing-vs-coding-plan/)** | **[📡 实时失联预警 RSS /feed.xml](https://jvlangai.com/feed.xml)**
