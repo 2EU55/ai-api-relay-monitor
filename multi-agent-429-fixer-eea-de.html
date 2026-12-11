@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>CrewAI / AutoGen / Mastra 400 & 429 Fixer für EU-Teams (DSGVO & Failover · 2026-12-11)</title>
+<meta name="description" content="2026-12-11 Audit (775 Relays, 360 aktiv 46,5%): CrewAI custom_openai=True, AutoGen GroupChat 400 & Mastra 429-Backoff DSGVO-konform konfigurieren.">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-eea-de.html">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-en.html">
+<link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-eea-de.html">
+<link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-eea-fr.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-en.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CrewAI / AutoGen / Mastra 400 & 429 Fixer für EU-Teams (DSGVO & Failover · 2026-12-11)">
+<meta property="og:description" content="2026-12-11 Audit (775 Relays, 360 aktiv 46,5%): CrewAI custom_openai=True, AutoGen GroupChat 400 & Mastra 429-Backoff DSGVO-konform konfigurieren.">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-multi-agent-429-2026-1200x630.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"CrewAI / AutoGen / Mastra 400 & 429 Fixer für EU-Teams (DSGVO & Failover · 2026-12-11)","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-eea-de.html","description":"2026-12-11 Audit (775 Relays, 360 aktiv 46,5%): CrewAI custom_openai=True, AutoGen GroupChat 400 & Mastra 429-Backoff DSGVO-konform konfigurieren.","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-multi-agent-429-2026-1200x630.svg","width":1200,"height":630}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Warum scheitern parallele Agenten oft an HTTP 429?","acceptedAnswer":{"@type":"Answer","text":"Gleichzeitige Tool-Calls sprengen enge RPM/TPM-Grenzen vieler Relays. Backoff + Jitter und ein Fallback-Endpunkt lösen das Problem."}},{"@type":"Question","name":"Wie viele Relays bestehen den täglichen Uptime-Test?","acceptedAnswer":{"@type":"Answer","text":"Am 11.12.2026 waren 360 von 775 (46,5 %) online und 413 (53,3 %) seit ≥3 Tagen offline."}},{"@type":"Question","name":"Funktioniert der Remote MCP Endpunkt ohne Installation?","acceptedAnswer":{"@type":"Answer","text":"Ja, https://jvlangai.com/mcp bietet schreibgeschützte Uptime-Prüfung direkt über Streamable HTTP."}},{"@type":"Question","name":"Werden Secrets an diesen Generator übertragen?","acceptedAnswer":{"@type":"Answer","text":"Nein, die Code-Generierung läuft 100 % lokal im Browser."}},{"@type":"Question","name":"Wo finde ich geprüfte Alternativen bei Ausfall?","acceptedAnswer":{"@type":"Answer","text":"Auf https://jvlangai.com/alive und https://jvlangai.com/."}}]}]}</script>
+<style>
+  :root{--bg:#0b1120;--card:#111b33;--line:#243352;--txt:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--ok:#34d399;--warn:#fbbf24}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65}
+  .wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+  .nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;font-size:13px}
+  .nav a{color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+  .badge{display:inline-block;background:#172554;color:var(--accent);padding:4px 12px;border-radius:999px;font-size:12px;font-weight:700}
+  h1{font-size:clamp(24px,4vw,36px);line-height:1.25;margin:12px 0}
+  .lead{background:var(--card);border-left:4px solid var(--ok);padding:16px 18px;border-radius:10px;font-size:16px;margin:16px 0 24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:20px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+  th{background:#0f172a;color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+  label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+  input,select{width:100%;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:#0f172a;color:#fff;font-size:14px}
+  button{background:var(--accent);color:#06121f;border:0;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;margin-top:12px}
+  pre{background:#060b16;border:1px solid var(--line);padding:14px;border-radius:10px;overflow:auto;font-size:13px;color:#a5f3fc}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
+  .btn-p{background:var(--ok);color:#042f2e} .btn-s{background:#1e293b;color:#fff;border:1px solid var(--line)}
+  details{border-bottom:1px solid var(--line);padding:10px 0} summary{cursor:pointer;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="./">Hub (775 Relays)</a>
+    <a href="./multi-agent-429-fixer-en.html">EN</a><a href="./multi-agent-429-fixer-eea-de.html">DE</a><a href="./multi-agent-429-fixer-eea-fr.html">FR</a><a href="./multi-agent-429-fixer-zh.html">ZH-CN</a><a href="./multi-agent-429-fixer-en.html">X-DEFAULT</a>
+    <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26">Live Uptime Board ↗</a>
+    <a href="https://jvlangai.com/?utm_source=github_pages&utm_campaign=g1030-26">jvlangai.com ↗</a>
+  </div>
+  <span class="badge">2026-12-11 EEA DEUTSCH · MULTI-AGENT & DSGVO</span>
+  <h1>CrewAI, AutoGen & Mastra: 400/429-Fehlerbehebung & DSGVO-Failover für EU-Entwickler</h1>
+  <div class="lead">Im Jvlang-AI-Audit vom 11.12.2026 sind nur 360 von 775 LLM-Relays (46,5 %) online, während 413 (53,3 %) seit ≥3 Tagen ausfallen. Prüfen Sie Live-Endpunkte vor dem Deployment auf <a href="https://jvlangai.com/alive?utm_source=eea_de&utm_campaign=g1030-26" style="color:#34d399">jvlangai.com/alive</a>.</div>
+  <img src="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-multi-agent-429-2026-1200x630.svg" alt="CrewAI / AutoGen / Mastra 400 & 429 Fixer für EU-Teams (DSGVO & Failover · 2026-12-11)" width="1200" height="630" style="width:100%;height:auto;border-radius:12px;border:1px solid #243352">
+  <section class="card">
+    <h2>Fehlerdiagnose für Multi-Agent-Systeme (DE/AT/CH)</h2>
+    <div style="overflow-x:auto"><table><thead><tr><th>Framework</th><th>Typischer 400/429-Fehler</th><th>Sofortlösung</th><th>Live-Check</th></tr></thead><tbody><tr><td>CrewAI</td><td>HTTP 400 fehlendes Provider-Mapping</td><td>custom_openai=True & max_rpm setzen</td><td><a href="https://jvlangai.com/alive?utm_source=eea_de&utm_campaign=g1030-26" style="color:#34d399">360 aktive Relays →</a></td></tr><tr><td>AutoGen GroupChat</td><td>HTTP 400 Rollenkonflikt tool/assistant</td><td>Nachrichtenrollen normalisieren + Jitter-Backoff</td><td><a href="https://jvlangai.com/mcp?utm_source=eea_de&utm_campaign=g1030-26" style="color:#38bdf8">Remote /mcp →</a></td></tr><tr><td>Mastra</td><td>404 /v1/responses auf New-API</td><td>relay.chat() statt responses() verwenden</td><td><a href="https://jvlangai.com/?utm_source=eea_de&utm_campaign=g1030-26" style="color:#38bdf8">Preisindex →</a></td></tr></tbody></table></div>
+  </section>
+  <section class="card"><h2>Lokaler Patch-Generator für 400/429-Backoff</h2>
+      <div class="grid">
+        <div><label>Framework</label><select id="fw"><option value="crewai">CrewAI</option><option value="autogen">AutoGen</option><option value="mastra">Mastra</option></select></div>
+        <div><label>Parallele Agenten</label><input id="ag" type="number" value="6" min="2"></div>
+        <div><label>Relay RPM-Limit</label><input id="rpm" type="number" value="30" min="5"></div>
+      </div>
+      <button onclick="genAgentPatch()">Patch generieren</button>
+      <pre id="maout"></pre></section>
+  <section class="card">
+    <h2>4 Regeln gegen 429-Ausfälle in der Produktion</h2>
+    <ol><li>max_rpm in CrewAI immer auf maximal 80 % des Relay-Limits drosseln.</li><li>In AutoGen GroupChat aufeinanderfolgende Tool-/Assistant-Rollen bereinigen.</li><li>In Mastra explizit .chat() aufrufen, um /v1/responses-404 zu vermeiden.</li><li>Täglich den Status der 360 aktiven Relays über jvlangai.com/alive oder /mcp abfragen.</li></ol>
+  </section>
+  <section class="card">
+    <h2>Häufige Fragen (FAQ)</h2>
+    <details open><summary>Warum scheitern parallele Agenten oft an HTTP 429?</summary><p>Gleichzeitige Tool-Calls sprengen enge RPM/TPM-Grenzen vieler Relays. Backoff + Jitter und ein Fallback-Endpunkt lösen das Problem.</p></details><details open><summary>Wie viele Relays bestehen den täglichen Uptime-Test?</summary><p>Am 11.12.2026 waren 360 von 775 (46,5 %) online und 413 (53,3 %) seit ≥3 Tagen offline.</p></details><details open><summary>Funktioniert der Remote MCP Endpunkt ohne Installation?</summary><p>Ja, https://jvlangai.com/mcp bietet schreibgeschützte Uptime-Prüfung direkt über Streamable HTTP.</p></details><details open><summary>Werden Secrets an diesen Generator übertragen?</summary><p>Nein, die Code-Generierung läuft 100 % lokal im Browser.</p></details><details open><summary>Wo finde ich geprüfte Alternativen bei Ausfall?</summary><p>Auf https://jvlangai.com/alive und https://jvlangai.com/.</p></details>
+  </section>
+  <section class="card">
+    <h2>Live-Uptime & Remote MCP nutzen</h2>
+    <div class="cta"><a class="btn btn-p" href="https://jvlangai.com/alive?utm_source=eea_de&utm_campaign=g1030-26" target="_blank" rel="noopener">360 aktive Relays prüfen ↗</a><a class="btn btn-s" href="https://jvlangai.com/?utm_source=eea_de&utm_campaign=g1030-26" target="_blank" rel="noopener">Modell-Preisindex ↗</a><a class="btn btn-s" href="https://jvlangai.com/mcp?utm_source=eea_de&utm_campaign=g1030-26" target="_blank" rel="noopener">Remote MCP /mcp ↗</a></div>
+  </section>
+</div>
+<script>
+function genAgentPatch(){
+  const fw=document.getElementById('fw').value;
+  const agents=Math.max(2,Number(document.getElementById('ag').value)||6);
+  const rpm=Math.max(5,Number(document.getElementById('rpm').value)||30);
+  const perAgent=Math.max(1,Math.floor(rpm/agents));
+  let code='';
+  if(fw==='crewai'){
+    code='from crewai import LLM, Crew\nllm = LLM(model="openai/claude-sonnet-4-6", base_url="https://<green-relay>/v1", api_key=os.environ["RELAY_KEY"], custom_openai=True)\ncrew = Crew(agents=[...], max_rpm='+rpm+', verbose=True) # ~'+perAgent+' RPM/agent';
+  }else if(fw==='autogen'){
+    code='# AutoGen GroupChat: normalize tool/assistant roles & add tenacity backoff\nfrom tenacity import retry, wait_exponential_jitter, stop_after_attempt\n@retry(wait=wait_exponential_jitter(initial=1.5, max=30), stop=stop_after_attempt(5))\ndef call_relay(...): ... # Cap concurrency <= '+Math.min(agents,4)+' workers';
+  }else{
+    code='// Mastra custom OpenAI-compatible provider with 429 backoff\nimport { createOpenAI } from "@ai-sdk/openai";\nconst relay = createOpenAI({ baseURL: "https://<green-relay>/v1", apiKey: process.env.RELAY_KEY });\nexport const model = relay.chat("claude-sonnet-4-6"); // Avoid /v1/responses 404, maxConcurrency='+Math.min(agents,3);
+  }
+  document.getElementById('maout').textContent = code + '\n\n# Verify green-light relays (360/775 alive on 2026-12-11): https://jvlangai.com/alive';
+}
+genAgentPatch();
+</script>
+</body>
+</html>

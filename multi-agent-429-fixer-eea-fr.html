@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Correcteur 400 & 429 CrewAI / AutoGen / Mastra (RGPD & Failover · 2026-12-11)</title>
+<meta name="description" content="Audit du 11/12/2026 (775 relais, 360 actifs 46,5 %) : corrigez CrewAI custom_openai=True, AutoGen GroupChat 400 et les avalanches 429 Mastra.">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-eea-fr.html">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-en.html">
+<link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-eea-de.html">
+<link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-eea-fr.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-en.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Correcteur 400 & 429 CrewAI / AutoGen / Mastra (RGPD & Failover · 2026-12-11)">
+<meta property="og:description" content="Audit du 11/12/2026 (775 relais, 360 actifs 46,5 %) : corrigez CrewAI custom_openai=True, AutoGen GroupChat 400 et les avalanches 429 Mastra.">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-multi-agent-429-2026-1200x630.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Correcteur 400 & 429 CrewAI / AutoGen / Mastra (RGPD & Failover · 2026-12-11)","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-eea-fr.html","description":"Audit du 11/12/2026 (775 relais, 360 actifs 46,5 %) : corrigez CrewAI custom_openai=True, AutoGen GroupChat 400 et les avalanches 429 Mastra.","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-multi-agent-429-2026-1200x630.svg","width":1200,"height":630}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Pourquoi CrewAI renvoie-t-il une erreur 400 sur un relais tiers ?","acceptedAnswer":{"@type":"Answer","text":"Sans custom_openai=True, LiteLLM ne route pas correctement l'identifiant de modèle personnalisé."}},{"@type":"Question","name":"Combien de relais sont actifs au 11/12/2026 ?","acceptedAnswer":{"@type":"Answer","text":"360 sur 775 (46,5 %) sont en ligne ; 413 (53,3 %) sont hors service depuis 3 jours ou plus."}},{"@type":"Question","name":"Comment éviter les 429 en exécution parallèle ?","acceptedAnswer":{"@type":"Answer","text":"Limitez la concurrence, ajoutez tenacity avec jitter et prévoyez un relais secondaire."}},{"@type":"Question","name":"Le point d'accès /mcp nécessite-t-il une installation ?","acceptedAnswer":{"@type":"Answer","text":"Non, https://jvlangai.com/mcp est un serveur Remote Streamable HTTP en lecture seule."}},{"@type":"Question","name":"Où comparer les tarifs en direct ?","acceptedAnswer":{"@type":"Answer","text":"Sur https://jvlangai.com/ et https://jvlangai.com/alive."}}]}]}</script>
+<style>
+  :root{--bg:#0b1120;--card:#111b33;--line:#243352;--txt:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--ok:#34d399;--warn:#fbbf24}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65}
+  .wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+  .nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;font-size:13px}
+  .nav a{color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+  .badge{display:inline-block;background:#172554;color:var(--accent);padding:4px 12px;border-radius:999px;font-size:12px;font-weight:700}
+  h1{font-size:clamp(24px,4vw,36px);line-height:1.25;margin:12px 0}
+  .lead{background:var(--card);border-left:4px solid var(--ok);padding:16px 18px;border-radius:10px;font-size:16px;margin:16px 0 24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:20px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+  th{background:#0f172a;color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+  label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+  input,select{width:100%;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:#0f172a;color:#fff;font-size:14px}
+  button{background:var(--accent);color:#06121f;border:0;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;margin-top:12px}
+  pre{background:#060b16;border:1px solid var(--line);padding:14px;border-radius:10px;overflow:auto;font-size:13px;color:#a5f3fc}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
+  .btn-p{background:var(--ok);color:#042f2e} .btn-s{background:#1e293b;color:#fff;border:1px solid var(--line)}
+  details{border-bottom:1px solid var(--line);padding:10px 0} summary{cursor:pointer;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="./">Hub (775 Relays)</a>
+    <a href="./multi-agent-429-fixer-en.html">EN</a><a href="./multi-agent-429-fixer-eea-de.html">DE</a><a href="./multi-agent-429-fixer-eea-fr.html">FR</a><a href="./multi-agent-429-fixer-zh.html">ZH-CN</a><a href="./multi-agent-429-fixer-en.html">X-DEFAULT</a>
+    <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26">Live Uptime Board ↗</a>
+    <a href="https://jvlangai.com/?utm_source=github_pages&utm_campaign=g1030-26">jvlangai.com ↗</a>
+  </div>
+  <span class="badge">2026-12-11 EEA FRANÇAIS · MULTI-AGENT & RGPD</span>
+  <h1>CrewAI, AutoGen & Mastra : Correcteur 400/429 & Générateur de Backoff Multi-Agent</h1>
+  <div class="lead">Selon l'audit Jvlang AI du 11/12/2026, seuls 360 relais API LLM sur 775 (46,5 %) sont actifs et 413 (53,3 %) hors ligne depuis ≥3 jours. Vérifiez vos relais en temps réel sur <a href="https://jvlangai.com/alive?utm_source=eea_fr&utm_campaign=g1030-26" style="color:#34d399">jvlangai.com/alive</a>.</div>
+  <img src="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-multi-agent-429-2026-1200x630.svg" alt="Correcteur 400 & 429 CrewAI / AutoGen / Mastra (RGPD & Failover · 2026-12-11)" width="1200" height="630" style="width:100%;height:auto;border-radius:12px;border:1px solid #243352">
+  <section class="card">
+    <h2>Matrice de résolution 400 & 429 Multi-Agent</h2>
+    <div style="overflow-x:auto"><table><thead><tr><th>Framework</th><th>Erreur fréquente</th><th>Correctif exact</th><th>Vérification</th></tr></thead><tbody><tr><td>CrewAI</td><td>HTTP 400 custom_openai manquant</td><td>Activer custom_openai=True & max_rpm</td><td><a href="https://jvlangai.com/alive?utm_source=eea_fr&utm_campaign=g1030-26" style="color:#34d399">360 relais actifs →</a></td></tr><tr><td>AutoGen GroupChat</td><td>HTTP 400 conflit de rôle tool/assistant</td><td>Normaliser les rôles + backoff exponentiel</td><td><a href="https://jvlangai.com/mcp?utm_source=eea_fr&utm_campaign=g1030-26" style="color:#38bdf8">Remote /mcp →</a></td></tr><tr><td>Mastra</td><td>404 /v1/responses sur New-API</td><td>Appeler relay.chat() explicitement</td><td><a href="https://jvlangai.com/?utm_source=eea_fr&utm_campaign=g1030-26" style="color:#38bdf8">Comparateur →</a></td></tr></tbody></table></div>
+  </section>
+  <section class="card"><h2>Générateur local de correctif 400/429</h2>
+      <div class="grid">
+        <div><label>Framework</label><select id="fw"><option value="crewai">CrewAI</option><option value="autogen">AutoGen</option><option value="mastra">Mastra</option></select></div>
+        <div><label>Agents parallèles</label><input id="ag" type="number" value="6" min="2"></div>
+        <div><label>Limite RPM</label><input id="rpm" type="number" value="30" min="5"></div>
+      </div>
+      <button onclick="genAgentPatch()">Générer le patch</button>
+      <pre id="maout"></pre></section>
+  <section class="card">
+    <h2>4 règles pour éviter les cascades HTTP 429</h2>
+    <ol><li>Plafonnez max_rpm dans CrewAI à 80 % de la limite du relais.</li><li>Nettoyez les tours assistant/tool consécutifs dans AutoGen GroupChat.</li><li>Forcez relay.chat() sous Mastra pour contourner les 404 /v1/responses.</li><li>Surveillez les 360 relais verts via https://jvlangai.com/alive ou /mcp.</li></ol>
+  </section>
+  <section class="card">
+    <h2>FAQ Multi-Agent (5 questions)</h2>
+    <details open><summary>Pourquoi CrewAI renvoie-t-il une erreur 400 sur un relais tiers ?</summary><p>Sans custom_openai=True, LiteLLM ne route pas correctement l'identifiant de modèle personnalisé.</p></details><details open><summary>Combien de relais sont actifs au 11/12/2026 ?</summary><p>360 sur 775 (46,5 %) sont en ligne ; 413 (53,3 %) sont hors service depuis 3 jours ou plus.</p></details><details open><summary>Comment éviter les 429 en exécution parallèle ?</summary><p>Limitez la concurrence, ajoutez tenacity avec jitter et prévoyez un relais secondaire.</p></details><details open><summary>Le point d'accès /mcp nécessite-t-il une installation ?</summary><p>Non, https://jvlangai.com/mcp est un serveur Remote Streamable HTTP en lecture seule.</p></details><details open><summary>Où comparer les tarifs en direct ?</summary><p>Sur https://jvlangai.com/ et https://jvlangai.com/alive.</p></details>
+  </section>
+  <section class="card">
+    <h2>Vérifier les relais & connecter /mcp</h2>
+    <div class="cta"><a class="btn btn-p" href="https://jvlangai.com/alive?utm_source=eea_fr&utm_campaign=g1030-26" target="_blank" rel="noopener">Voir les 360 relais actifs ↗</a><a class="btn btn-s" href="https://jvlangai.com/?utm_source=eea_fr&utm_campaign=g1030-26" target="_blank" rel="noopener">Index des prix live ↗</a><a class="btn btn-s" href="https://jvlangai.com/mcp?utm_source=eea_fr&utm_campaign=g1030-26" target="_blank" rel="noopener">Endpoint Remote MCP ↗</a></div>
+  </section>
+</div>
+<script>
+function genAgentPatch(){
+  const fw=document.getElementById('fw').value;
+  const agents=Math.max(2,Number(document.getElementById('ag').value)||6);
+  const rpm=Math.max(5,Number(document.getElementById('rpm').value)||30);
+  const perAgent=Math.max(1,Math.floor(rpm/agents));
+  let code='';
+  if(fw==='crewai'){
+    code='from crewai import LLM, Crew\nllm = LLM(model="openai/claude-sonnet-4-6", base_url="https://<green-relay>/v1", api_key=os.environ["RELAY_KEY"], custom_openai=True)\ncrew = Crew(agents=[...], max_rpm='+rpm+', verbose=True) # ~'+perAgent+' RPM/agent';
+  }else if(fw==='autogen'){
+    code='# AutoGen GroupChat: normalize tool/assistant roles & add tenacity backoff\nfrom tenacity import retry, wait_exponential_jitter, stop_after_attempt\n@retry(wait=wait_exponential_jitter(initial=1.5, max=30), stop=stop_after_attempt(5))\ndef call_relay(...): ... # Cap concurrency <= '+Math.min(agents,4)+' workers';
+  }else{
+    code='// Mastra custom OpenAI-compatible provider with 429 backoff\nimport { createOpenAI } from "@ai-sdk/openai";\nconst relay = createOpenAI({ baseURL: "https://<green-relay>/v1", apiKey: process.env.RELAY_KEY });\nexport const model = relay.chat("claude-sonnet-4-6"); // Avoid /v1/responses 404, maxConcurrency='+Math.min(agents,3);
+  }
+  document.getElementById('maout').textContent = code + '\n\n# Verify green-light relays (360/775 alive on 2026-12-11): https://jvlangai.com/alive';
+}
+genAgentPatch();
+</script>
+</body>
+</html>

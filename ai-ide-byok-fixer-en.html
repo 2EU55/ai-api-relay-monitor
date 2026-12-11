@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>AI IDE Credits vs BYOK Relay Calculator & Windsurf/Zed/Kiro/Trae Error Fixer (2026-12-11)</title>
+<meta name="description" content="2026-12-11 audit of 775 LLM API relays (360 alive 46.5%, 413 down 53.3%): fix Windsurf/Zed/Kiro/Trae BYOK 404/auth/model-collision errors & compare EU VAT (17%-27%) costs.">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-en.html">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-en.html">
+<link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-eea-de.html">
+<link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-eea-fr.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-en.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI IDE Credits vs BYOK Relay Calculator & Windsurf/Zed/Kiro/Trae Error Fixer (2026-12-11)">
+<meta property="og:description" content="2026-12-11 audit of 775 LLM API relays (360 alive 46.5%, 413 down 53.3%): fix Windsurf/Zed/Kiro/Trae BYOK 404/auth/model-collision errors & compare EU VAT (17%-27%) costs.">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-ai-ide-byok-2026-1200x630.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"AI IDE Credits vs BYOK Relay Calculator & Windsurf/Zed/Kiro/Trae Error Fixer (2026-12-11)","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-en.html","description":"2026-12-11 audit of 775 LLM API relays (360 alive 46.5%, 413 down 53.3%): fix Windsurf/Zed/Kiro/Trae BYOK 404/auth/model-collision errors & compare EU VAT (17%-27%) costs.","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-ai-ide-byok-2026-1200x630.svg","width":1200,"height":630}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does Windsurf or Cursor ignore my custom API key and still burn credits?","acceptedAnswer":{"@type":"Answer","text":"Built-in model IDs often match internal regex rules that route back to proprietary credit pools. Using a custom model alias with a verified /v1 endpoint prevents silent credit burn."}},{"@type":"Question","name":"How many third-party LLM API relays are actually online in December 2026?","acceptedAnswer":{"@type":"Answer","text":"Our daily automated probe on 2026-12-11 checked 775 providers: 360 (46.5%) are online and 413 (53.3%) have been unreachable for 3+ consecutive days."}},{"@type":"Question","name":"Why do European developers in Hungary (27%) or Croatia (25%) pay significantly more for IDE subscriptions?","acceptedAnswer":{"@type":"Answer","text":"USD SaaS subscriptions add 17%–27% EEA VAT plus FX card spreads; switching heavy coding workloads to verified pay-as-you-go relays or enterprise cloud plans cuts monthly spend by 40%–70%."}},{"@type":"Question","name":"How do I fix \"Route /api/messages not found\" in Zed or Kiro?","acceptedAnswer":{"@type":"Answer","text":"Switch the provider adapter from Anthropic Messages to OpenAI-compatible Chat Completions, or select one of the 241 Claude-verified relays listed on jvlangai.com/alive."}},{"@type":"Question","name":"What if I want zero configuration and zero relay downtime risk?","acceptedAnswer":{"@type":"Answer","text":"Use compliant cloud coding plans (Aliyun / Tencent Cloud) or pre-verified accounts at jvlangai.com/gpt-recharge."}}]}]}</script>
+<style>
+  :root{--bg:#0b1120;--card:#111b33;--line:#243352;--txt:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--ok:#34d399;--warn:#fbbf24}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65}
+  .wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+  .nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;font-size:13px}
+  .nav a{color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+  .badge{display:inline-block;background:#172554;color:var(--accent);padding:4px 12px;border-radius:999px;font-size:12px;font-weight:700}
+  h1{font-size:clamp(24px,4vw,36px);line-height:1.25;margin:12px 0}
+  .lead{background:var(--card);border-left:4px solid var(--ok);padding:16px 18px;border-radius:10px;font-size:16px;margin:16px 0 24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:20px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+  th{background:#0f172a;color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+  label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+  input,select{width:100%;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:#0f172a;color:#fff;font-size:14px}
+  button{background:var(--accent);color:#06121f;border:0;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;margin-top:12px}
+  pre{background:#060b16;border:1px solid var(--line);padding:14px;border-radius:10px;overflow:auto;font-size:13px;color:#a5f3fc}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
+  .btn-p{background:var(--ok);color:#042f2e} .btn-s{background:#1e293b;color:#fff;border:1px solid var(--line)}
+  details{border-bottom:1px solid var(--line);padding:10px 0} summary{cursor:pointer;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="./">Hub (775 Relays)</a>
+    <a href="./ai-ide-byok-fixer-en.html">EN</a><a href="./ai-ide-byok-fixer-eea-de.html">DE</a><a href="./ai-ide-byok-fixer-eea-fr.html">FR</a><a href="./ai-ide-byok-fixer-zh.html">ZH-CN</a><a href="./ai-ide-byok-fixer-en.html">X-DEFAULT</a>
+    <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26">Live Uptime Board ↗</a>
+    <a href="https://jvlangai.com/?utm_source=github_pages&utm_campaign=g1030-26">jvlangai.com ↗</a>
+  </div>
+  <span class="badge">2026-12-11 GLOBAL EN · 775 RELAYS AUDITED</span>
+  <h1>AI IDE Credits (Cursor/Windsurf/Kiro) vs BYOK Relay Calculator & 4-Error Fixer</h1>
+  <div class="lead">As of 2026-12-11, Jvlang AI audited 775 LLM API relays: only 360 (46.5%) are online while 413 (53.3%) have been down 3+ days. Before topping up any BYOK relay or paying 17%–27% EU VAT on IDE credits, verify today's green-light status at <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26" style="color:#34d399">jvlangai.com/alive</a>.</div>
+  <img src="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-ai-ide-byok-2026-1200x630.svg" alt="AI IDE Credits vs BYOK Relay Calculator & Windsurf/Zed/Kiro/Trae Error Fixer (2026-12-11)" width="1200" height="630" style="width:100%;height:auto;border-radius:12px;border:1px solid #243352">
+  <section class="card">
+    <h2>5-Track Cost & EU VAT Comparison (HU 27% ÁFA · HR 25% PDV · GR 24% ΦΠΑ · DE 19% · LU 17%)</h2>
+    <div style="overflow-x:auto"><table><thead><tr><th>Track / IDE</th><th>Billing Mechanism (2026Q4)</th><th>EU VAT Impact (17%–27%)</th><th>Top BYOK Failure Mode</th><th>Live Verification</th></tr></thead><tbody><tr><td>Cursor Pro / Teams</td><td>$20 pool + API overage (+$0.25/M BYOK fee on Teams)</td><td>€23.40–€25.40/mo + overage</td><td>Built-in model regex forces Credit burn</td><td><a href="https://jvlangai.com/alive?utm_campaign=g1030-26" style="color:#38bdf8">Check 360 Alive Relays →</a></td></tr><tr><td>Windsurf Pro / Max</td><td>Rolling daily/weekly quota ($15–$200)</td><td>€17.55–€236/mo incl. VAT</td><td>Double /v1 suffix causes HTTP 404</td><td><a href="https://jvlangai.com/?utm_campaign=g1030-26" style="color:#38bdf8">Compare Live Quotes →</a></td></tr><tr><td>Zed / Kiro / Trae</td><td>Task-weighted credits or BYOK</td><td>17% LU – 27% HU VAT on USD bills</td><td>Route /api/messages not found & x-api-key mismatch</td><td><a href="https://jvlangai.com/guides/claude-code-coding-plan?utm_campaign=g1030-26" style="color:#38bdf8">Coding Plan Audit →</a></td></tr><tr><td>Verified BYOK Relay</td><td>Pay-as-you-go token pricing (360 alive)</td><td>No IDE seat surcharge</td><td>413/775 relays offline (53.3% risk)</td><td><a href="https://jvlangai.com/alive?utm_campaign=g1030-26" style="color:#34d399">Live Green-Light List →</a></td></tr><tr><td>Compliant Cloud / Ready Account</td><td>Aliyun / Tencent Cloud CPS or Ready Pro Account</td><td>Predictable flat budget</td><td>Zero relay config needed</td><td><a href="https://jvlangai.com/gpt-recharge?utm_campaign=g1030-26" style="color:#fbbf24">Claude Pro / GPT Go →</a></td></tr></tbody></table></div>
+  </section>
+  <section class="card"><h2>100% Local Zero-Upload BYOK Error Fixer &amp; EU VAT Cost Estimator</h2>
+      <div class="grid">
+        <div><label>AI IDE</label><select id="ide"><option value="windsurf">Windsurf</option><option value="cursor">Cursor</option><option value="kiro">Kiro / Zed / Trae</option></select></div>
+        <div><label>BYOK Error Type</label><select id="err"><option value="v1">404 /v1 suffix mismatch</option><option value="messages">Route /api/messages not found</option><option value="auth">x-api-key vs Bearer 401</option><option value="collision">Model name regex collision</option></select></div>
+        <div><label>Monthly Tokens (M)</label><input id="mt" type="number" value="25" min="1"></div>
+        <div><label>EEA VAT Rate (%)</label><select id="vat"><option value="27">Hungary 27% ÁFA</option><option value="25">Croatia 25% PDV</option><option value="24">Greece 24% ΦΠΑ</option><option value="20" selected>France 20% TVA</option><option value="19">Germany 19% MwSt</option><option value="17">Luxembourg 17% TVA</option></select></div>
+      </div>
+      <button onclick="runIdeAudit()">Run Local Diagnosis (No Key Uploaded)</button>
+      <pre id="out"></pre></section>
+  <section class="card">
+    <h2>4-Step BYOK Fix Checklist for Windsurf, Zed, Kiro & Trae</h2>
+    <ol><li>Normalize Base URL to end with /v1 once: Windsurf and Trae auto-append /chat/completions, so passing /v1/chat/completions triggers 404.</li><li>Separate Anthropic and OpenAI endpoints: Route /api/messages not found occurs when an Anthropic SDK hits an OpenAI-only relay without /v1/messages support.</li><li>Match authentication headers strictly: Use x-api-key for native Anthropic routes and Authorization: Bearer for OpenAI-compatible gateways.</li><li>Bypass built-in model name regex collisions: Register a custom alias (e.g. relay-sonnet-46) and verify the relay is green on jvlangai.com/alive before funding.</li></ol>
+  </section>
+  <section class="card">
+    <h2>Frequently Asked Questions (5 Buyer Questions)</h2>
+    <details open><summary>Why does Windsurf or Cursor ignore my custom API key and still burn credits?</summary><p>Built-in model IDs often match internal regex rules that route back to proprietary credit pools. Using a custom model alias with a verified /v1 endpoint prevents silent credit burn.</p></details><details open><summary>How many third-party LLM API relays are actually online in December 2026?</summary><p>Our daily automated probe on 2026-12-11 checked 775 providers: 360 (46.5%) are online and 413 (53.3%) have been unreachable for 3+ consecutive days.</p></details><details open><summary>Why do European developers in Hungary (27%) or Croatia (25%) pay significantly more for IDE subscriptions?</summary><p>USD SaaS subscriptions add 17%–27% EEA VAT plus FX card spreads; switching heavy coding workloads to verified pay-as-you-go relays or enterprise cloud plans cuts monthly spend by 40%–70%.</p></details><details open><summary>How do I fix "Route /api/messages not found" in Zed or Kiro?</summary><p>Switch the provider adapter from Anthropic Messages to OpenAI-compatible Chat Completions, or select one of the 241 Claude-verified relays listed on jvlangai.com/alive.</p></details><details open><summary>What if I want zero configuration and zero relay downtime risk?</summary><p>Use compliant cloud coding plans (Aliyun / Tencent Cloud) or pre-verified accounts at jvlangai.com/gpt-recharge.</p></details>
+  </section>
+  <section class="card">
+    <h2>Verify Live Status & Compare Verified Providers</h2>
+    <div class="cta"><a class="btn btn-p" href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">Check 360 Alive Relays Today ↗</a><a class="btn btn-s" href="https://jvlangai.com/?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">Live Model Price Index ↗</a><a class="btn btn-s" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">Coding Plan Benchmark ↗</a><a class="btn btn-s" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">Ready Claude Pro / GPT Go ↗</a></div>
+  </section>
+</div>
+<script>
+function runIdeAudit(){
+  const ide=document.getElementById('ide').value;
+  const err=document.getElementById('err').value;
+  const mt=Math.max(1,Number(document.getElementById('mt').value)||25);
+  const vat=Number(document.getElementById('vat').value)||20;
+  const subUsd=ide==='cursor'?20+(mt>15?(mt-15)*1.8:0):ide==='windsurf'?15+(mt>20?45:0):19+(mt>18?21:0);
+  const byokUsd=(mt*0.85);
+  const euSubEur=(subUsd*0.93*(1+vat/100)).toFixed(2);
+  const euByokEur=(byokUsd*0.93).toFixed(2);
+  const fixes={
+    v1:'Set Base URL to https://<verified-relay>/v1 (never double-append /v1/chat/completions).',
+    messages:'Anthropic /v1/messages mismatch: switch protocol to Anthropic native or set OpenAI-compatible mode.',
+    auth:'Auth header conflict: Anthropic requires x-api-key; OpenAI relays require Authorization: Bearer.',
+    collision:'Model name regex collision: alias custom model ID (e.g. my-claude-sonnet) so IDE stops forcing paid Credits.'
+  };
+  document.getElementById('out').textContent =
+    'IDE: '+ide.toUpperCase()+' | Monthly Tokens: '+mt+'M | VAT: '+vat+'%\n'+
+    'Est. IDE Subscription (incl. EU VAT): EUR '+euSubEur+'/mo\n'+
+    'Est. Verified Stable BYOK Relay:      EUR '+euByokEur+'/mo\n'+
+    'Fix Patch: '+fixes[err]+'\n'+
+    'Verify today\'s 360 green-light relays before top-up: https://jvlangai.com/alive';
+}
+runIdeAudit();
+</script>
+</body>
+</html>

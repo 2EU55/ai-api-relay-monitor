@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e293b"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg2)"/>
+  <rect x="48" y="48" width="1104" height="534" rx="20" fill="#0b1120" stroke="#334155" stroke-width="2"/>
+  <text x="86" y="128" fill="#38bdf8" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">JVLANG AI · MULTI-AGENT RELIABILITY AUDIT (2026-12-11)</text>
+  <text x="86" y="210" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="800">CrewAI · AutoGen · Mastra 400 &amp; 429 Fixer</text>
+  <text x="86" y="268" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="28">Parallel Agent RPM/TPM Backoff · GDPR EU Routing · 360 Green-Light Relays</text>
+  <rect x="86" y="320" width="320" height="150" rx="14" fill="#172554"/><text x="112" y="375" fill="#94a3b8" font-family="Segoe UI,Arial" font-size="22">Verified Online</text><text x="112" y="438" fill="#4ade80" font-family="Segoe UI,Arial" font-size="48" font-weight="800">360 (46.5%)</text>
+  <rect x="438" y="320" width="320" height="150" rx="14" fill="#172554"/><text x="464" y="375" fill="#94a3b8" font-family="Segoe UI,Arial" font-size="22">Offline / Risk</text><text x="464" y="438" fill="#f87171" font-family="Segoe UI,Arial" font-size="48" font-weight="800">413 (53.3%)</text>
+  <rect x="790" y="320" width="320" height="150" rx="14" fill="#172554"/><text x="816" y="375" fill="#94a3b8" font-family="Segoe UI,Arial" font-size="22">Zero-Install MCP</text><text x="816" y="438" fill="#38bdf8" font-family="Segoe UI,Arial" font-size="38" font-weight="800">jvlangai.com/mcp</text>
+  <text x="86" y="540" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="24">Live uptime &amp; enterprise failover benchmark: https://jvlangai.com/alive</text>
+</svg>

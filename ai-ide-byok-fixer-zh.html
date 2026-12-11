@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>AI IDE 订阅（Cursor/Windsurf/Kiro）vs BYOK 中转五维账单与报错速修（2026-12-11 实测）</title>
+<meta name="description" content="巨浪 AI 2026-12-11 实测 775 家中转站仅 360 家在线（46.5%），413 家连续≥3天失联预警（53.3%）。一键排查 Windsurf/Zed/Kiro/Trae BYOK 404/认证头/模型名碰撞报错。">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-zh.html">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-en.html">
+<link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-eea-de.html">
+<link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-eea-fr.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-en.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI IDE 订阅（Cursor/Windsurf/Kiro）vs BYOK 中转五维账单与报错速修（2026-12-11 实测）">
+<meta property="og:description" content="巨浪 AI 2026-12-11 实测 775 家中转站仅 360 家在线（46.5%），413 家连续≥3天失联预警（53.3%）。一键排查 Windsurf/Zed/Kiro/Trae BYOK 404/认证头/模型名碰撞报错。">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-ai-ide-byok-2026-1200x630.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"AI IDE 订阅（Cursor/Windsurf/Kiro）vs BYOK 中转五维账单与报错速修（2026-12-11 实测）","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://2eu55.github.io/ai-api-relay-monitor/ai-ide-byok-fixer-zh.html","description":"巨浪 AI 2026-12-11 实测 775 家中转站仅 360 家在线（46.5%），413 家连续≥3天失联预警（53.3%）。一键排查 Windsurf/Zed/Kiro/Trae BYOK 404/认证头/模型名碰撞报错。","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-ai-ide-byok-2026-1200x630.svg","width":1200,"height":630}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么 Windsurf/Cursor 填了自定义 API Key 还在扣官方 Credit？","acceptedAnswer":{"@type":"Answer","text":"因为填写的模型名命中了 IDE 内置正则，被强制路由回官方池。改用自定义别名即可强制走 BYOK。"}},{"@type":"Question","name":"今天全网有多少家 AI API 中转站真的活着？","acceptedAnswer":{"@type":"Answer","text":"2026-12-11 巨浪 AI 实测 775 家站点中仅 360 家在线（46.5%），413 家连续 ≥3 天失联预警（53.3%）。"}},{"@type":"Question","name":"Zed/Kiro 报 Route /api/messages not found 怎么修？","acceptedAnswer":{"@type":"Answer","text":"检查中转站是否支持 Anthropic /v1/messages，或在客户端改用 OpenAI-compatible 协议。"}},{"@type":"Question","name":"重度写代码选 BYOK 中转还是阿里云/腾讯云 Coding Plan？","acceptedAnswer":{"@type":"Answer","text":"企业需要开票且求稳优先阿里云百炼/腾讯云白轨；追求多模型低价先在 jvlangai.com/alive 挑绿灯稳站小额 10 元实测。"}},{"@type":"Question","name":"不想折腾配置和怕中转站跑路怎么办？","acceptedAnswer":{"@type":"Answer","text":"可直接选择免折腾官方成品号（Claude Pro ¥295 / ChatGPT Go ¥50），见 jvlangai.com/gpt-recharge。"}}]}]}</script>
+<style>
+  :root{--bg:#0b1120;--card:#111b33;--line:#243352;--txt:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--ok:#34d399;--warn:#fbbf24}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65}
+  .wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+  .nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;font-size:13px}
+  .nav a{color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+  .badge{display:inline-block;background:#172554;color:var(--accent);padding:4px 12px;border-radius:999px;font-size:12px;font-weight:700}
+  h1{font-size:clamp(24px,4vw,36px);line-height:1.25;margin:12px 0}
+  .lead{background:var(--card);border-left:4px solid var(--ok);padding:16px 18px;border-radius:10px;font-size:16px;margin:16px 0 24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:20px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+  th{background:#0f172a;color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+  label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+  input,select{width:100%;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:#0f172a;color:#fff;font-size:14px}
+  button{background:var(--accent);color:#06121f;border:0;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;margin-top:12px}
+  pre{background:#060b16;border:1px solid var(--line);padding:14px;border-radius:10px;overflow:auto;font-size:13px;color:#a5f3fc}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
+  .btn-p{background:var(--ok);color:#042f2e} .btn-s{background:#1e293b;color:#fff;border:1px solid var(--line)}
+  details{border-bottom:1px solid var(--line);padding:10px 0} summary{cursor:pointer;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="./">Hub (775 Relays)</a>
+    <a href="./ai-ide-byok-fixer-en.html">EN</a><a href="./ai-ide-byok-fixer-eea-de.html">DE</a><a href="./ai-ide-byok-fixer-eea-fr.html">FR</a><a href="./ai-ide-byok-fixer-zh.html">ZH-CN</a><a href="./ai-ide-byok-fixer-en.html">X-DEFAULT</a>
+    <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26">Live Uptime Board ↗</a>
+    <a href="https://jvlangai.com/?utm_source=github_pages&utm_campaign=g1030-26">jvlangai.com ↗</a>
+  </div>
+  <span class="badge">2026-12-11 中文实测 · 775 站巡检</span>
+  <h1>AI IDE 订阅 vs BYOK 中转五维省钱计算器 & Windsurf/Zed/Kiro/Trae 4 大报错速修</h1>
+  <div class="lead">2026-12-11 巨浪 AI 实测监测 775 家中转站：仅 360 家在线（46.5%），413 家连续 ≥3 天失联（53.3%）。因每日有站点失联或改倍率，充值前务必在 <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26" style="color:#34d399">jvlangai.com/alive</a> 核验今日绿灯状态。</div>
+  <img src="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-ai-ide-byok-2026-1200x630.svg" alt="AI IDE 订阅（Cursor/Windsurf/Kiro）vs BYOK 中转五维账单与报错速修（2026-12-11 实测）" width="1200" height="630" style="width:100%;height:auto;border-radius:12px;border:1px solid #243352">
+  <section class="card">
+    <h2>2026Q4 五轨月账单与 4 大 BYOK 高频报错对照表</h2>
+    <div style="overflow-x:auto"><table><thead><tr><th>方案 / 客户端</th><th>计费规则</th><th>高频踩坑 / 报错</th><th>推荐出口</th></tr></thead><tbody><tr><td>Cursor Pro / Teams</td><td>$20 积分池 + 超额 API（Teams 自带 Key 加收 $0.25/M）</td><td>内置模型名正则碰撞强行扣 Credit</td><td><a href="https://jvlangai.com/alive?utm_campaign=g1030-26" style="color:#38bdf8">核验 360 家绿灯站 →</a></td></tr><tr><td>Windsurf Pro / Max</td><td>取消月积分改日/周滚动限额（$15–$200）</td><td>Base URL 多写 /v1 报 404</td><td><a href="https://jvlangai.com/?utm_campaign=g1030-26" style="color:#38bdf8">实时查模型底价 →</a></td></tr><tr><td>Zed / Kiro / Trae</td><td>任务权重计程或 BYOK</td><td>Route /api/messages not found & x-api-key 冲突</td><td><a href="https://jvlangai.com/guides/claude-code-coding-plan?utm_campaign=g1030-26" style="color:#38bdf8">Coding Plan 实测 →</a></td></tr><tr><td>阿里云百炼 / 腾讯云白轨</td><td>国内合规直连可开票</td><td>几乎零配置门槛</td><td><a href="https://jvlangai.com/go/aliyun-coding-plan" style="color:#34d399">阿里云百炼 ↗</a> · <a href="https://jvlangai.com/go/tencent-cloud-cps" style="color:#34d399">腾讯云 ↗</a></td></tr><tr><td>免配置官方成品号</td><td>Claude Pro ¥295 / ChatGPT Go ¥50</td><td>零中转站跑路与报错焦虑</td><td><a href="https://jvlangai.com/gpt-recharge?utm_campaign=g1030-26" style="color:#fbbf24">查看成品号专区 →</a></td></tr></tbody></table></div>
+  </section>
+  <section class="card"><h2>100% 浏览器本地零上传 BYOK 报错诊断 &amp; 五维对比</h2>
+      <div class="grid">
+        <div><label>AI IDE 客户端</label><select id="ide"><option value="windsurf">Windsurf</option><option value="cursor">Cursor</option><option value="kiro">Kiro / Zed / Trae</option></select></div>
+        <div><label>遇到的报错</label><select id="err"><option value="v1">404 /v1 尾缀错配</option><option value="messages">Route /api/messages not found</option><option value="auth">x-api-key vs Bearer 401</option><option value="collision">内置模型名正则碰撞扣 Credit</option></select></div>
+        <div><label>月均消耗 Token (M)</label><input id="mt" type="number" value="25" min="1"></div>
+        <div><label>税率参照 (%)</label><select id="vat"><option value="0" selected>人民币直充 0%</option><option value="19">德国 19% MwSt</option><option value="20">法国 20% TVA</option><option value="27">匈牙利 27% ÁFA</option></select></div>
+      </div>
+      <button onclick="runIdeAudit()">生成本地修复补丁与账单对比</button>
+      <pre id="out"></pre></section>
+  <section class="card">
+    <h2>4 步排查 AI IDE 接入中转站高频报错</h2>
+    <ol><li>统一 Base URL 只保留一次 /v1 尾缀，避免 Windsurf/Trae 二次拼接路径报 404。</li><li>遇到 Route /api/messages not found 时，切换为 OpenAI 兼容模式或换用支持原生 Anthropic 协议的绿灯站。</li><li>核对认证头：Anthropic 原生接口用 x-api-key，OpenAI 兼容网关用 Authorization: Bearer。</li><li>给自定义模型设置独立别名绕过内置正则碰撞，充值前先在 jvlangai.com/alive 查近 30 天存活绿灯。</li></ol>
+  </section>
+  <section class="card">
+    <h2>买家高频 5 问（FAQ）</h2>
+    <details open><summary>为什么 Windsurf/Cursor 填了自定义 API Key 还在扣官方 Credit？</summary><p>因为填写的模型名命中了 IDE 内置正则，被强制路由回官方池。改用自定义别名即可强制走 BYOK。</p></details><details open><summary>今天全网有多少家 AI API 中转站真的活着？</summary><p>2026-12-11 巨浪 AI 实测 775 家站点中仅 360 家在线（46.5%），413 家连续 ≥3 天失联预警（53.3%）。</p></details><details open><summary>Zed/Kiro 报 Route /api/messages not found 怎么修？</summary><p>检查中转站是否支持 Anthropic /v1/messages，或在客户端改用 OpenAI-compatible 协议。</p></details><details open><summary>重度写代码选 BYOK 中转还是阿里云/腾讯云 Coding Plan？</summary><p>企业需要开票且求稳优先阿里云百炼/腾讯云白轨；追求多模型低价先在 jvlangai.com/alive 挑绿灯稳站小额 10 元实测。</p></details><details open><summary>不想折腾配置和怕中转站跑路怎么办？</summary><p>可直接选择免折腾官方成品号（Claude Pro ¥295 / ChatGPT Go ¥50），见 jvlangai.com/gpt-recharge。</p></details>
+  </section>
+  <section class="card">
+    <h2>立即核验今日绿灯站与官方平替</h2>
+    <div class="cta"><a class="btn btn-p" href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">核验 360 家今日绿灯站 ↗</a><a class="btn btn-s" href="https://jvlangai.com/?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">全网模型实时比价 ↗</a><a class="btn btn-s" href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">Coding Plan 深度实测 ↗</a><a class="btn btn-s" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">Claude Pro / GPT 成品号 ↗</a></div>
+  </section>
+</div>
+<script>
+function runIdeAudit(){
+  const ide=document.getElementById('ide').value;
+  const err=document.getElementById('err').value;
+  const mt=Math.max(1,Number(document.getElementById('mt').value)||25);
+  const vat=Number(document.getElementById('vat').value)||20;
+  const subUsd=ide==='cursor'?20+(mt>15?(mt-15)*1.8:0):ide==='windsurf'?15+(mt>20?45:0):19+(mt>18?21:0);
+  const byokUsd=(mt*0.85);
+  const euSubEur=(subUsd*0.93*(1+vat/100)).toFixed(2);
+  const euByokEur=(byokUsd*0.93).toFixed(2);
+  const fixes={
+    v1:'Set Base URL to https://<verified-relay>/v1 (never double-append /v1/chat/completions).',
+    messages:'Anthropic /v1/messages mismatch: switch protocol to Anthropic native or set OpenAI-compatible mode.',
+    auth:'Auth header conflict: Anthropic requires x-api-key; OpenAI relays require Authorization: Bearer.',
+    collision:'Model name regex collision: alias custom model ID (e.g. my-claude-sonnet) so IDE stops forcing paid Credits.'
+  };
+  document.getElementById('out').textContent =
+    'IDE: '+ide.toUpperCase()+' | Monthly Tokens: '+mt+'M | VAT: '+vat+'%\n'+
+    'Est. IDE Subscription (incl. EU VAT): EUR '+euSubEur+'/mo\n'+
+    'Est. Verified Stable BYOK Relay:      EUR '+euByokEur+'/mo\n'+
+    'Fix Patch: '+fixes[err]+'\n'+
+    'Verify today\'s 360 green-light relays before top-up: https://jvlangai.com/alive';
+}
+runIdeAudit();
+</script>
+</body>
+</html>

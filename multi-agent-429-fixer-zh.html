@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>CrewAI / AutoGen / Mastra 接中转站 400·429 排错与并发退避生成器（2026-12-11 实测）</title>
+<meta name="description" content="巨浪 AI 2026-12-11 实测 775 家中转站仅 360 家在线（46.5%）。一键生成 CrewAI custom_openai=True、AutoGen 角色冲突与 Mastra 429 指数退避补丁。">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-zh.html">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-en.html">
+<link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-eea-de.html">
+<link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-eea-fr.html">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-en.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CrewAI / AutoGen / Mastra 接中转站 400·429 排错与并发退避生成器（2026-12-11 实测）">
+<meta property="og:description" content="巨浪 AI 2026-12-11 实测 775 家中转站仅 360 家在线（46.5%）。一键生成 CrewAI custom_openai=True、AutoGen 角色冲突与 Mastra 429 指数退避补丁。">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-multi-agent-429-2026-1200x630.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"CrewAI / AutoGen / Mastra 接中转站 400·429 排错与并发退避生成器（2026-12-11 实测）","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://2eu55.github.io/ai-api-relay-monitor/multi-agent-429-fixer-zh.html","description":"巨浪 AI 2026-12-11 实测 775 家中转站仅 360 家在线（46.5%）。一键生成 CrewAI custom_openai=True、AutoGen 角色冲突与 Mastra 429 指数退避补丁。","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-multi-agent-429-2026-1200x630.svg","width":1200,"height":630}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"CrewAI 接中转站为什么一直报 400？","acceptedAnswer":{"@type":"Answer","text":"LiteLLM 默认把未知模型名当成官方渠道处理，必须加 openai/ 前缀并传 custom_openai=True。"}},{"@type":"Question","name":"并行跑 6 个 Agent 瞬间报 429 怎么解决？","acceptedAnswer":{"@type":"Answer","text":"同时限制并发信号量 + 配置 tenacity 指数退避抖动，并准备主备双通道。"}},{"@type":"Question","name":"如何让 Agent 自动避开跑路或失联中转站？","acceptedAnswer":{"@type":"Answer","text":"直接接入零安装只读远程 MCP：https://jvlangai.com/mcp，每次调用前查绿灯状态。"}},{"@type":"Question","name":"企业跑高并发多 Agent 用中转站还是云大厂？","acceptedAnswer":{"@type":"Answer","text":"需要高 RPM、SLA 与增值税发票优先选阿里云百炼或腾讯云白轨；开发测试阶段可用 jvlangai.com/alive 绿灯站省钱。"}},{"@type":"Question","name":"如果只是个人偶尔用不想配中转站？","acceptedAnswer":{"@type":"Answer","text":"直接选免折腾成品号（Claude Pro ¥295 / ChatGPT Go ¥50），见 jvlangai.com/gpt-recharge。"}}]}]}</script>
+<style>
+  :root{--bg:#0b1120;--card:#111b33;--line:#243352;--txt:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--ok:#34d399;--warn:#fbbf24}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65}
+  .wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+  .nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;font-size:13px}
+  .nav a{color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+  .badge{display:inline-block;background:#172554;color:var(--accent);padding:4px 12px;border-radius:999px;font-size:12px;font-weight:700}
+  h1{font-size:clamp(24px,4vw,36px);line-height:1.25;margin:12px 0}
+  .lead{background:var(--card);border-left:4px solid var(--ok);padding:16px 18px;border-radius:10px;font-size:16px;margin:16px 0 24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:20px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+  th{background:#0f172a;color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+  label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+  input,select{width:100%;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:#0f172a;color:#fff;font-size:14px}
+  button{background:var(--accent);color:#06121f;border:0;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;margin-top:12px}
+  pre{background:#060b16;border:1px solid var(--line);padding:14px;border-radius:10px;overflow:auto;font-size:13px;color:#a5f3fc}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
+  .btn-p{background:var(--ok);color:#042f2e} .btn-s{background:#1e293b;color:#fff;border:1px solid var(--line)}
+  details{border-bottom:1px solid var(--line);padding:10px 0} summary{cursor:pointer;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="./">Hub (775 Relays)</a>
+    <a href="./multi-agent-429-fixer-en.html">EN</a><a href="./multi-agent-429-fixer-eea-de.html">DE</a><a href="./multi-agent-429-fixer-eea-fr.html">FR</a><a href="./multi-agent-429-fixer-zh.html">ZH-CN</a><a href="./multi-agent-429-fixer-en.html">X-DEFAULT</a>
+    <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26">Live Uptime Board ↗</a>
+    <a href="https://jvlangai.com/?utm_source=github_pages&utm_campaign=g1030-26">jvlangai.com ↗</a>
+  </div>
+  <span class="badge">2026-12-11 中文实测 · 多智能体容灾</span>
+  <h1>CrewAI / AutoGen / Mastra 接中转站 400 报错 & 并行 429 雪崩速修生成器</h1>
+  <div class="lead">2026-12-11 巨浪 AI 监测 775 家中转站仅 360 家在线（46.5%），413 家连续 ≥3 天失联（53.3%）。多 Agent 并行极易瞬间打爆 RPM/TPM 报 429，部署前请先在 <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26" style="color:#34d399">jvlangai.com/alive</a> 核验今日绿灯站。</div>
+  <img src="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-multi-agent-429-2026-1200x630.svg" alt="CrewAI / AutoGen / Mastra 接中转站 400·429 排错与并发退避生成器（2026-12-11 实测）" width="1200" height="630" style="width:100%;height:auto;border-radius:12px;border:1px solid #243352">
+  <section class="card">
+    <h2>三大 Multi-Agent 框架 400/429 根因与企业容灾对照表</h2>
+    <div style="overflow-x:auto"><table><thead><tr><th>框架</th><th>高频 400 / 429 报错</th><th>精准补丁</th><th>高并发推荐</th></tr></thead><tbody><tr><td>CrewAI</td><td>漏配 custom_openai=True 报 400</td><td>显式设置 custom_openai=True 与 max_rpm</td><td><a href="https://jvlangai.com/alive?utm_campaign=g1030-26" style="color:#34d399">360 家绿灯稳站 →</a></td></tr><tr><td>AutoGen GroupChat</td><td>tool/assistant role 连续冲突报 400</td><td>清洗相邻角色 + tenacity 抖动退避</td><td><a href="https://jvlangai.com/mcp?utm_campaign=g1030-26" style="color:#38bdf8">免安装 /mcp 查活 →</a></td></tr><tr><td>Mastra</td><td>默认打 /v1/responses 报 404</td><td>改用 relay.chat(modelId) 走 chat/completions</td><td><a href="https://jvlangai.com/?utm_campaign=g1030-26" style="color:#38bdf8">查全网底价 →</a></td></tr><tr><td>企业级不限流白轨</td><td>高并发多 Agent 零 429 容灾</td><td>阿里云百炼 / 腾讯云合规直连开票</td><td><a href="https://jvlangai.com/go/aliyun-coding-plan" style="color:#fbbf24">阿里云 ↗</a> · <a href="https://jvlangai.com/go/tencent-cloud-cps" style="color:#fbbf24">腾讯云 ↗</a></td></tr></tbody></table></div>
+  </section>
+  <section class="card"><h2>100% 本地零上传 Multi-Agent 400/429 补丁生成器</h2>
+      <div class="grid">
+        <div><label>多智能体框架</label><select id="fw"><option value="crewai">CrewAI (Python)</option><option value="autogen">AutoGen GroupChat</option><option value="mastra">Mastra (TypeScript)</option></select></div>
+        <div><label>并发 Agent 数量</label><input id="ag" type="number" value="6" min="2"></div>
+        <div><label>中转站 RPM 上限</label><input id="rpm" type="number" value="30" min="5"></div>
+      </div>
+      <button onclick="genAgentPatch()">一键生成退避补丁</button>
+      <pre id="maout"></pre></section>
+  <section class="card">
+    <h2>4 步根治 Multi-Agent 并行 429 雪崩</h2>
+    <ol><li>CrewAI 必须设置 max_rpm 为中转站标称上限的 80% 以内，防止多轮工具调用瞬时打爆。</li><li>AutoGen GroupChat 在发送前合并/清洗连续的 assistant/tool 角色消息，防止严格网关拒收报 400。</li><li>Mastra 接入 New-API 中转站时强制使用 .chat() 方法，绕开 /v1/responses 404。</li><li>生产环境建议阿里云/腾讯云合规白轨做主通道 + jvlangai.com/alive 绿灯站做热备，并用 /mcp 自动巡检。</li></ol>
+  </section>
+  <section class="card">
+    <h2>多智能体排错高频 5 问（FAQ）</h2>
+    <details open><summary>CrewAI 接中转站为什么一直报 400？</summary><p>LiteLLM 默认把未知模型名当成官方渠道处理，必须加 openai/ 前缀并传 custom_openai=True。</p></details><details open><summary>并行跑 6 个 Agent 瞬间报 429 怎么解决？</summary><p>同时限制并发信号量 + 配置 tenacity 指数退避抖动，并准备主备双通道。</p></details><details open><summary>如何让 Agent 自动避开跑路或失联中转站？</summary><p>直接接入零安装只读远程 MCP：https://jvlangai.com/mcp，每次调用前查绿灯状态。</p></details><details open><summary>企业跑高并发多 Agent 用中转站还是云大厂？</summary><p>需要高 RPM、SLA 与增值税发票优先选阿里云百炼或腾讯云白轨；开发测试阶段可用 jvlangai.com/alive 绿灯站省钱。</p></details><details open><summary>如果只是个人偶尔用不想配中转站？</summary><p>直接选免折腾成品号（Claude Pro ¥295 / ChatGPT Go ¥50），见 jvlangai.com/gpt-recharge。</p></details>
+  </section>
+  <section class="card">
+    <h2>核验今日绿灯站与企业白轨方案</h2>
+    <div class="cta"><a class="btn btn-p" href="https://jvlangai.com/alive?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">核验 360 家绿灯站 ↗</a><a class="btn btn-s" href="https://jvlangai.com/?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">全网模型比价首页 ↗</a><a class="btn btn-s" href="https://jvlangai.com/go/aliyun-coding-plan" target="_blank" rel="noopener">阿里云百炼白轨 ↗</a><a class="btn btn-s" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_campaign=g1030-26" target="_blank" rel="noopener">Claude Pro / GPT 成品号 ↗</a></div>
+  </section>
+</div>
+<script>
+function genAgentPatch(){
+  const fw=document.getElementById('fw').value;
+  const agents=Math.max(2,Number(document.getElementById('ag').value)||6);
+  const rpm=Math.max(5,Number(document.getElementById('rpm').value)||30);
+  const perAgent=Math.max(1,Math.floor(rpm/agents));
+  let code='';
+  if(fw==='crewai'){
+    code='from crewai import LLM, Crew\nllm = LLM(model="openai/claude-sonnet-4-6", base_url="https://<green-relay>/v1", api_key=os.environ["RELAY_KEY"], custom_openai=True)\ncrew = Crew(agents=[...], max_rpm='+rpm+', verbose=True) # ~'+perAgent+' RPM/agent';
+  }else if(fw==='autogen'){
+    code='# AutoGen GroupChat: normalize tool/assistant roles & add tenacity backoff\nfrom tenacity import retry, wait_exponential_jitter, stop_after_attempt\n@retry(wait=wait_exponential_jitter(initial=1.5, max=30), stop=stop_after_attempt(5))\ndef call_relay(...): ... # Cap concurrency <= '+Math.min(agents,4)+' workers';
+  }else{
+    code='// Mastra custom OpenAI-compatible provider with 429 backoff\nimport { createOpenAI } from "@ai-sdk/openai";\nconst relay = createOpenAI({ baseURL: "https://<green-relay>/v1", apiKey: process.env.RELAY_KEY });\nexport const model = relay.chat("claude-sonnet-4-6"); // Avoid /v1/responses 404, maxConcurrency='+Math.min(agents,3);
+  }
+  document.getElementById('maout').textContent = code + '\n\n# Verify green-light relays (360/775 alive on 2026-12-11): https://jvlangai.com/alive';
+}
+genAgentPatch();
+</script>
+</body>
+</html>
