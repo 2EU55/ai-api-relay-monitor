@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e1b4b"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+  <rect x="48" y="44" width="360" height="36" rx="18" fill="#22c55e" fill-opacity="0.18" stroke="#22c55e"/>
+  <text x="68" y="68" fill="#4ade80" font-family="system-ui,sans-serif" font-size="18" font-weight="700">2026-12 FLAGSHIP BENCHMARK</text>
+  <text x="48" y="146" fill="#ffffff" font-family="system-ui,sans-serif" font-size="42" font-weight="800">CN vs US Flagship LLM API Prices (Per 1M)</text>
+  <text x="48" y="198" fill="#9fb2cc" font-family="system-ui,sans-serif" font-size="24">GLM 5.4 · MiniMax M4 · Qwen4 Max · Kimi K3.1 vs GPT-6.3 Astra &amp; Gemini 4</text>
+  <rect x="48" y="244" width="1104" height="270" rx="16" fill="#111c33" stroke="#334155"/>
+  <text x="84" y="294" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Model</text>
+  <text x="420" y="294" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Input / 1M</text>
+  <text x="660" y="294" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Output / 1M</text>
+  <text x="900" y="294" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Context</text>
+  <text x="84" y="344" fill="#4ade80" font-family="system-ui,sans-serif" font-size="22" font-weight="700">MiniMax M4 (2026-12-03)</text>
+  <text x="420" y="344" fill="#ffffff" font-family="system-ui,sans-serif" font-size="22">$0.80</text>
+  <text x="660" y="344" fill="#ffffff" font-family="system-ui,sans-serif" font-size="22">$3.10</text>
+  <text x="900" y="344" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="22">1,000K</text>
+  <text x="84" y="392" fill="#4ade80" font-family="system-ui,sans-serif" font-size="22" font-weight="700">GLM 5.4 / Qwen4 Max</text>
+  <text x="420" y="392" fill="#ffffff" font-family="system-ui,sans-serif" font-size="22">$1.40 - $1.425</text>
+  <text x="660" y="392" fill="#ffffff" font-family="system-ui,sans-serif" font-size="22">$4.275 - $4.40</text>
+  <text x="900" y="392" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="22">1,000K+</text>
+  <text x="84" y="440" fill="#facc15" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Gemini 4 Neon / Hydrogen</text>
+  <text x="420" y="440" fill="#ffffff" font-family="system-ui,sans-serif" font-size="22">$1.50 - $3.00</text>
+  <text x="660" y="440" fill="#ffffff" font-family="system-ui,sans-serif" font-size="22">$7.50 - $15.00</text>
+  <text x="900" y="440" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="22">1,048K</text>
+  <text x="84" y="488" fill="#f87171" font-family="system-ui,sans-serif" font-size="22" font-weight="700">GPT-6.3 Astra / Claude 5.2</text>
+  <text x="420" y="488" fill="#ffffff" font-family="system-ui,sans-serif" font-size="22">$8.00</text>
+  <text x="660" y="488" fill="#ffffff" font-family="system-ui,sans-serif" font-size="22">$40.00</text>
+  <text x="900" y="488" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="22">1,050K</text>
+  <text x="48" y="576" fill="#64748b" font-family="system-ui,sans-serif" font-size="20">Source: OpenRouter Live + 776 Relay Uptime Audit (356 Online / 45.9%) · https://jvlangai.com</text>
+</svg>

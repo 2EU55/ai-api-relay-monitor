@@ -1,0 +1,151 @@
+{
+  "license": "CC-BY-4.0",
+  "updatedAt": "2026-12-12T07:15:00+08:00",
+  "source": "https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison",
+  "uptimeAudit": {
+    "auditedRelays": 776,
+    "onlineRelays": 356,
+    "offlineOrUnreachable": 420,
+    "onlineRatePct": 45.9,
+    "verifyLiveUrl": "https://jvlangai.com/alive?utm_source=github_dataset&utm_campaign=g1030-20"
+  },
+  "flagshipOfficialPricingUsdPer1M": [
+    {
+      "slug": "gpt-6-3-astra",
+      "vendor": "OpenAI",
+      "released": "2026-12-11",
+      "inputUsd": 8,
+      "outputUsd": 40,
+      "context": 1050000,
+      "liveCompareUrl": "https://jvlangai.com/models/gpt-6-3-astra"
+    },
+    {
+      "slug": "gpt-6-2-astra",
+      "vendor": "OpenAI",
+      "released": "2026-11-17",
+      "inputUsd": 8,
+      "outputUsd": 40,
+      "context": 1050000,
+      "liveCompareUrl": "https://jvlangai.com/models/gpt-6-2-astra"
+    },
+    {
+      "slug": "gpt-6-2-sol",
+      "vendor": "OpenAI",
+      "released": "2026-11-17",
+      "inputUsd": 2,
+      "outputUsd": 10,
+      "context": 1050000,
+      "liveCompareUrl": "https://jvlangai.com/models/gpt-6-2-sol"
+    },
+    {
+      "slug": "claude-fable-5-2",
+      "vendor": "Anthropic",
+      "released": "2026-11-09",
+      "inputUsd": 8,
+      "outputUsd": 40,
+      "context": 1000000,
+      "liveCompareUrl": "https://jvlangai.com/models/claude-fable-5-2"
+    },
+    {
+      "slug": "claude-mythos-5-2",
+      "vendor": "Anthropic",
+      "released": "2026-11-09",
+      "inputUsd": 8,
+      "outputUsd": 40,
+      "context": 1000000,
+      "liveCompareUrl": "https://jvlangai.com/models/claude-mythos-5-2"
+    },
+    {
+      "slug": "claude-opus-5-5",
+      "vendor": "Anthropic",
+      "released": "2026-09-22",
+      "inputUsd": 4,
+      "outputUsd": 20,
+      "context": 1000000,
+      "liveCompareUrl": "https://jvlangai.com/models/claude-opus-5-5"
+    },
+    {
+      "slug": "claude-sonnet-5-5",
+      "vendor": "Anthropic",
+      "released": "2026-09-28",
+      "inputUsd": 2,
+      "outputUsd": 10,
+      "context": 1000000,
+      "liveCompareUrl": "https://jvlangai.com/models/claude-sonnet-5-5"
+    },
+    {
+      "slug": "gemini-4-neon",
+      "vendor": "Google",
+      "released": "2026-11-18",
+      "inputUsd": 3,
+      "outputUsd": 15,
+      "context": 1048576,
+      "liveCompareUrl": "https://jvlangai.com/models/gemini-4-neon"
+    },
+    {
+      "slug": "gemini-4-carbon",
+      "vendor": "Google",
+      "released": "2026-11-10",
+      "inputUsd": 4,
+      "outputUsd": 20,
+      "context": 1048576,
+      "liveCompareUrl": "https://jvlangai.com/models/gemini-4-carbon"
+    },
+    {
+      "slug": "gemini-4-hydrogen",
+      "vendor": "Google",
+      "released": "2026-11-12",
+      "inputUsd": 1.5,
+      "outputUsd": 7.5,
+      "context": 1048576,
+      "liveCompareUrl": "https://jvlangai.com/models/gemini-4-hydrogen"
+    },
+    {
+      "slug": "gemini-4-argon",
+      "vendor": "Google",
+      "released": "2026-10-13",
+      "inputUsd": 4,
+      "outputUsd": 20,
+      "context": 1048576,
+      "deprecationDate": "2026-12-15",
+      "liveCompareUrl": "https://jvlangai.com/models/gemini-4-argon"
+    },
+    {
+      "slug": "glm-5-4",
+      "vendor": "Zhipu",
+      "released": "2026-12-02",
+      "inputUsd": 1.4,
+      "outputUsd": 4.4,
+      "context": 1048576,
+      "liveCompareUrl": "https://jvlangai.com/models/glm-5-4"
+    },
+    {
+      "slug": "minimax-m4",
+      "vendor": "MiniMax",
+      "released": "2026-12-03",
+      "inputUsd": 0.8,
+      "outputUsd": 3.1,
+      "context": 1000000,
+      "liveCompareUrl": "https://jvlangai.com/models/minimax-m4"
+    },
+    {
+      "slug": "qwen4-max",
+      "vendor": "Qwen",
+      "released": "2026-11-16",
+      "inputUsd": 1.425,
+      "outputUsd": 4.275,
+      "context": 1000000,
+      "liveCompareUrl": "https://jvlangai.com/models/qwen4-max"
+    },
+    {
+      "slug": "kimi-k3-1-pro",
+      "vendor": "Moonshot",
+      "released": "2026-10-23",
+      "inputUsd": 0.253,
+      "outputUsd": 8.1,
+      "context": 1048576,
+      "liveCompareUrl": "https://jvlangai.com/models/kimi-k3-1-pro"
+    }
+  ],
+  "enterpriseComplianceGuide": "https://jvlangai.com/guides/enterprise-claude-api-invoice-compliance-2026"
+}
