@@ -5,6 +5,8 @@
 [![Warning](https://img.shields.io/badge/3%2B%20Days%20Down-413%20Providers-red?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![License](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey?style=flat-square)](https://jvlangai.com/?utm_campaign=g1030-20)
 
+> **🚨 [2026-12-11 21:16 突发实测：Claude Sonnet 4.6 12/17 退出 Claude Code 倒计时 vs Grok 4.7 满 200K 整单翻倍计费（360 家绿灯站实测避坑）](https://2eu55.github.io/ai-api-relay-monitor/hot-sonnet46-sunset-vs-grok47-200k-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-sonnet46-sunset-vs-grok47-200k-2026-en.html)** | **[🇪🇺 EEA Europe (DE/FR/EN · €14.7/M VAT & GDPR)](https://2eu55.github.io/ai-api-relay-monitor/hot-sonnet46-sunset-vs-grok47-200k-2026-eea.html)**
+>
 > **🚨 [2026-12-11 20:46 突发实测：Windsurf 废除月积分改日周限流（Max $200）vs Cline BYOK 实测 30 天（360 家绿灯站价格与避坑）](https://2eu55.github.io/ai-api-relay-monitor/hot-windsurf-quota-vs-cline-byok-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-windsurf-quota-vs-cline-byok-2026-en.html)** | **[🇪🇺 EEA Europe (FR/DE/EN · EUR & 19%–25% VAT / GDPR)](https://2eu55.github.io/ai-api-relay-monitor/hot-windsurf-quota-vs-cline-byok-2026-eea.html)**
 >
 > **🚨 [2026-12-11 20:20 突发实测：Claude Code v2.1.345 紧急改版保 5 分钟缓存 + OpenAI Codex 12/10 故障时间线实测（347 家 Claude 稳定站避坑）](https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-345-cache-outage-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-345-cache-outage-2026-en.html)** | **[🇪🇺 EEA Europe (DE/FR/EN · GDPR & 19%–23% VAT)](https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-345-cache-outage-2026-eea.html)**

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Claude Sonnet 4.6 12/17 退出 Claude Code vs Grok 4.7 200K 翻倍计费实测（360家绿灯站报价）· 巨浪 AI</title>
+  <meta name="description" content="12/17 Sonnet 4.6 退出 Claude Code 订阅且 Grok 4.7 破 200K 整单翻倍计费；巨浪 AI 2026-12-11 实测 775 家中转站仅 360 在线（46.5%），附 Sonnet 5.5（149 站）与 Grok 4（43 站）真实报价与 4 步避坑指南。" />
+  <link rel="canonical" href="https://jvlangai.com/guides/claude-sonnet-46-dec17-sunset-vs-grok-47-200k-double-billing-audit" />
+  <meta property="og:title" content="Claude Sonnet 4.6 12/17 退出 Claude Code vs Grok 4.7 200K 翻倍计费实测（360家绿灯站报价）· 巨浪 AI" />
+  <meta property="og:description" content="12/17 Sonnet 4.6 退出 Claude Code 订阅且 Grok 4.7 破 200K 整单翻倍计费；巨浪 AI 2026-12-11 实测 775 家中转站仅 360 在线（46.5%），附 Sonnet 5.5（149 站）与 Grok 4（43 站）真实报价与 4 步避坑指南。" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-sonnet46-sunset-vs-grok47-200k-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Claude Sonnet 4.6 12/17 退出 Claude Code vs Grok 4.7 200K 翻倍计费实测（360家绿灯站报价）· 巨浪 AI",
+    "description": "12/17 Sonnet 4.6 退出 Claude Code 订阅且 Grok 4.7 破 200K 整单翻倍计费；巨浪 AI 2026-12-11 实测 775 家中转站仅 360 在线（46.5%），附 Sonnet 5.5（149 站）与 Grok 4（43 站）真实报价与 4 步避坑指南。",
+    "url": "https://jvlangai.com/guides/claude-sonnet-46-dec17-sunset-vs-grok-47-200k-double-billing-audit",
+    "datePublished": "2026-12-11T21:16:00+08:00",
+    "dateModified": "2026-12-11T21:16:00+08:00",
+    "creator": {
+      "@type": "Organization",
+      "name": "Jvlang AI (巨浪 AI)",
+      "url": "https://jvlangai.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "12 月 17 日之后，我的 Claude Code 还能继续用 Claude Sonnet 4.6 吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "个人 Pro/Max/Ultra 订阅自 12/17 起移除 Sonnet 4.6，默认切 Sonnet 5.5；Team/Enterprise 及独立 API（保留至 2027-02-17）不受影响。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "为什么切 Sonnet 5.5 后中转站报 404 或扣费暴涨？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "全网支持 4.6 的 190 家站中，有 41 家尚未上架 5.5（仅 149 家在线），且不同分组价差达 1.1 万倍，充值前须在 jvlangai.com/alive 核验绿灯与倍率。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Grok 4.7 的 200K 翻倍计费是只收超出部分还是整单翻倍？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "整单翻倍。只要单次请求 >=200,000 Token，全部输入、输出与缓存读都会切换到 2x 费率（$4/$12/$1.00），务必在 180K 前压缩。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "欧洲或出海团队怎么避开 +10% 美区溢价和 EU VAT？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "禁用 us.api.x.ai 区域端点，使用企业 VAT ID 走反向征收，并通过欧盟法兰克福 ZDR 网关分流高命中缓存请求，可压降 62%~78% 账单。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "不想操心中转站跑路，个人重度编码怎么买最稳？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "直接采用白轨云 API 搭配固定月费原生号：jvlangai.com/gpt-recharge 已同步 40 款号源（Claude Pro ¥295、ChatGPT Go ¥50、成品号 ¥46 起、额度包 ¥28 起）。"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "contentUrl": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-sonnet46-sunset-vs-grok47-200k-2026-1200x630.svg",
+    "width": 1200,
+    "height": 630,
+    "caption": "Claude Sonnet 4.6 12/17 退出 Claude Code vs Grok 4.7 200K 翻倍计费实测（360家绿灯站报价）· 巨浪 AI"
+  }
+]</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.68; color: #0f172a; background: #f8fafc; margin: 0; padding: 24px 16px; }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; font-size: 0.9rem; }
+    .nav a { padding: 6px 12px; border-radius: 999px; background: #fff; border: 1px solid #cbd5e1; color: #1e293b; text-decoration: none; }
+    .nav a.active { background: #0f172a; color: #fff; border-color: #0f172a; font-weight: 700; }
+    header { background: #0f172a; color: #f8fafc; padding: 28px; border-radius: 16px; margin-bottom: 20px; }
+    .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(239,68,68,0.2); border: 1px solid #ef4444; color: #fca5a5; font-size: 0.85rem; font-weight: 700; margin-bottom: 10px; }
+    h1 { margin: 0 0 14px; font-size: 1.7rem; line-height: 1.3; }
+    .lead { background: #1e293b; border-left: 4px solid #f97316; padding: 14px 16px; border-radius: 8px; font-size: 1.04rem; color: #f1f5f9; }
+    .hero-img { width: 100%; height: auto; border-radius: 12px; margin-top: 16px; border: 1px solid #334155; }
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px; margin-bottom: 18px; }
+    h2 { margin-top: 0; font-size: 1.25rem; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin-top: 10px; }
+    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; font-weight: 700; }
+    ol li, ul li { margin-bottom: 10px; }
+    details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+    summary { font-weight: 700; cursor: pointer; }
+    .cta-box { background: linear-gradient(135deg, #0f172a, #1e293b); color: #fff; padding: 24px; border-radius: 14px; text-align: center; }
+    .btn { display: inline-block; margin: 6px; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+    .btn-primary { background: #22c55e; color: #052e16; }
+    .btn-secondary { background: #38bdf8; color: #082f49; }
+    .btn-outline { border: 1px solid #94a3b8; color: #f8fafc; }
+    footer { text-align: center; font-size: 0.85rem; color: #64748b; margin-top: 20px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav"><a href="./">← 返回总存活榜</a><a class="active" href="./hot-sonnet46-sunset-vs-grok47-200k-2026-zh.html">中文版</a><a href="./hot-sonnet46-sunset-vs-grok47-200k-2026-en.html">Global EN</a><a href="./hot-sonnet46-sunset-vs-grok47-200k-2026-eea.html">🇪🇺 EEA Europe (DE/FR/EN)</a></nav>
+  <header>
+    <span class="badge">2026-12-11 实时热点实测 · 距 12/17 仅剩 6 天</span>
+    <h1>Claude Sonnet 4.6 12/17 退出 Claude Code 倒计时 vs Grok 4.7 200K 翻倍计费实测：360 家绿灯中转站真实价格区间与避坑指南</h1>
+    <div class="lead"><strong>核心结论：</strong>12/17 Sonnet 4.6 退出 Claude Code 且 Grok 4.7 破 200K 翻倍；775 站仅 360 在线，充值前须查绿灯。</div>
+    <img class="hero-img" src="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-sonnet46-sunset-vs-grok47-200k-2026-1200x630.svg" width="1200" height="630" alt="Claude Sonnet 4.6 12/17 退出 Claude Code 倒计时 vs Grok 4.7 200K 翻倍计费实测：360 家绿灯中转站真实价格区间与避坑指南" />
+  </header>
+
+  <section>
+    <h2>2026-12-11 主力迁移模型真实报价与 360 家在线中转站横向对比</h2>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>主力模型 / 迁移方案</th><th>官方挂牌价与 12 月计费红线</th><th>巨浪 AI 12-11 在线站数</th><th>清洗后真实输入区间 (/1M)</th><th>实测避坑与买单结论</th></tr></thead>
+        <tbody><tr><td>Claude Sonnet 4.6</td><td>12/8 退消费端、12/17 退 Claude Code 订阅；API 保留至 2027-02-17</td><td>190 家稳定站</td><td>$0.009~$75.00（最低输出 $0.045）</td><td>订阅端 6 天内失效；勿在旧站大额囤余额</td></tr><tr><td>Claude Sonnet 5.5（官方接替）</td><td>官方 $2.00 / $10.00（Claude Code 自动压缩降至 400K）</td><td>149 家稳定站（比 4.6 少 41 家）</td><td>$0.0299~$337.50（最低输出 $0.1497）</td><td>供给缩水 21.6%，高低差价 1.1 万倍，认准绿灯高缓组</td></tr><tr><td>Claude Opus 5.5</td><td>官方 $4.00 / $20.00</td><td>161 家稳定站</td><td>$0.0448~$337.50（最低输出 $0.1731）</td><td>复杂重构性价比高于翻倍后的 Grok 4.7 长上下文</td></tr><tr><td>xAI Grok 4.7 / Grok 4</td><td><200K $2/$6；>=200K 整单翻倍 $4/$12（缓存 $1）；美区端点 +10%</td><td>43 家稳定站（仅 11.9%）</td><td>$0.2206~$375.00（最低输出 $1.1030）</td><td>多轮 Agent 极易破 200K 翻倍，务必锁 180K 上限</td></tr><tr><td>白轨云 + GPT-6.2-Sol / Qwen / DeepSeek</td><td>阿里云百炼/腾讯云合规白轨；Qwen4-Max $1.50/$4.50</td><td>GPT-6.2-Sol 83 · Qwen3-Max 27 · DeepSeek 25</td><td>GPT $0.0075~75 · Qwen $0.3588~75 · DS $0.189~2.60</td><td>企业主线选白轨，个人重度直接选 /gpt-recharge 锁月费</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>开发者 4 步平滑迁移与防账单翻倍实操</h2>
+    <ol><li><strong>第一步：在 2026 年 12 月 17 日前盘点本地 Claude Code 与脚本，将订阅端 `claude-sonnet-4-6` 切换为 `claude-sonnet-5-5` 或独立 API 通道。</strong> Anthropic 已于 12/8 下线消费端 Sonnet 4.6，12/17 起个人 Pro/Max/Ultra 在 Claude Code 中无法再选 4.6（API 保留至 2027-02-17）。</li><li><strong>第二步：若使用 xAI Grok 4.7 跑长代码库，必须在客户端将自动压缩阈值锁死在 180K Token 以内，并禁用 `us.api.x.ai` 区域端点。</strong> 一旦单次请求达到 200K Token，整单按 2 倍计费（$2/$6→$4/$12，缓存 $0.50→$1.00），叠加美区 +10% 溢价直接烧穿预算。</li><li><strong>第三步：接入任何中转站前必须先在 jvlangai.com/alive 核验今日在线绿灯与真实铺货，首次充值严控 10~30 元。</strong> 全网 775 站已有 415 站失联，且 Sonnet 5.5 比 4.6 少了 41 家支持站，Grok 4 仅 43 家站上架，盲充极易 404 或遇跑路。</li><li><strong>第四步：用零上传配置导出器搭建「合规白轨主线 + 绿灯备线」双路由，个人高频用户直选 /gpt-recharge 官方直充/成品号。</strong> 团队首选阿里云百炼/腾讯云白轨 + Sidrune AI 备线；个人重度编码选 /gpt-recharge（Claude Pro ¥295、成品号 ¥46 起、额度包 ¥28 起）更省心。</li></ol>
+  </section>
+
+  <section>
+    <h2>只有巨浪 AI 每日探测库才有的 5 个真实细节（2026-12-11）</h2>
+    <ul><li>775 家监测站仅 360 家在线（存活率 46.5%），415 家失联，其中 413 家连续 ≥3 天失联预警，本周新失联 2 家（清风阁API、LinkAPI）。</li><li>Sonnet 4.6 → 5.5 存在 41 家中转站供给断层：190 家稳定站支持 4.6，仅 149 家上架 5.5（缩水 21.6%）。</li><li>Grok 4 全网稳定站仅 43 家（占在线站 11.9%），清洗输入横跨 $0.2206~$375.00/M，价差高达 1,700 倍。</li><li>国产分流真实供给：qwen3-max 27 家稳定站（$0.3588~$75/M），deepseek-chat 25 家（$0.189~$2.60/M），搭配 gpt-6-2-sol（83 家）可省 55%+。</li><li>EEA 欧洲团队直连 us.api.x.ai 跑 Grok 4.7（>=200K）叠加 19%~25% VAT 后输出高达 €14.6~€15.0/M，切欧盟 ZDR 路由可省 62%~78%。</li></ul>
+  </section>
+
+  <section>
+    <h2>5 条真实开发者高频问答（FAQ）</h2>
+    <details open><summary>12 月 17 日之后，我的 Claude Code 还能继续用 Claude Sonnet 4.6 吗？</summary><p>个人 Pro/Max/Ultra 订阅自 12/17 起移除 Sonnet 4.6，默认切 Sonnet 5.5；Team/Enterprise 及独立 API（保留至 2027-02-17）不受影响。</p></details><details open><summary>为什么切 Sonnet 5.5 后中转站报 404 或扣费暴涨？</summary><p>全网支持 4.6 的 190 家站中，有 41 家尚未上架 5.5（仅 149 家在线），且不同分组价差达 1.1 万倍，充值前须在 jvlangai.com/alive 核验绿灯与倍率。</p></details><details open><summary>Grok 4.7 的 200K 翻倍计费是只收超出部分还是整单翻倍？</summary><p>整单翻倍。只要单次请求 >=200,000 Token，全部输入、输出与缓存读都会切换到 2x 费率（$4/$12/$1.00），务必在 180K 前压缩。</p></details><details open><summary>欧洲或出海团队怎么避开 +10% 美区溢价和 EU VAT？</summary><p>禁用 us.api.x.ai 区域端点，使用企业 VAT ID 走反向征收，并通过欧盟法兰克福 ZDR 网关分流高命中缓存请求，可压降 62%~78% 账单。</p></details><details open><summary>不想操心中转站跑路，个人重度编码怎么买最稳？</summary><p>直接采用白轨云 API 搭配固定月费原生号：jvlangai.com/gpt-recharge 已同步 40 款号源（Claude Pro ¥295、ChatGPT Go ¥50、成品号 ¥46 起、额度包 ¥28 起）。</p></details>
+  </section>
+
+  <div class="cta-box">
+    <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=sonnet46_dec17_grok47_200k">🔍 立即查今日 360 家绿灯中转站 ↗</a>
+    <a class="btn btn-secondary" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=sonnet46_dec17_grok47_200k">🛡️ 官方直充与成品号中心（40款）</a>
+    <a class="btn btn-outline" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=sonnet46_dec17_grok47_200k">⚙️ 零上传双轨配置导出器</a>
+  </div>
+  <footer>数据来源：巨浪 AI (jvlangai.com) 2026-12-11 自动探针与远程 MCP 清洗批次 · CC BY 4.0</footer>
+</div>
+</body>
+</html>

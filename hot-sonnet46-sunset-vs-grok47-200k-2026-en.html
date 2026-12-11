@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Claude Sonnet 4.6 Dec 17 Claude Code Removal vs Grok 4.7 200K 2x Billing Audit (360 Live Relays) · Jvlang AI</title>
+  <meta name="description" content="Claude Sonnet 4.6 leaves Claude Code individual plans on Dec 17, 2026 while xAI Grok 4.7 doubles full-request pricing at >=200K tokens ($4/$12 + 10% US endpoint surcharge). Audited 775 AI relays on 2026-12-11: only 360 online (46.5%)." />
+  <link rel="canonical" href="https://jvlangai.com/guides/claude-sonnet-46-dec17-sunset-vs-grok-47-200k-double-billing-audit" />
+  <meta property="og:title" content="Claude Sonnet 4.6 Dec 17 Claude Code Removal vs Grok 4.7 200K 2x Billing Audit (360 Live Relays) · Jvlang AI" />
+  <meta property="og:description" content="Claude Sonnet 4.6 leaves Claude Code individual plans on Dec 17, 2026 while xAI Grok 4.7 doubles full-request pricing at >=200K tokens ($4/$12 + 10% US endpoint surcharge). Audited 775 AI relays on 2026-12-11: only 360 online (46.5%)." />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-sonnet46-sunset-vs-grok47-200k-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Claude Sonnet 4.6 Dec 17 Claude Code Removal vs Grok 4.7 200K 2x Billing Audit (360 Live Relays) · Jvlang AI",
+    "description": "Claude Sonnet 4.6 leaves Claude Code individual plans on Dec 17, 2026 while xAI Grok 4.7 doubles full-request pricing at >=200K tokens ($4/$12 + 10% US endpoint surcharge). Audited 775 AI relays on 2026-12-11: only 360 online (46.5%).",
+    "url": "https://jvlangai.com/guides/claude-sonnet-46-dec17-sunset-vs-grok-47-200k-double-billing-audit",
+    "datePublished": "2026-12-11T21:16:00+08:00",
+    "dateModified": "2026-12-11T21:16:00+08:00",
+    "creator": {
+      "@type": "Organization",
+      "name": "Jvlang AI (巨浪 AI)",
+      "url": "https://jvlangai.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I still use Claude Sonnet 4.6 in Claude Code after December 17, 2026?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not on individual Pro, Max, or Ultra plans—Anthropic removes it from the Claude Code selector on Dec 17 (defaulting to Sonnet 5.5). Team/Enterprise plans and the Claude API remain active through at least Feb 17, 2027."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do some relays return 404 after switching to claude-sonnet-5-5?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our Dec 11 probe shows 41 fewer relays support Sonnet 5.5 (149) than Sonnet 4.6 (190). Check jvlangai.com/alive for live model availability before migrating."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Grok 4.7 200K pricing apply only to tokens above 200K?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Once a request reaches 200,000 tokens, the entire request (input, cached input, and output) bills at 2x rates ($4/$1/$12 per 1M tokens)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can European teams avoid the 10% US surcharge and VAT stacking?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use global or EU-routed endpoints instead of us.api.x.ai, apply B2B VAT reverse charge where eligible, and enforce 180K compaction with Frankfurt ZDR gateways."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the safest setup if I do not want to monitor relay uptime daily?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pair compliant cloud APIs with predictable monthly subscriptions (/gpt-recharge) and keep a verified green relay only as a low-balance failover."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "contentUrl": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-sonnet46-sunset-vs-grok47-200k-2026-1200x630.svg",
+    "width": 1200,
+    "height": 630,
+    "caption": "Claude Sonnet 4.6 Dec 17 Claude Code Removal vs Grok 4.7 200K 2x Billing Audit (360 Live Relays) · Jvlang AI"
+  }
+]</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.68; color: #0f172a; background: #f8fafc; margin: 0; padding: 24px 16px; }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; font-size: 0.9rem; }
+    .nav a { padding: 6px 12px; border-radius: 999px; background: #fff; border: 1px solid #cbd5e1; color: #1e293b; text-decoration: none; }
+    .nav a.active { background: #0f172a; color: #fff; border-color: #0f172a; font-weight: 700; }
+    header { background: #0f172a; color: #f8fafc; padding: 28px; border-radius: 16px; margin-bottom: 20px; }
+    .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(239,68,68,0.2); border: 1px solid #ef4444; color: #fca5a5; font-size: 0.85rem; font-weight: 700; margin-bottom: 10px; }
+    h1 { margin: 0 0 14px; font-size: 1.7rem; line-height: 1.3; }
+    .lead { background: #1e293b; border-left: 4px solid #f97316; padding: 14px 16px; border-radius: 8px; font-size: 1.04rem; color: #f1f5f9; }
+    .hero-img { width: 100%; height: auto; border-radius: 12px; margin-top: 16px; border: 1px solid #334155; }
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px; margin-bottom: 18px; }
+    h2 { margin-top: 0; font-size: 1.25rem; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin-top: 10px; }
+    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; font-weight: 700; }
+    ol li, ul li { margin-bottom: 10px; }
+    details { border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+    summary { font-weight: 700; cursor: pointer; }
+    .cta-box { background: linear-gradient(135deg, #0f172a, #1e293b); color: #fff; padding: 24px; border-radius: 14px; text-align: center; }
+    .btn { display: inline-block; margin: 6px; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+    .btn-primary { background: #22c55e; color: #052e16; }
+    .btn-secondary { background: #38bdf8; color: #082f49; }
+    .btn-outline { border: 1px solid #94a3b8; color: #f8fafc; }
+    footer { text-align: center; font-size: 0.85rem; color: #64748b; margin-top: 20px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav"><a href="./">← Live Hub</a><a href="./hot-sonnet46-sunset-vs-grok47-200k-2026-zh.html">中文版</a><a class="active" href="./hot-sonnet46-sunset-vs-grok47-200k-2026-en.html">Global EN</a><a href="./hot-sonnet46-sunset-vs-grok47-200k-2026-eea.html">🇪🇺 EEA Europe (DE/FR/EN)</a></nav>
+  <header>
+    <span class="badge">2026-12-11 Live Telemetry Audit · 6 Days to Dec 17 Cutoff</span>
+    <h1>Claude Sonnet 4.6 Dec 17 Claude Code Removal vs Grok 4.7 200K Double-Billing Trap: Live 360-Relay Pricing & Migration Audit</h1>
+    <div class="lead"><strong>Key Takeaway:</strong> Sonnet 4.6 exits Claude Code on Dec 17 and Grok 4.7 doubles billing at 200K tokens; only 360 of 775 relays are online today (46.5%)—verify live status before topping up.</div>
+    <img class="hero-img" src="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-sonnet46-sunset-vs-grok47-200k-2026-1200x630.svg" width="1200" height="630" alt="Claude Sonnet 4.6 Dec 17 Claude Code Removal vs Grok 4.7 200K Double-Billing Trap: Live 360-Relay Pricing & Migration Audit" />
+  </header>
+
+  <section>
+    <h2>2026-12-11 Live Migration Pricing & Verified Relay Availability</h2>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>Model / Migration Path</th><th>Official List Rate & Dec 2026 Rule</th><th>Live Stable Relays (Dec 11)</th><th>Cleaned Input Range (/1M)</th><th>Practical Verdict</th></tr></thead>
+        <tbody><tr><td>Claude Sonnet 4.6</td><td>Removed from consumer apps Dec 8; exits Claude Code Pro/Max/Ultra Dec 17 (API open until Feb 17, 2027)</td><td>190 relays</td><td>$0.009–$75.00 (min out $0.045)</td><td>Migrate subscription workflows before Dec 17; avoid prepaying legacy relays</td></tr><tr><td>Claude Sonnet 5.5 (Default)</td><td>Official $2.00 in / $10.00 out (Claude Code auto-compact at 400K)</td><td>149 relays (-41 vs 4.6)</td><td>$0.0299–$337.50 (min out $0.1497)</td><td>21.6% fewer relays than 4.6; check 3-day green uptime & cache hit rates</td></tr><tr><td>Claude Opus 5.5</td><td>Official $4.00 in / $20.00 out</td><td>161 relays</td><td>$0.0448–$337.50 (min out $0.1731)</td><td>Often cheaper than 2x long-context Grok 4.7 for deep refactors</td></tr><tr><td>xAI Grok 4.7 / Grok 4</td><td><200K: $2/$6 (cache $0.50); >=200K: 2x entire request ($4/$12, cache $1); US endpoint +10%</td><td>43 relays (11.9% share)</td><td>$0.2206–$375.00 (min out $1.1030)</td><td>Cap context under 180K tokens and disable US-only regional routing</td></tr><tr><td>Compliant Cloud + GPT-6.2-Sol / Qwen / DeepSeek</td><td>Qwen4-Max $1.50/$4.50; GPT-6.2-Sol $2/$10; compliant cloud invoicing</td><td>GPT-6.2-Sol 83 · Qwen3-Max 27 · DeepSeek 25</td><td>GPT $0.0075–75 · Qwen $0.3588–75 · DS $0.189–2.60</td><td>Use compliant cloud primary + green relay failover to cut spend 55%+</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>4-Step Migration & Cost-Control Playbook</h2>
+    <ol><li><strong>Step 1: Audit Claude Code profiles before December 17, 2026 and switch personal subscriptions from `claude-sonnet-4-6` to `claude-sonnet-5-5` or direct API routing.</strong> Consumer apps dropped Sonnet 4.6 on Dec 8 and Claude Code removes it on Dec 17 for Pro/Max/Ultra tiers (API stays active until at least Feb 17, 2027).</li><li><strong>Step 2: Lock context auto-compaction at <=180K tokens when using xAI Grok 4.7 and avoid the `us.api.x.ai` endpoint.</strong> Crossing 200K tokens triggers 2x billing across the entire prompt and cache read ($4/$12/$1.00), plus a 10% US regional endpoint surcharge.</li><li><strong>Step 3: Verify live uptime on jvlangai.com/alive before funding any third-party relay and cap initial deposits at $2–$5.</strong> 415 of 775 tracked relays are offline today (53.5%), Sonnet 5.5 has 41 fewer live relays than Sonnet 4.6, and Grok 4 is carried by only 43 relays.</li><li><strong>Step 4: Export a zero-upload primary + failover config via /tools/config-generator or lock predictable flat monthly access via /gpt-recharge.</strong> Combine compliant cloud gateways for production SLAs with verified green relays or flat monthly subscriptions for heavy solo coding.</li></ol>
+  </section>
+
+  <section>
+    <h2>5 Exclusive Findings from Jvlang AI Daily Telemetry (2026-12-11)</h2>
+    <ul><li>Only 360 of 775 monitored relays (46.5%) are live today; 415 are offline, including 413 down for >=3 consecutive days and 2 newly offline this week (api.996444.cn, linkapi.ai).</li><li>41-relay migration gap: 190 stable relays quote `claude-sonnet-4-6` vs only 149 quoting `claude-sonnet-5-5` (-21.6%).</li><li>Grok 4 relay scarcity: only 43 of 360 online relays (11.9%) carry cleaned `grok-4` pricing, spanning $0.2206 to $375.00/M (1,700x spread).</li><li>Secondary offload availability: `gpt-6-2-sol` (83 relays), `qwen3-max` (27 relays, $0.3588–$75/M), and `deepseek-chat` (25 relays, $0.189–$2.60/M).</li><li>Compounded EEA tax shock: >=200K Grok 4.7 on US endpoints plus 19%–25% EU VAT pushes effective output past €14.6–€15.0/M; EU Frankfurt ZDR routing cuts costs 62%–78%.</li></ul>
+  </section>
+
+  <section>
+    <h2>5 Buyer & Engineering FAQs</h2>
+    <details open><summary>Can I still use Claude Sonnet 4.6 in Claude Code after December 17, 2026?</summary><p>Not on individual Pro, Max, or Ultra plans—Anthropic removes it from the Claude Code selector on Dec 17 (defaulting to Sonnet 5.5). Team/Enterprise plans and the Claude API remain active through at least Feb 17, 2027.</p></details><details open><summary>Why do some relays return 404 after switching to claude-sonnet-5-5?</summary><p>Our Dec 11 probe shows 41 fewer relays support Sonnet 5.5 (149) than Sonnet 4.6 (190). Check jvlangai.com/alive for live model availability before migrating.</p></details><details open><summary>Does Grok 4.7 200K pricing apply only to tokens above 200K?</summary><p>No. Once a request reaches 200,000 tokens, the entire request (input, cached input, and output) bills at 2x rates ($4/$1/$12 per 1M tokens).</p></details><details open><summary>How can European teams avoid the 10% US surcharge and VAT stacking?</summary><p>Use global or EU-routed endpoints instead of us.api.x.ai, apply B2B VAT reverse charge where eligible, and enforce 180K compaction with Frankfurt ZDR gateways.</p></details><details open><summary>What is the safest setup if I do not want to monitor relay uptime daily?</summary><p>Pair compliant cloud APIs with predictable monthly subscriptions (/gpt-recharge) and keep a verified green relay only as a low-balance failover.</p></details>
+  </section>
+
+  <div class="cta-box">
+    <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_en&utm_campaign=sonnet46_dec17_grok47_200k">🔍 Check 360 Live Relays Today ↗</a>
+    <a class="btn btn-secondary" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_en&utm_campaign=sonnet46_dec17_grok47_200k">🛡️ Flat Monthly Subscriptions & Accounts</a>
+    <a class="btn btn-outline" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages&utm_medium=hot_en&utm_campaign=sonnet46_dec17_grok47_200k">⚙️ Zero-Upload Config Generator</a>
+  </div>
+  <footer>Source: Jvlang AI (jvlangai.com) automated 2026-12-11 telemetry & MCP cleaned pricing · CC BY 4.0</footer>
+</div>
+</body>
+</html>
