@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI API 中转站存活榜、防跑路预警与公开报价对比（2026-12-11）· 巨浪 AI 开源快照</title>
+  <meta name="description" content="每日自动监测 775 家 AI API 中转站可用性与原始公开报价：2026-12-11 仅 360 家（46.5%）稳定在线，413 家连续失联预警。覆盖 Claude Opus 5、Claude Sonnet 4.6、GPT-5.5、Codex、Gemini 3.1 Pro 与 DeepSeek V4 Pro。" />
+  <link rel="canonical" href="https://jvlangai.com/alive" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "AI API Relay Uptime & Public Pricing Monitor (2026-12-11)",
+    "description": "Automated daily uptime monitor and raw public API pricing benchmark for 775+ third-party AI API relay providers.",
+    "url": "https://jvlangai.com/alive",
+    "sameAs": "https://github.com/2EU55/ai-api-relay-monitor",
+    "dateModified": "2026-12-11",
+    "creator": { "@type": "Organization", "name": "巨浪 AI (Jvlang AI)", "url": "https://jvlangai.com" }
+  }
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 960px; margin: 0 auto; padding: 24px 16px; line-height: 1.65; color: #1f2937; background: #f9fafb; }
+    header { background: #111827; color: #fff; padding: 28px; border-radius: 12px; margin-bottom: 24px; }
+    header h1 { margin: 0 0 8px; font-size: 1.6rem; }
+    header p { margin: 0; color: #d1d5db; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .btn-primary { background: #2563eb; color: #fff; }
+    .btn-secondary { background: #374151; color: #fff; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 24px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px; }
+    .card .num { font-size: 1.5rem; font-weight: 700; color: #111827; }
+    .card .lbl { font-size: 0.85rem; color: #6b7280; }
+    section { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid #e5e7eb; padding: 10px 8px; text-align: left; }
+    th { background: #f3f4f6; }
+    a { color: #2563eb; }
+    footer { text-align: center; font-size: 0.85rem; color: #6b7280; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AI API 中转站存活榜与公开报价监控（2026-12-11）</h1>
+    <p>由巨浪 AI（jvlangai.com）每日北京时间 06:00 自动巡检 775+ 家 New-API / One-API 中转站，客观记录存活率、失联预警与原始公开报价，不接受付费改排名。</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://jvlangai.com/alive?utm_campaign=g1030-20">打开实时存活榜（775家）↗</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/best/claude-api?utm_campaign=g1030-20">Claude 稳定专区（241家）</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/best/codex-api?utm_campaign=g1030-20">Codex 稳定专区（166家）</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/best/gemini-api?utm_campaign=g1030-20">Gemini 稳定专区（216家）</a>
+      <a class="btn btn-secondary" href="https://jvlangai.com/gpt-recharge?utm_campaign=g1030-20">GPT / Codex 成品号与代充</a>
+    </div>
+  </header>
+
+  <div class="cards">
+    <div class="card"><div class="num">775 家</div><div class="lbl">每日自动监测中转站</div></div>
+    <div class="card"><div class="num">360 家 (46.5%)</div><div class="lbl">当日稳定正常在线</div></div>
+    <div class="card"><div class="num">2 家</div><div class="lbl">本周新失联（清风阁API / LinkAPI）</div></div>
+    <div class="card"><div class="num">413 家</div><div class="lbl">连续 ≥3 天失联预警</div></div>
+  </div>
+
+  <section>
+    <h2>主力旗舰模型实时公开报价入口（2026-12-11）</h2>
+    <table>
+      <thead>
+        <tr><th>模型</th><th>覆盖服务商</th><th>代表性公开分组报价（站内美元 / 1M Token）</th><th>实时核价</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Claude Opus 5</td><td>293 家</td><td>aws-Claude: 35/35 · az-Claude: 18/18 · Claude-kiro: 8/8</td><td><a href="https://jvlangai.com/models/claude-opus-5?utm_campaign=g1030-20">全量比价 →</a></td></tr>
+        <tr><td>Claude Sonnet 4.6</td><td>312 家</td><td>aws-Claude: 10.5/52.5 · az-Claude: 5.4/27 · Claude-kiro: 2.4/12</td><td><a href="https://jvlangai.com/models/claude-sonnet-4-6?utm_campaign=g1030-20">全量比价 →</a></td></tr>
+        <tr><td>GPT-5.5</td><td>149 家</td><td>default: 5/30 · gpt: 1.5/9 · Azure-Gpt-3: 1.21/7.26</td><td><a href="https://jvlangai.com/models/gpt-5-5?utm_campaign=g1030-20">全量比价 →</a></td></tr>
+        <tr><td>Gemini 3.1 Pro</td><td>173 家（683 条报价）</td><td>官网官转 / pro付费全模型: 4/48</td><td><a href="https://jvlangai.com/models/gemini-3-1-pro?utm_campaign=g1030-20">全量比价 →</a></td></tr>
+        <tr><td>DeepSeek V4 Pro</td><td>183 家</td><td>deepseek: 7.2/21.6 · deepseek-1: 1.60/4.79 · Self-Deployed-1: 0.44/1.31</td><td><a href="https://jvlangai.com/models/deepseek-v4-pro?utm_campaign=g1030-20">全量比价 →</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>开源数据文档与客户端接入速查</h2>
+    <ul>
+      <li><a href="https://github.com/2EU55/ai-api-relay-monitor">GitHub 开源监测仓库（中英双语 + JSON 快照）</a></li>
+      <li><a href="https://github.com/2EU55/ai-api-relay-monitor/blob/main/docs/client-setup-guide.md">Claude Code / Codex CLI / Cursor / Cherry Studio / Cline / Dify 接入配置与避坑</a></li>
+      <li><a href="https://jvlangai.com/station/tokendos-com?utm_campaign=g1030-20">今日新收录站点：TokenDos（101 条实时公开报价）</a></li>
+      <li><a href="https://jvlangai.com/submit?utm_campaign=g1030-20">中转站站长免费提交收录（支持标准 New-API / One-API 接口）</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    数据来源：<a href="https://jvlangai.com/?utm_campaign=g1030-20">巨浪 AI (jvlangai.com)</a> · 2026-12-11 自动同步
+  </footer>
+</body>
+</html>
