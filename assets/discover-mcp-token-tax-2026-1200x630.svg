@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg1)"/>
+  <rect x="44" y="42" width="1112" height="546" rx="18" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+  <text x="80" y="108" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">JVLANG AI BENCHMARK · 2026-12-12 · 775 RELAYS AUDITED</text>
+  <text x="80" y="168" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800">MCP Tool Schema Context Tax: 50K–95K Tokens</text>
+  <text x="80" y="216" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="25">5 MCP Servers x 40 Turns/Day + 9.1%–14.4% Relays Missing Prompt Cache = 4x–8x Monthly Bill</text>
+  <rect x="80" y="255" width="320" height="190" rx="12" fill="#1e293b" stroke="#f43f5e" stroke-width="2"/>
+  <text x="104" y="298" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">UNOPTIMIZED (NO CACHE)</text>
+  <text x="104" y="360" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800">$216/mo</text>
+  <text x="104" y="408" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="18">85K Schema Tokens Re-Sent</text>
+  <text x="104" y="432" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16">Every Single Agent Turn</text>
+  <rect x="430" y="255" width="320" height="190" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="454" y="298" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">CACHE-READ AUDIT</text>
+  <text x="454" y="360" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800">9.1%–14.4%</text>
+  <text x="454" y="408" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="18">Live Relays Missing cacheRead</text>
+  <text x="454" y="432" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16">360/775 Online (46.5%)</text>
+  <rect x="780" y="255" width="340" height="190" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+  <text x="804" y="298" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">TRUE 10% CACHE + TOOL SEARCH</text>
+  <text x="804" y="360" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800">$29/mo</text>
+  <text x="804" y="408" fill="#d1fae5" font-family="Segoe UI, Arial, sans-serif" font-size="18">Cut MCP Schema Spend by 86%</text>
+  <text x="804" y="432" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="16">Verify Green Relays Daily</text>
+  <text x="80" y="528" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Live Verification: https://jvlangai.com/alive  |  /tools/config-generator  |  /gpt-recharge</text>
+</svg>

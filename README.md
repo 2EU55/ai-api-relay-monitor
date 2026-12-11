@@ -54,6 +54,8 @@
 
 ---
 
+- **2026-12-12 (pb-061/062/063)**：[MCP 50K–95K Token Tax Calculator (ZH/EN/DE/FR)](https://2eu55.github.io/ai-api-relay-monitor/mcp-token-tax-calculator-2026-en.html) | [Gemini 3.8 Flash 2027 2x Hike & Claude 403 Decouple (ZH/EN/DE/FR)](https://2eu55.github.io/ai-api-relay-monitor/gemini-38-price-hike-claude-403-decouple-2026-zh.html) | [Helicone Maintenance Mode Zero-Proxy Alternatives (EN/DE/FR)](https://2eu55.github.io/ai-api-relay-monitor/helicone-maintenance-mode-alternatives-2026-en.html)
+
 ## 1. 今日全网监测总览（2026-12-11 批次）
 
 | 监测指标 | 实时数据 | 在线核验与交互筛选入口 |
