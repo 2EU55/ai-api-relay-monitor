@@ -1,0 +1,87 @@
+# AI API 中转站存活榜、防跑路预警与公开报价对比（2026-12-11 实时监测）
+
+[![Daily Monitor](https://img.shields.io/badge/Daily%20Monitor-775%20Providers-blue?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
+[![Alive Rate](https://img.shields.io/badge/Alive%20Rate-46.5%25%20(360%2F775)-brightgreen?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
+[![Warning](https://img.shields.io/badge/3%2B%20Days%20Down-413%20Providers-red?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
+[![License](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey?style=flat-square)](https://jvlangai.com/?utm_campaign=g1030-20)
+
+> **[English Version (README.en.md)](./README.en.md)** | **[2026-12-11 存活榜与防跑路简报](./docs/alive-2026-12-11.md)** | **[主力模型公开报价对比](./docs/pricing-comparison-2026-12-11.md)** | **[客户端配置与防坑教程](./docs/client-setup-guide.md)**
+
+本仓库由 **[巨浪 AI (jvlangai.com)](https://jvlangai.com/?utm_campaign=g1030-20)** 每日北京时间 06:00 自动采集并同步更新，持续监测全网 **775+ 家**主流第三方 AI API 中转站（主要基于 New-API / One-API 公开报价接口）的**真实连通性、历史存活天数、失联跑路预警**与 **Claude / Codex / GPT-5 / Gemini / DeepSeek 原始公开报价**。
+
+所有榜单与数据严格坚持客观自动采集，**不接受任何付费修改报价、排名或存活记录**。
+
+---
+
+## 1. 今日全网监测总览（2026-12-11 批次）
+
+| 监测指标 | 实时数据 | 在线核验与交互筛选入口 |
+| :--- | :--- | :--- |
+| 持续监测中转站总数 | **775 家** | [查看完整中转站目录 →](https://jvlangai.com/stations?utm_campaign=g1030-20) |
+| 当日稳定正常在线 | **360 家（46.5%）** | [实时存活榜与防跑路查询 →](https://jvlangai.com/alive?utm_campaign=g1030-20) |
+| 本周新失联站点预警 | **2 家**（清风阁API、LinkAPI） | [排查疑似跑路名单 →](https://jvlangai.com/alive?utm_campaign=g1030-20) |
+| 连续 ≥3 天失联预警 | **413 家** | [查看 30 天历史存活记录 →](https://jvlangai.com/alive?utm_campaign=g1030-20) |
+| Claude API 稳定低价专区 | **241 家**（近 30 天稳定 + 有效报价 ≥5 条） | [Claude API 稳定榜单 →](https://jvlangai.com/best/claude-api?utm_campaign=g1030-20) |
+| Codex / GPT-5 编程稳定专区 | **166 家**（近 30 天稳定 + 有效报价 ≥5 条） | [Codex / GPT-5 稳定榜单 →](https://jvlangai.com/best/codex-api?utm_campaign=g1030-20) |
+| Gemini API 稳定低价专区 | **216 家**（近 30 天稳定 + 有效报价 ≥5 条） | [Gemini API 稳定榜单 →](https://jvlangai.com/best/gemini-api?utm_campaign=g1030-20) |
+| GPT / Codex 成品号与代充 | 支持成品账号、代充、Codex Token 与接码 | [查看 GPT 代充渠道 →](https://jvlangai.com/gpt-recharge?utm_campaign=g1030-20) |
+
+---
+
+## 2. 主力模型公开报价覆盖与实时比价入口（2026-12-11）
+
+以下价格单位均为各中转站公开接口原始采集的「站内美元余额 / 百万 Token」（未含站内充值汇率折算，实际人民币成本 = 站内美元价 × 充值汇率，请前往核价页核对分组与汇率）：
+
+| 主力模型 | 覆盖服务商数 | 代表性公开分组报价（输入 / 输出，站内美元/1M） | 实时全量比价页 |
+| :--- | :---: | :--- | :--- |
+| **Claude Opus 5** | **293 家** | `aws-Claude`: 35 / 35 · `az-Claude`: 18 / 18 · `Claude-kiro`: 8 / 8 | [查看 293 家报价 →](https://jvlangai.com/models/claude-opus-5?utm_campaign=g1030-20) |
+| **Claude Sonnet 4.6** | **312 家** | `aws-Claude`: 10.5 / 52.5 · `az-Claude`: 5.4 / 27 · `Claude-kiro`: 2.4 / 12 | [查看 312 家报价 →](https://jvlangai.com/models/claude-sonnet-4-6?utm_campaign=g1030-20) |
+| **GPT-5.5** | **149 家** | `default`: 5 / 30 · `gpt`: 1.5 / 9 · `Azure-Gpt-3`: 1.21 / 7.26 | [查看 149 家报价 →](https://jvlangai.com/models/gpt-5-5?utm_campaign=g1030-20) |
+| **Gemini 3.1 Pro** | **173 家** | `官网官转 / pro付费全模型`: 4 / 48（覆盖 683 条公开报价） | [查看 173 家报价 →](https://jvlangai.com/models/gemini-3-1-pro?utm_campaign=g1030-20) |
+| **DeepSeek V4 Pro** | **183 家** | `deepseek`: 7.2 / 21.6 · `deepseek-1`: 1.60 / 4.79 · `Self-Deployed-1`: 0.44 / 1.31 | [查看 183 家报价 →](https://jvlangai.com/models/deepseek-v4-pro?utm_campaign=g1030-20) |
+
+> 完整模型比价与分组倍率拆解请见：[docs/pricing-comparison-2026-12-11.md](./docs/pricing-comparison-2026-12-11.md)
+
+---
+
+## 3. 热门稳定在线中转站样本（2026-12-11 06:00 探测通过）
+
+按公开模型覆盖量与连续稳定记录抽样展示部分站点，完整 360 家稳定站与实时筛选请访问 [jvlangai.com/alive](https://jvlangai.com/alive?utm_campaign=g1030-20)：
+
+| 站点名称 | 域名 | 支持主力模型家族 | 公开报价条数 | 实时状态与详情 |
+| :--- | :--- | :--- | :---: | :--- |
+| KFC V50 API | `kfcv50.link` | Claude / GPT / Gemini / DeepSeek | 7,355 | [查看存活与报价 →](https://jvlangai.com/station/kfcv50-link?utm_campaign=g1030-20) |
+| 数标标 API | `api.ai-gaochao.cn` | Claude / GPT / Gemini / DeepSeek | 3,998 | [查看存活与报价 →](https://jvlangai.com/station/api-ai-gaochao-cn?utm_campaign=g1030-20) |
+| Apilio | `api.apilio.ai` | Claude / GPT / Gemini / DeepSeek | 3,008 | [查看存活与报价 →](https://jvlangai.com/station/api-apilio-ai?utm_campaign=g1030-20) |
+| comfly | `ai.comfly.org` | Claude / GPT / Gemini / DeepSeek | 2,962 | [查看存活与报价 →](https://jvlangai.com/station/ai-comfly-org?utm_campaign=g1030-20) |
+| 芯算 AI | `xinsuanai.com` | Claude / GPT / Gemini / DeepSeek | 2,521 | [查看存活与报价 →](https://jvlangai.com/station/xinsuanai-com?utm_campaign=g1030-20) |
+| 4Z API | `4zapi.com` | Claude / GPT / Gemini / DeepSeek | 实时采集 | [查看存活与报价 →](https://jvlangai.com/station/4zapi-com?utm_campaign=g1030-20) |
+| 128api | `128api.cn` | Claude / GPT / Gemini / DeepSeek | 实时采集 | [查看存活与报价 →](https://jvlangai.com/station/128api-cn?utm_campaign=g1030-20) |
+| 123Api | `123api.co` | Claude / GPT / Gemini / DeepSeek | 实时采集 | [查看存活与报价 →](https://jvlangai.com/station/123api-co?utm_campaign=g1030-20) |
+| TokenDos（新收录） | `tokendos.com` | Claude / GPT / Gemini / DeepSeek | 101 | [查看存活与报价 →](https://jvlangai.com/station/tokendos-com?utm_campaign=g1030-20) |
+
+---
+
+## 4. 充值前必看：防跑路排雷 3 步检查法
+
+1. **先查连续存活与历史断流**：超过 53% 的中转站处于失联或不稳定状态。充值前务必在 [中转站存活榜](/alive) 搜索域名，避开连续 ≥3 天失联或频繁波动的站点。
+2. **核对「充值汇率 × 分组倍率」真实成本**：不要只看“1 元 = 1 刀”噱头，需同时核对目标模型所在分组（如 `aws-Claude` / `default` / `官转`）的倍率以及 Prompt Cache 缓存计费规则。
+3. **坚持 10 元小额实测 + 备用站策略**：任何新站首充控制在 10~20 元，实测 Claude Code / Codex / Cursor 真实延迟、是否掺水降智与 429 并发限流，生产环境建议配置一主一备。
+
+---
+
+## 5. 主流 AI 客户端接入速查
+
+我们在 [docs/client-setup-guide.md](./docs/client-setup-guide.md) 整理了以下客户端的免踩坑 Base URL 与环境变量配置：
+
+- **Claude Code**：`ANTHROPIC_BASE_URL` + `ANTHROPIC_AUTH_TOKEN` 配置与 [Claude 稳定低价专区](https://jvlangai.com/best/claude-api?utm_campaign=tutorial-share)
+- **Codex CLI**：`OPENAI_BASE_URL` + [Codex 重置时间查询](https://jvlangai.com/codex-reset?utm_campaign=tutorial-share) + [Codex 稳定低价专区](https://jvlangai.com/best/codex-api?utm_campaign=tutorial-share)
+- **Cursor / Cline / Roo Code / Cherry Studio / OpenCode**：自定义 OpenAI 兼容接口路径（`/v1` 拼接避坑）
+- **Dify / n8n 自动化工作流**：高并发场景防 429 限流与重试配置
+
+---
+
+## 数据来源与声明
+
+- 全部监测数据来自 **[巨浪 AI (https://jvlangai.com)](https://jvlangai.com/?utm_campaign=g1030-20)** 每日自动化巡检，结构化快照存档见 [`data/snapshot-2026-12-11.json`](./data/snapshot-2026-12-11.json)。
+- 如果你是中转站维护者，欢迎通过 [巨浪 AI 免费收录入口](https://jvlangai.com/submit?utm_campaign=g1030-20) 提交你的站点（支持标准 New-API / One-API `/api/pricing` 接口自动采集）。

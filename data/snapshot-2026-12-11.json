@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-11",
+  "source": "https://jvlangai.com/alive",
+  "summary": {
+    "monitoredProviders": 775,
+    "onlineStable": 360,
+    "aliveRatePercent": 46.5,
+    "newlyDownThisWeek": 2,
+    "newlyDownNames": ["清风阁API", "LinkAPI"],
+    "down3PlusDays": 413
+  },
+  "stableZones": {
+    "claudeApi": { "count": 241, "url": "https://jvlangai.com/best/claude-api" },
+    "codexApi": { "count": 166, "url": "https://jvlangai.com/best/codex-api" },
+    "geminiApi": { "count": 216, "url": "https://jvlangai.com/best/gemini-api" }
+  },
+  "models": [
+    { "slug": "claude-opus-5", "name": "Claude Opus 5", "providers": 293, "url": "https://jvlangai.com/models/claude-opus-5" },
+    { "slug": "claude-sonnet-4-6", "name": "Claude Sonnet 4.6", "providers": 312, "url": "https://jvlangai.com/models/claude-sonnet-4-6" },
+    { "slug": "gpt-5-5", "name": "GPT-5.5", "providers": 149, "url": "https://jvlangai.com/models/gpt-5-5" },
+    { "slug": "gemini-3-1-pro", "name": "Gemini 3.1 Pro", "providers": 173, "quotes": 683, "url": "https://jvlangai.com/models/gemini-3-1-pro" },
+    { "slug": "deepseek-v4-pro", "name": "DeepSeek V4 Pro", "providers": 183, "url": "https://jvlangai.com/models/deepseek-v4-pro" }
+  ]
+}
