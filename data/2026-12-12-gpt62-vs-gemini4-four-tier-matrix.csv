@@ -1,0 +1,8 @@
+model_slug,model_name,vendor,released,official_input_usd_per_1m,official_output_usd_per_1m,context_tokens,cost_per_100k_in_20k_out_usd,ratio_vs_hydrogen,live_verify_url
+gemini-4-hydrogen,Gemini 4 Hydrogen,Google,2026-11-12,1.50,7.50,1048576,0.300,1.00x,https://jvlangai.com/models/gemini-4-hydrogen
+gpt-6-2-sol,GPT-6.2 Sol,OpenAI,2026-11-17,2.00,10.00,1050000,0.400,1.33x,https://jvlangai.com/models/gpt-6-2-sol
+gemini-4-neon,Gemini 4 Neon,Google,2026-11-18,3.00,15.00,1048576,0.600,2.00x,https://jvlangai.com/models/gemini-4-neon
+gemini-4-carbon,Gemini 4 Carbon,Google,2026-11-10,4.00,20.00,1048576,0.800,2.67x,https://jvlangai.com/models/gemini-4-carbon
+gemini-4-argon,Gemini 4 Argon,Google,2026-10-13,4.00,20.00,1048576,0.800,2.67x,https://jvlangai.com/models/gemini-4-argon
+gpt-6-2-astra,GPT-6.2 Astra,OpenAI,2026-11-17,8.00,40.00,1050000,1.600,5.33x,https://jvlangai.com/models/gpt-6-2-astra
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,2026-12-11,8.00,40.00,1050000,1.600,5.33x,https://jvlangai.com/models/gpt-6-2-astra

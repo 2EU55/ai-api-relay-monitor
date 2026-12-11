@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>2026 Coding Plan 包月 vs 按量 API 盈亏平衡计算器：腾讯云 WorkBuddy / 阿里云百炼 / 智谱 vs GPT-6.2 & Claude 5.5</title>
+<meta name="description" content="截至 2026-12-12 实测，腾讯云 WorkBuddy 企旗版（¥198/月）与阿里云百炼 Pro（¥200/月，5h 6000次）在月消耗超 ~800万 Token 时即比按量 GPT-6.2 Sol / Claude Sonnet 5.5（$2/$10）更省钱；同时全网 776 家中转站仅 361 家（46.5%）在线。因每日有站点改汇率或失联，充值前务必在 jvlangai.com 核验今日在线绿灯。">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/coding-plan-vs-api-breakeven-2026-zh.html">
+<meta property="og:title" content="2026 Coding Plan 包月 vs 按量 API 盈亏平衡计算器：腾讯云 WorkBuddy / 阿里云百炼 / 智谱 vs GPT-6.2 & Claude 5.5">
+<meta property="og:description" content="截至 2026-12-12 实测，腾讯云 WorkBuddy 企旗版（¥198/月）与阿里云百炼 Pro（¥200/月，5h 6000次）在月消耗超 ~800万 Token 时即比按量 GPT-6.2 Sol / Claude Sonnet 5.5（$2/$10）更省钱；同时全网 776 家中转站仅 361 家（46.5%）在线。因每日有站点改汇率或失联，充值前务必在 jvlangai.com 核验今日在线绿灯。">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/coding-plan-vs-api-breakeven-2026-12-12-discover-1200x630.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"2026 Coding Plan 包月 vs 按量 API 盈亏平衡计算器：腾讯云 WorkBuddy / 阿里云百炼 / 智谱 vs GPT-6.2 & Claude 5.5","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://2eu55.github.io/ai-api-relay-monitor/coding-plan-vs-api-breakeven-2026-zh.html","dateModified":"2026-12-12","image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/coding-plan-vs-api-breakeven-2026-12-12-discover-1200x630.svg","width":1200,"height":630}},{"@type":"Dataset","name":"2026-12-12 Coding Plan vs Pay-As-You-Go API Break-Even Benchmark","description":"截至 2026-12-12 实测，腾讯云 WorkBuddy 企旗版（¥198/月）与阿里云百炼 Pro（¥200/月，5h 6000次）在月消耗超 ~800万 Token 时即比按量 GPT-6.2 Sol / Claude Sonnet 5.5（$2/$10）更省钱；同时全网 776 家中转站仅 361 家（46.5%）在线。因每日有站点改汇率或失联，充值前务必在 jvlangai.com 核验今日在线绿灯。","url":"https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-coding-plan-vs-api-breakeven-benchmark.json","license":"https://creativecommons.org/licenses/by/4.0/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"腾讯云 WorkBuddy（¥198/月）和阿里云百炼 Pro（¥200/月）什么时候比按量 API 更划算？","acceptedAnswer":{"@type":"Answer","text":"按 GPT-6.2 Sol / Claude Sonnet 5.5 官方价（$2/$10）计算，每月输入 10M + 输出 1.5M Token 约合 ¥252，已超过 ¥198–¥200 包月价，高频写码闭眼选合规包月更省心。"}},{"@type":"Question","name":"智谱 Coding Plan 的主要隐形扣分规则是什么？","acceptedAnswer":{"@type":"Answer","text":"智谱在 14:00–18:00 下午高峰时段实行双倍扣分，重度全天写代码建议搭配阿里云百炼 Pro 或腾讯云 WorkBuddy 分流。"}},{"@type":"Question","name":"为什么买按量中转站前必须看 361/776（46.5%）实时存活率？","acceptedAnswer":{"@type":"Answer","text":"目前已有 413 家历史中转站失联或报错，盲目预充极易踩坑跑路；先看 jvlangai.com/alive 今日探活绿灯再充值可避开 90% 跑路风险。"}},{"@type":"Question","name":"低频开发者（月用 <5M Token）选什么模型按量最省钱？","acceptedAnswer":{"@type":"Answer","text":"选 MiniMax M4（$0.80/$3.10）或 GLM 5.4（$1.40/$4.40）按量调用，月账单仅十几元人民币，无需为闲置包月买单。"}},{"@type":"Question","name":"在哪里核对今日最新官方云优惠入口与中转实时底价？","acceptedAnswer":{"@type":"Answer","text":"访问 https://jvlangai.com/guides/tencent-workbuddy-aliyun-zhipu-coding-plan-2026 与 https://jvlangai.com/alive 获取每小时自动探活的真实报价。"}}]}]}</script>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1220;color:#e2e8f0;margin:0;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 60px}
+.badge{display:inline-block;padding:4px 12px;border-radius:999px;background:#064e3b;color:#6ee7b7;font-size:13px;font-weight:700}
+h1{font-size:30px;line-height:1.25;margin:14px 0 12px;color:#fff}
+.lead{background:#111c33;border-left:4px solid #34d399;padding:16px 18px;border-radius:8px;font-size:16px;color:#f1f5f9}
+.hero-img{width:100%;height:auto;border-radius:12px;margin:18px 0;border:1px solid #1e293b}
+.card{background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:20px;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;overflow-x:auto;display:block}
+th,td{padding:10px 12px;border-bottom:1px solid #1e293b;text-align:left;white-space:nowrap}
+th{color:#93c5fd;background:#111c33}
+a{color:#38bdf8}
+.cta{display:inline-block;margin-top:14px;padding:14px 22px;background:#10b981;color:#052e16;font-weight:800;border-radius:10px;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:12px}
+input,select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #334155;background:#020617;color:#fff;box-sizing:border-box}
+.kpi{font-size:24px;font-weight:800;color:#34d399}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;font-size:13px}
+.langs a{padding:4px 10px;border:1px solid #334155;border-radius:6px;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">2026-12-12 LIVE TELEMETRY · 361/776 ONLINE (46.5%) · 人民币直算 · 合规云+中转双轨</span>
+  <div class="langs">
+    <a href="coding-plan-vs-api-breakeven-2026-en.html">EN</a>
+    <a href="coding-plan-vs-api-breakeven-2026-eea-de.html">DE (19% MwSt)</a>
+    <a href="coding-plan-vs-api-breakeven-2026-eea-fr.html">FR (20% TVA)</a>
+    <a href="coding-plan-vs-api-breakeven-2026-eea-it.html">IT (22% IVA)</a>
+    <a href="coding-plan-vs-api-breakeven-2026-eea-es.html">ES (21% IVA)</a>
+    <a href="coding-plan-vs-api-breakeven-2026-eea-dk.html">DK (25% Moms)</a>
+    <a href="coding-plan-vs-api-breakeven-2026-eea-fi.html">FI (25.5% ALV)</a>
+    <a href="coding-plan-vs-api-breakeven-2026-zh.html">中文</a>
+    <a href="index.html">← All Benchmarks</a>
+  </div>
+  <h1>2026 Coding Plan 固定包月 vs 按量 API 盈亏平衡计算器（实时实测）</h1>
+  <p class="lead">截至 2026-12-12 实测，腾讯云 WorkBuddy 企旗版（¥198/月）与阿里云百炼 Pro（¥200/月，5h 6000次）在月消耗超 ~800万 Token 时即比按量 GPT-6.2 Sol / Claude Sonnet 5.5（$2/$10）更省钱；同时全网 776 家中转站仅 361 家（46.5%）在线。因每日有站点改汇率或失联，充值前务必在 jvlangai.com 核验今日在线绿灯。</p>
+  <img class="hero-img" src="https://2eu55.github.io/ai-api-relay-monitor/assets/coding-plan-vs-api-breakeven-2026-12-12-discover-1200x630.svg" width="1200" height="630" alt="2026 Coding Plan 包月 vs 按量 API 盈亏平衡计算器：腾讯云 WorkBuddy / 阿里云百炼 / 智谱 vs GPT-6.2 & Claude 5.5">
+
+  <div class="card">
+    <h2>月度包月 Coding Plan vs 按量 API 交互算账器（人民币 CNY）</h2>
+    <div class="grid">
+      <div><label>Pay-As-You-Go Model<select id="mSel"><option value="0">GPT-6.2 Sol ($2/$10)</option><option value="1">Claude Sonnet 5.5 ($2/$10)</option><option value="2">Gemini 4 Neon ($3/$15)</option><option value="3">Claude Opus 5.5 ($4/$20)</option><option value="4">GPT-6.2 Astra ($8/$40)</option><option value="5">GLM 5.4 ($1.40/$4.40)</option><option value="6">MiniMax M4 ($0.80/$3.10)</option></select></label></div>
+      <div><label>Fixed Coding Plan<select id="pSel"><option value="20">Cursor Pro ($20/mo)</option><option value="27.5">Tencent WorkBuddy Pro (¥198 / ~$27.5)</option><option value="27.8">Alibaba Bailian Pro (¥200 / ~$27.8)</option><option value="13.9">Zhipu Coding Plan (~$13.9/mo)</option><option value="100">Claude Code Max 5x ($100/mo)</option></select></label></div>
+      <div><label>Monthly Input (M tokens)<input id="inM" type="number" value="15" min="1"></label></div>
+      <div><label>Monthly Output (M tokens)<input id="outM" type="number" value="2.5" min="0.5" step="0.5"></label></div>
+    </div>
+    <div class="grid" style="margin-top:16px">
+      <div><small>Pay-As-You-Go API (CNY, 人民币直算 · 合规云+中转双轨)</small><div class="kpi" id="apiCost">—</div></div>
+      <div><small>Fixed Coding Plan (CNY)</small><div class="kpi" id="planCost">—</div></div>
+      <div><small>Verdict</small><div class="kpi" id="verdict">—</div></div>
+    </div>
+    <a class="cta" href="https://jvlangai.com/guides/tencent-workbuddy-aliyun-zhipu-coding-plan-2026?utm_source=github-pages&utm_medium=wave43-zh&utm_campaign=g1030-20" rel="noopener">立即查看腾讯云/阿里云/智谱 2026 完整选型对比与实时存活榜 →</a>
+  </div>
+
+  <div class="card">
+    <h2>2026 Coding Plans vs Flagship API Pricing Table (2026-12-12)</h2>
+    <table>
+      <thead><tr><th>Plan / Model</th><th>Official Price</th><th>Quota / Context</th><th>Key Caveat</th><th>Live Verify</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Tencent WorkBuddy Pro</strong></td><td>¥198 / mo (~$27.5)</td><td>Enterprise Seat</td><td>Official SLA + Tencent Cloud HAI/Lighthouse</td><td><a href="https://jvlangai.com/guides/tencent-workbuddy-aliyun-zhipu-coding-plan-2026?utm_source=github-pages&utm_medium=wave43-zh&utm_campaign=g1030-20" rel="noopener">Compare →</a></td></tr>
+        <tr><td><strong>Alibaba Bailian Pro</strong></td><td>¥200 / mo (~$27.8)</td><td>6,000 req / 5h</td><td>Best CN multi-model fixed quota</td><td><a href="https://jvlangai.com/guides/tencent-workbuddy-aliyun-zhipu-coding-plan-2026?utm_source=github-pages&utm_medium=wave43-zh&utm_campaign=g1030-20" rel="noopener">Compare →</a></td></tr>
+        <tr><td><strong>Zhipu GLM Coding Plan</strong></td><td>¥100 / mo (~$13.9)</td><td>Rolling quota</td><td>2x deduction during 14:00–18:00 CST peak</td><td><a href="https://jvlangai.com/guides/tencent-workbuddy-aliyun-zhipu-coding-plan-2026?utm_source=github-pages&utm_medium=wave43-zh&utm_campaign=g1030-20" rel="noopener">Compare →</a></td></tr>
+        <tr><td><strong>Cursor Pro / Claude Max</strong></td><td>$20 / $100–$200</td><td>Fast pool / 5h cap</td><td>EU VAT applies (+19% to +25.5%)</td><td><a href="https://jvlangai.com/guides/claude-code-coding-plan?utm_source=github-pages&utm_medium=wave43-zh&utm_campaign=g1030-20" rel="noopener">Compare →</a></td></tr>
+        <tr><td><strong>GPT-6.2 Sol / Sonnet 5.5</strong></td><td>$2.00 / $10.00 / 1M</td><td>1.05M / 1.00M</td><td>Break-even vs $28 plan at ~8–10M in tokens</td><td><a href="https://jvlangai.com/models/gpt-6-2-sol?utm_source=github-pages&utm_medium=wave43-zh&utm_campaign=g1030-20" rel="noopener">Live Quotes →</a></td></tr>
+        <tr><td><strong>Gemini 4 Neon</strong></td><td>$3.00 / $15.00 / 1M</td><td>1.05M</td><td>Strong multimodal + 1M repo window</td><td><a href="https://jvlangai.com/models/gemini-4-neon?utm_source=github-pages&utm_medium=wave43-zh&utm_campaign=g1030-20" rel="noopener">Live Quotes →</a></td></tr>
+        <tr><td><strong>GLM 5.4 / MiniMax M4</strong></td><td>$1.40 / $0.80 in</td><td>1.00M–1.05M</td><td>Lowest pay-as-you-go floor for light devs</td><td><a href="https://jvlangai.com/models/minimax-m4?utm_source=github-pages&utm_medium=wave43-zh&utm_campaign=g1030-20" rel="noopener">Live Quotes →</a></td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:13px;color:#94a3b8;margin-top:10px">Open JSON dataset (CC-BY-4.0): <a href="data/2026-12-12-coding-plan-vs-api-breakeven-benchmark.json">2026-12-12-coding-plan-vs-api-breakeven-benchmark.json</a></p>
+  </div>
+
+  <div class="card">
+    <h2>3-Step Decision Checklist</h2>
+    <ol>
+      <li>Measure your actual monthly token burn: developers below 5M input tokens/month almost always save money on pay-as-you-go MiniMax M4 ($0.80/$3.10) or GLM 5.4 ($1.40/$4.40).</li>
+      <li>Above 15M input tokens/month, anchor your primary IDE on a fixed Coding Plan (WorkBuddy / Bailian Pro / Cursor Pro) and keep a verified pay-as-you-go API key only as 5h-quota overflow.</li>
+      <li>Never prepay unverified relays: 413 of 776 tracked stations are offline as of 2026-12-12—check live green status at <a href="https://jvlangai.com/alive?utm_source=github-pages&utm_medium=wave43-zh&utm_campaign=g1030-20" rel="noopener">jvlangai.com/alive</a> first.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>FAQ</h2>
+    <h3>腾讯云 WorkBuddy（¥198/月）和阿里云百炼 Pro（¥200/月）什么时候比按量 API 更划算？</h3><p>按 GPT-6.2 Sol / Claude Sonnet 5.5 官方价（$2/$10）计算，每月输入 10M + 输出 1.5M Token 约合 ¥252，已超过 ¥198–¥200 包月价，高频写码闭眼选合规包月更省心。</p><h3>智谱 Coding Plan 的主要隐形扣分规则是什么？</h3><p>智谱在 14:00–18:00 下午高峰时段实行双倍扣分，重度全天写代码建议搭配阿里云百炼 Pro 或腾讯云 WorkBuddy 分流。</p><h3>为什么买按量中转站前必须看 361/776（46.5%）实时存活率？</h3><p>目前已有 413 家历史中转站失联或报错，盲目预充极易踩坑跑路；先看 jvlangai.com/alive 今日探活绿灯再充值可避开 90% 跑路风险。</p><h3>低频开发者（月用 <5M Token）选什么模型按量最省钱？</h3><p>选 MiniMax M4（$0.80/$3.10）或 GLM 5.4（$1.40/$4.40）按量调用，月账单仅十几元人民币，无需为闲置包月买单。</p><h3>在哪里核对今日最新官方云优惠入口与中转实时底价？</h3><p>访问 https://jvlangai.com/guides/tencent-workbuddy-aliyun-zhipu-coding-plan-2026 与 https://jvlangai.com/alive 获取每小时自动探活的真实报价。</p>
+  </div>
+</div>
+<script>
+const MODELS=[{i:2,o:10},{i:2,o:10},{i:3,o:15},{i:4,o:20},{i:8,o:40},{i:1.4,o:4.4},{i:0.8,o:3.1}];
+const VAT=0, FX=7.2, CUR='CNY';
+function calc(){
+  const m=MODELS[+document.getElementById('mSel').value];
+  const planUsd=+document.getElementById('pSel').value;
+  const inM=+document.getElementById('inM').value||0;
+  const outM=+document.getElementById('outM').value||0;
+  const apiUsd=(inM*m.i+outM*m.o)*(1+VAT);
+  const pUsd=planUsd*(1+VAT);
+  const fmt=v=>CUR+' '+(v*FX).toLocaleString(undefined,{maximumFractionDigits:2});
+  document.getElementById('apiCost').textContent=fmt(apiUsd);
+  document.getElementById('planCost').textContent=fmt(pUsd);
+  const diff=apiUsd-pUsd;
+  document.getElementById('verdict').textContent=diff>0?('Plan saves '+fmt(diff)):('API saves '+fmt(-diff));
+}
+['mSel','pSel','inM','outM'].forEach(id=>document.getElementById(id).addEventListener('input',calc));
+calc();
+</script>
+</body>
+</html>
