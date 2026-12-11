@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Claude Code auto-mode 429 &amp; Agent Context Tax Audit (Dec 2026): 12.9% Relays Missing Cache Pricing · Jvlang AI</title>
+  <meta name="description" content="Dec 11, 2026 probe of 775 LLM API relays shows only 360 online (46.5%) and 9.1%-14.4% missing Claude 5.5 Prompt Caching read rates. Fix Claude Code auto-mode 429 errors and cut Agent Context Tax by 65%." />
+  <link rel="canonical" href="https://jvlangai.com/guides/claude-code-auto-mode-429-agent-context-tax-prompt-caching-relay-audit" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-en.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-zh.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-eea.html" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-claude-code-context-tax-2026-1200x630.svg" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Dec 2026 Claude Code Context Tax & 360 Online LLM Relay Prompt Caching Audit",
+      "description": "Live Dec 11, 2026 probe of 775 third-party API relays (360 online, 415 down) auditing Claude 5.5 and GPT-6.1 Sol median prices and missing cacheRead rates.",
+      "url": "https://jvlangai.com/alive",
+      "dateModified": "2026-12-11",
+      "image": { "@type": "ImageObject", "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-claude-code-context-tax-2026-1200x630.svg", "width": 1200, "height": 630 }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Why does Claude Code throw HTTP 429 on a short prompt?", "acceptedAnswer": { "@type": "Answer", "text": "Claude Code resends CLAUDE.md, tool schemas, and full history every turn. When auto-mode fires background safety classifiers or a prefix change triggers a cache miss, uncached input tokens immediately breach per-minute ITPM limits." } },
+        { "@type": "Question", "name": "How much does a missing Prompt Caching discount cost in coding agents?", "acceptedAnswer": { "@type": "Answer", "text": "On Claude Sonnet 5.5, official cache read is $0.10/M vs $2.00/M standard input (a 20x gap). Relays that omit cacheRead discounts inflate 30-turn agent bills by 60%-85%." } },
+        { "@type": "Question", "name": "How many LLM API relays are actually alive in December 2026?", "acceptedAnswer": { "@type": "Answer", "text": "Jvlang AI's Dec 11, 2026 probe tracked 775 relays: only 360 (46.5%) returned healthy responses while 415 (53.5%) were offline." } },
+        { "@type": "Question", "name": "What is the fastest way to stop Claude Code auto-mode 429 loops?", "acceptedAnswer": { "@type": "Answer", "text": "Disable unnecessary auto-mode classifier loops on routine edits, run /compact between tasks, avoid mid-session /model switches, and route failover to a verified green-status relay or official cloud tier." } },
+        { "@type": "Question", "name": "Where can I check today's live relay uptime before topping up?", "acceptedAnswer": { "@type": "Answer", "text": "Check the daily updated live status board at https://jvlangai.com/alive and compare official vs relay medians at https://jvlangai.com/models/claude-sonnet-5-5." } }
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#0b1220;color:#e2e8f0;margin:0;line-height:1.7}
+    .wrap{max-width:960px;margin:0 auto;padding:28px 20px 60px}
+    .nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;font-size:14px}
+    .nav a{color:#38bdf8;text-decoration:none;background:#132238;padding:6px 12px;border-radius:8px;border:1px solid #1e3a5f}
+    h1{font-size:30px;line-height:1.3;color:#fff;margin:8px 0 14px}
+    .lead{background:#132238;border-left:4px solid #22c55e;padding:16px 18px;border-radius:10px;font-size:17px;font-weight:600;color:#f8fafc}
+    .hero-img{width:100%;height:auto;border-radius:12px;margin:18px 0;border:1px solid #1e293b}
+    h2{font-size:21px;color:#38bdf8;margin:28px 0 12px}
+    table{width:100%;border-collapse:collapse;background:#111c30;border-radius:10px;overflow:hidden;font-size:14px}
+    th,td{border:1px solid #1e293b;padding:10px 12px;text-align:left}
+    th{background:#17253d;color:#fff}
+    ol,ul{padding-left:20px}
+    li{margin:10px 0}
+    .faq{background:#111c30;border:1px solid #1e293b;border-radius:10px;padding:14px 16px;margin:10px 0}
+    .faq strong{color:#fff;display:block;margin-bottom:4px}
+    .cta{background:linear-gradient(135deg,#0ea5e9,#22c55e);color:#04111d;padding:20px;border-radius:14px;margin-top:28px}
+    .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}
+    .btn-dark{background:#0b1220;color:#fff}
+    .btn-light{background:#fff;color:#0b1220}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="index.html">← Live Monitor Home</a>
+      <a href="hot-claude-code-context-tax-2026-zh.html">中文版</a>
+      <a href="hot-claude-code-context-tax-2026-eea.html">EEA Europe (DE/FR/EN · VAT &amp; GDPR)</a>
+      <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_en&utm_campaign=claude_code_context_tax">Check 360 Green Relays</a>
+    </div>
+
+    <h1>Claude Code auto-mode 429 &amp; Agent Context Tax Audit: 12.9% of Live Relays Omit Cache Read Pricing</h1>
+
+    <p class="lead">Bottom line: Claude Code auto-mode doubles ITPM pressure into 429s; only 360/775 relays are alive (46.5%) and 12.9% omit cacheRead rates—verify green status at <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_en&utm_campaign=claude_code_context_tax" style="color:#4ade80">jvlangai.com/alive</a> before topping up to cut spend 65%.</p>
+
+    <img class="hero-img" src="assets/discover-claude-code-context-tax-2026-1200x630.svg" width="1200" height="630" alt="Claude Code auto-mode 429 and 360 live relays prompt caching gap chart" />
+
+    <h2>1. Dec 11, 2026 Official vs 360 Live Relays Pricing &amp; Cache Gap Table</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Coding Model</th>
+          <th>Official Standard / Cache Read (per 1M)</th>
+          <th>Live Relays / Quotes</th>
+          <th>Cleaned Relay Median (Outlier Max)</th>
+          <th>Missing cacheRead Rate</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Claude Opus 5.5</td><td>$4.00 / $20.00 (Cache $0.20 · 5%)</td><td>184 / 985</td><td>$5.20 / $28.00 (Max $700)</td><td>127 quotes (12.9%)</td></tr>
+        <tr><td>Claude Sonnet 5.5</td><td>$2.00 / $10.00 (Cache $0.10 · 5%)</td><td>157 / 770</td><td>$2.80 / $13.00 (Max $750)</td><td>70 quotes (9.1%)</td></tr>
+        <tr><td>Claude Haiku 5.5</td><td>$0.10 / $0.50 (Cache $0.01 · 10%)</td><td>68 / 263</td><td>$0.15 / $0.75 (Max $750)</td><td>38 quotes (14.4%)</td></tr>
+        <tr><td>GPT-6.1 Sol</td><td>$2.00 / $10.00 (Cache $0.10 · 5%)</td><td>107 / 463</td><td>$1.80 / $9.00 (Max $312.75)</td><td>49 quotes (10.6%)</td></tr>
+        <tr><td>DeepSeek V4 Pro / Qwen3.8 Max</td><td>DS Peak $1.32/$3.96 · Qwen $1.65/$4.95</td><td>DS 149 · Qwen 113</td><td>DS $2.90/$10 · Qwen $4.40/$13.20</td><td>Use official cloud tiers (2x cheaper than relay median)</td></tr>
+      </tbody>
+    </table>
+
+    <h2>2. Five Actionable Steps to Eliminate 429s &amp; Context Tax</h2>
+    <ol>
+      <li><strong>Step 1: Disable unnecessary Claude Code auto-mode background safety classifier loops during routine edits to immediately cut wasted RPM/ITPM bursts in half.</strong></li>
+      <li><strong>Step 2: Run /clear or /compact after each feature unit and never switch models mid-thread with /model, preserving the 95% Prompt Caching read discount.</strong></li>
+      <li><strong>Step 3: Audit any third-party relay at jvlangai.com/alive before funding—only 360 of 775 tracked endpoints are online today, and 9.1%–14.4% omit explicit cacheRead rates.</strong></li>
+      <li><strong>Step 4: Split workloads across an official cloud primary (Alibaba/Tencent/Anthropic) plus a verified green-status failover relay (e.g., Sidrune AI) to bypass 5-hour rolling caps.</strong></li>
+      <li><strong>Step 5: For lightweight daily coding without API key rotation or 429 debugging, use pre-configured ready accounts (/gpt-recharge) instead of hoarding credits on unverified relays.</strong></li>
+    </ol>
+
+    <h2>3. Five Exclusive Probe Findings (Dec 11, 2026)</h2>
+    <ul>
+      <li><strong>53.5% Relay Mortality:</strong> 415 of 775 monitored API relays are offline; only 360 returned healthy checks today.</li>
+      <li><strong>Hidden Cache Tax:</strong> 12.9% of Opus 5.5 (127/985) and 14.4% of Haiku 5.5 (38/263) live quotes do not publish cacheRead pricing.</li>
+      <li><strong>Extreme Multiplier Spread:</strong> Live Sonnet 5.5 input quotes span $0.02/M to $750/M; blind selection risks 100x+ overbilling.</li>
+      <li><strong>China Model Inversion:</strong> Relay medians for DeepSeek V4 Pro ($2.90/$10) and Qwen3.8 Max ($4.40/$13.20) exceed official cloud list prices by 2x+.</li>
+      <li><strong>EEA VAT Compounding:</strong> European teams paying 19%–25% VAT on top of uncached 20x context spikes face 35%+ higher effective spend.</li>
+    </ul>
+
+    <h2>4. Buyer FAQ</h2>
+    <div class="faq"><strong>Q1: Why does Claude Code hit 429 when I send a one-line prompt?</strong>Each turn resends full history and tool definitions; auto-mode classifiers or a cache miss turn a short prompt into a massive uncached ITPM spike.</div>
+    <div class="faq"><strong>Q2: How much does losing Prompt Caching add to my bill?</strong>Sonnet 5.5 cache reads cost $0.10/M vs $2.00/M standard input (20x difference), inflating multi-turn agent costs by 60%–85%.</div>
+    <div class="faq"><strong>Q3: How do I verify a relay is alive before depositing?</strong>Check real-time green indicators at <a href="https://jvlangai.com/alive" style="color:#38bdf8">jvlangai.com/alive</a> and test with a minimal top-up first.</div>
+    <div class="faq"><strong>Q4: Should I buy DeepSeek V4 Pro or Qwen3.8 Max via relays?</strong>No—official Alibaba Cloud and Tencent Cloud plans beat the relay median by over 2x with enterprise invoicing.</div>
+    <div class="faq"><strong>Q5: Is there a zero-setup option if I don't want to debug 429s?</strong>Yes—see <a href="https://jvlangai.com/gpt-recharge" style="color:#38bdf8">jvlangai.com/gpt-recharge</a> for ready-to-use accounts.</div>
+
+    <div class="cta">
+      <h3>Verify 360 Live Relays &amp; Official Pricing Before Topping Up</h3>
+      <div class="btns">
+        <a class="btn btn-dark" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_en&utm_campaign=claude_code_context_tax">Live 775-Relay Status (/alive)</a>
+        <a class="btn btn-light" href="https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github_pages&utm_medium=hot_en&utm_campaign=claude_code_context_tax">Claude Sonnet 5.5 Pricing Table</a>
+        <a class="btn btn-light" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_en&utm_campaign=claude_code_context_tax">Ready Accounts (/gpt-recharge)</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

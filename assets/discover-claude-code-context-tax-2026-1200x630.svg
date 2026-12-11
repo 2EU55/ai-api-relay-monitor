@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#111d35"/>
+      <stop offset="100%" stop-color="#0f2942"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="44" y="40" width="260" height="36" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="174" y="64" text-anchor="middle" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700">JVLANG AI · 2026-12-11 PROBE</text>
+  <text x="44" y="138" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800">Claude Code auto-mode 429 &amp; Context Tax</text>
+  <text x="44" y="190" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="500">360/775 Relays Online (46.5%) · Up to 14.4% Missing Prompt Caching Pricing</text>
+  <rect x="44" y="218" width="1112" height="4" rx="2" fill="url(#accent)"/>
+
+  <rect x="44" y="248" width="350" height="236" rx="16" fill="#132238" stroke="#334155" stroke-width="1.5"/>
+  <text x="70" y="290" fill="#f87171" font-family="system-ui, sans-serif" font-size="18" font-weight="700">RELAY SURVIVAL ALERT</text>
+  <text x="70" y="362" fill="#ffffff" font-family="system-ui, sans-serif" font-size="60" font-weight="800">46.5%</text>
+  <text x="70" y="404" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="20">360 Online / 415 Down (775 Total)</text>
+  <text x="70" y="446" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="16">Verify live green status at jvlangai.com/alive</text>
+
+  <rect x="425" y="248" width="350" height="236" rx="16" fill="#132238" stroke="#334155" stroke-width="1.5"/>
+  <text x="451" y="290" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="18" font-weight="700">CACHE READ GAP (OPUS 5.5)</text>
+  <text x="451" y="362" fill="#ffffff" font-family="system-ui, sans-serif" font-size="60" font-weight="800">12.9%</text>
+  <text x="451" y="404" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="20">127/985 Quotes Missing cacheRead</text>
+  <text x="451" y="446" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="16">Cache miss = 20x cost spike ($0.20 → $4/M)</text>
+
+  <rect x="806" y="248" width="350" height="236" rx="16" fill="#132238" stroke="#334155" stroke-width="1.5"/>
+  <text x="832" y="290" fill="#4ade80" font-family="system-ui, sans-serif" font-size="18" font-weight="700">SONNET 5.5 MEDIAN (157 RELAYS)</text>
+  <text x="832" y="362" fill="#ffffff" font-family="system-ui, sans-serif" font-size="54" font-weight="800">$2.80 / $13</text>
+  <text x="832" y="404" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="20">Official $2/$10 · Cache Read $0.10/M</text>
+  <text x="832" y="446" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="16">Outliers up to $750/M · Save 65% via /compact</text>
+
+  <rect x="44" y="514" width="1112" height="72" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="72" y="558" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Live 775-Relay Monitor &amp; Official Pricing Table → https://jvlangai.com/alive</text>
+  <text x="1128" y="558" text-anchor="end" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="20" font-weight="700">jvlangai.com</text>
+</svg>

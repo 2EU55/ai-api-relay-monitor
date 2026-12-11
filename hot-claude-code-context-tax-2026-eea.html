@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>EEA / DACH / FR KI-Report Dez 2026: Claude Code auto-mode 429, Context Tax &amp; 12,9% fehlende Cache-Preise (MwSt/TVA · DSGVO/RGPD)</title>
+  <meta name="description" content="EEA-Entwicklerreport (DE/FR/EN) vom 11.12.2026: Nur 360 von 775 LLM-API-Relays aktiv (46,5%), 12,9% ohne Prompt-Caching-Preis. EUR/USD-Vergleich inkl. DE 19% MwSt, FR 20% TVA, CH 8,1% MwSt &amp; DSGVO/RGPD." />
+  <link rel="canonical" href="https://jvlangai.com/guides/claude-code-auto-mode-429-agent-context-tax-prompt-caching-relay-audit" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-eea.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-en.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-zh.html" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-claude-code-context-tax-2026-1200x630.svg" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "EEA / DACH / FR Claude Code Context Tax & Prompt Caching Relay Audit (2026-12-11)",
+      "description": "European developer cost audit comparing EUR/USD pricing with DE 19% MwSt, FR 20% TVA, CH 8.1% MwSt and DSGVO/RGPD zero-data-retention requirements across 775 monitored LLM API relays (360 online).",
+      "url": "https://jvlangai.com/alive",
+      "dateModified": "2026-12-11",
+      "image": { "@type": "ImageObject", "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-claude-code-context-tax-2026-1200x630.svg", "width": 1200, "height": 630 }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Warum loest Claude Code im auto-mode in Europa haeufig HTTP 429 aus?", "acceptedAnswer": { "@type": "Answer", "text": "Der auto-mode startet zusaetzliche Sicherheitsklassifizierer im Hintergrund und sendet bei jedem Turn den gesamten Kontext erneut. Bei Cache-Miss oder EU-Latenzspitzen wird das ITPM-Limit sofort ueberschritten." } },
+        { "@type": "Question", "name": "Wie stark erhoehen DE 19% MwSt und FR 20% TVA die Agent-Context-Tax?", "acceptedAnswer": { "@type": "Answer", "text": "Ohne Prompt-Caching steigt der Input-Preis um das 20-Fache ($0,10 auf $2,00/M bei Sonnet 5.5). Inklusive 19% MwSt (DE) bzw. 20% TVA (FR) zahlen EU-Teams effektiv rund EUR 2,20-2,22/M statt EUR 0,11/M." } },
+        { "@type": "Question", "name": "Sind Drittanbieter-Relays mit DSGVO / RGPD vereinbar?", "acceptedAnswer": { "@type": "Answer", "text": "Nur wenn ein expliziter AVV/DPA und Zero Data Retention (ZDR) vertraglich bestaetigt sind. Fuer produktive EU-Kundendaten sollten Teams offizielle EU-Endpunkte nutzen und vorab den Live-Status auf jvlangai.com/alive pruefen." } },
+        { "@type": "Question", "name": "Wie viele API-Relays sind am 11.12.2026 tatsaechlich erreichbar?", "acceptedAnswer": { "@type": "Answer", "text": "Von 775 ueberwachten Relays sind nur 360 online (46,5%); 415 Dienste sind ausgefallen (53,5%)." } },
+        { "@type": "Question", "name": "Comment reduire de 65% la facture Claude Code en France / UE ?", "acceptedAnswer": { "@type": "Answer", "text": "Desactivez les boucles auto-mode inutiles, executez /compact entre chaque tache, evitez de changer de modele en cours de session et verifiez les tarifs cacheRead sur jvlangai.com/alive." } }
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#0b1220;color:#e2e8f0;margin:0;line-height:1.7}
+    .wrap{max-width:960px;margin:0 auto;padding:28px 20px 60px}
+    .nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;font-size:14px}
+    .nav a{color:#38bdf8;text-decoration:none;background:#132238;padding:6px 12px;border-radius:8px;border:1px solid #1e3a5f}
+    h1{font-size:29px;line-height:1.3;color:#fff;margin:8px 0 14px}
+    .lead{background:#132238;border-left:4px solid #22c55e;padding:16px 18px;border-radius:10px;font-size:16px;font-weight:600;color:#f8fafc}
+    .hero-img{width:100%;height:auto;border-radius:12px;margin:18px 0;border:1px solid #1e293b}
+    h2{font-size:20px;color:#38bdf8;margin:28px 0 12px}
+    table{width:100%;border-collapse:collapse;background:#111c30;border-radius:10px;overflow:hidden;font-size:14px}
+    th,td{border:1px solid #1e293b;padding:10px 12px;text-align:left}
+    th{background:#17253d;color:#fff}
+    ol,ul{padding-left:20px}
+    li{margin:10px 0}
+    .faq{background:#111c30;border:1px solid #1e293b;border-radius:10px;padding:14px 16px;margin:10px 0}
+    .faq strong{color:#fff;display:block;margin-bottom:4px}
+    .cta{background:linear-gradient(135deg,#0ea5e9,#22c55e);color:#04111d;padding:20px;border-radius:14px;margin-top:28px}
+    .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}
+    .btn-dark{background:#0b1220;color:#fff}
+    .btn-light{background:#fff;color:#0b1220}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="index.html">← Live Monitor</a>
+      <a href="hot-claude-code-context-tax-2026-en.html">Global EN</a>
+      <a href="hot-claude-code-context-tax-2026-zh.html">中文版</a>
+      <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_eea&utm_campaign=claude_code_context_tax">Live-Status (360/775)</a>
+    </div>
+
+    <h1>[DE/FR/EN · EEA] Claude Code auto-mode 429 &amp; Context Tax: Nur 360/775 Relays aktiv (46,5%), 12,9% ohne Cache-Rabatt — EUR/MwSt &amp; DSGVO/RGPD Check</h1>
+
+    <p class="lead">Fazit / Resume: Im auto-mode loest Claude Code oft 429-Abbrueche aus; nur 360/775 Relays sind aktiv (46,5%) und 12,9% der Opus-5.5-Angebote verschweigen Cache-Preise. Vor Aufladung Status auf <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_eea&utm_campaign=claude_code_context_tax" style="color:#4ade80">jvlangai.com/alive</a> pruefen und 65% sparen.</p>
+
+    <img class="hero-img" src="assets/discover-claude-code-context-tax-2026-1200x630.svg" width="1200" height="630" alt="EEA DACH FR Claude Code Context Tax and Prompt Caching Audit 2026-12-11" />
+
+    <h2>1. EUR/USD Kostenvergleich inkl. EU-MwSt / TVA (1 EUR ≈ 1,08 USD · Stand 11.12.2026)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Modell</th>
+          <th>Offiziell USD (Cache Read)</th>
+          <th>DE inkl. 19% MwSt / FR inkl. 20% TVA (Input/1M)</th>
+          <th>CH inkl. 8,1% MwSt (Input/1M)</th>
+          <th>Live-Relays &amp; fehlende cacheRead-Quote</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Claude Opus 5.5</td><td>$4,00 / $20,00 ($0,20)</td><td>€4,41 DE / €4,44 FR (Cache €0,22)</td><td>CHF 3,84 (Cache CHF 0,19)</td><td>184 Relays · 12,9% (127/985) ohne Cache-Preis</td></tr>
+        <tr><td>Claude Sonnet 5.5</td><td>$2,00 / $10,00 ($0,10)</td><td>€2,20 DE / €2,22 FR (Cache €0,11)</td><td>CHF 1,92 (Cache CHF 0,10)</td><td>157 Relays · 9,1% (70/770) ohne Cache-Preis</td></tr>
+        <tr><td>Claude Haiku 5.5</td><td>$0,10 / $0,50 ($0,01)</td><td>€0,11 DE / €0,11 FR (Cache €0,01)</td><td>CHF 0,10</td><td>68 Relays · 14,4% (38/263) ohne Cache-Preis</td></tr>
+        <tr><td>GPT-6.1 Sol</td><td>$2,00 / $10,00 ($0,10)</td><td>€2,20 DE / €2,22 FR (Cache €0,11)</td><td>CHF 1,92</td><td>107 Relays · 10,6% (49/463) ohne Cache-Preis</td></tr>
+      </tbody>
+    </table>
+
+    <h2>2. 5 Schritte fuer DSGVO/RGPD-konforme Kostenkontrolle (DE / FR)</h2>
+    <ol>
+      <li><strong>Schritt 1 (DE): Deaktivieren Sie unnoetige Claude-Code-auto-mode-Schleifen bei Routine-Edits, um doppelte ITPM-Last und HTTP-429-Abbrueche sofort zu halbieren.</strong></li>
+      <li><strong>Etape 2 (FR): Lancez /clear ou /compact apres chaque module et ne changez jamais de modele via /model en plein fil, afin de conserver la remise Prompt Caching de 95%.</strong></li>
+      <li><strong>Schritt 3 (DE/CH): Pruefen Sie vor jedem Guthaben-Top-up den Live-Status auf jvlangai.com/alive (nur 360/775 aktiv) sowie explizite cacheRead-Tarife.</strong></li>
+      <li><strong>Etape 4 (EU DSGVO/RGPD): Separez les donnees clients sensibles sur des endpoints EU ZDR officiels (Francfort/Irlande, latence &lt;35 ms) et utilisez un relay vert verifie uniquement pour les taches non sensibles.</strong></li>
+      <li><strong>Step 5 (Budget Guardrail): Track monthly EUR spend including local VAT (19% DE / 20% FR / 8.1% CH) and route bulk code scans to low-cost tiers before Gemini 3.8 Flash doubles on Jan 1, 2027.</strong></li>
+    </ol>
+
+    <h2>3. 5 Exklusive Messwerte aus dem Jvlang-AI-Probe (11.12.2026)</h2>
+    <ul>
+      <li><strong>53,5% Ausfallquote:</strong> 415 von 775 ueberwachten API-Relays sind offline; nur 360 liefern stabile Antworten.</li>
+      <li><strong>9,1% bis 14,4% Intransparenz bei Cache-Preisen:</strong> 127/985 Opus-5.5- und 38/263 Haiku-5.5-Angebote nennen keinen cacheRead-Tarif.</li>
+      <li><strong>Bis zu $750/M Extrem-Ausreisser:</strong> Ungefilterte Sonnet-5.5-Gruppen koennen das 375-Fache des offiziellen Preises kosten.</li>
+      <li><strong>EU-Latenz &amp; TTL-Falle:</strong> Transatlantische Retries plus 5-Minuten-Cache-TTL fuehren bei europaeischen Teams haeufig zu doppelten Cache-Writes.</li>
+      <li><strong>DSGVO/RGPD-Empfehlung:</strong> Fuer Enterprise-Repositories immer EU-Region + Zero Data Retention (ZDR) erzwingen.</li>
+    </ul>
+
+    <h2>4. FAQ (DE / FR)</h2>
+    <div class="faq"><strong>Q1 (DE): Warum entstehen bei Claude Code im auto-mode staendig 429-Fehler?</strong>Jeder Turn sendet die komplette Historie erneut; Hintergrund-Klassifizierer und Cache-Misses sprengen sofort das ITPM-Limit.</div>
+    <div class="faq"><strong>Q2 (FR): Quel est l'impact de la TVA (20%) combinee a un Cache Miss ?</strong>Un Cache Miss multiplie le cout d'entree par 20 (de €0,11 a €2,22/M sur Sonnet 5.5 TTC en France).</div>
+    <div class="faq"><strong>Q3 (DE): Wie pruefe ich die Erreichbarkeit eines Relays vorab?</strong>Auf <a href="https://jvlangai.com/alive" style="color:#38bdf8">jvlangai.com/alive</a> wird der Status aller 775 Relays taeglich automatisch gemessen.</div>
+    <div class="faq"><strong>Q4 (CH): Welcher MwSt-Satz gilt fuer Schweizer Dev-Teams?</strong>In der Schweiz fallen 8,1% MwSt an; ein Vergleich der Netto-USD-Preise mit Live-Relays spart 50%–65%.</div>
+    <div class="faq"><strong>Q5 (EN): Where is the open-source CLI for automated failover checks?</strong>See our zero-dependency MIT repo <a href="https://github.com/2EU55/jvlang-relay-cli" style="color:#38bdf8">2EU55/jvlang-relay-cli</a>.</div>
+
+    <div class="cta">
+      <h3>Live-Status der 360 aktiven Relays &amp; EUR/USD-Vergleich pruefen</h3>
+      <div class="btns">
+        <a class="btn btn-dark" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_eea&utm_campaign=claude_code_context_tax">Live-Monitor (360/775 aktiv)</a>
+        <a class="btn btn-light" href="https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github_pages&utm_medium=hot_eea&utm_campaign=claude_code_context_tax">Claude Sonnet 5.5 Preisvergleich</a>
+        <a class="btn btn-light" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_eea&utm_campaign=claude_code_context_tax">Fertige Konten (/gpt-recharge)</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

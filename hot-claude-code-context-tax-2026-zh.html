@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <title>Claude Code auto-mode 429 限流与 Agent「上下文膨胀税」实测（360家在线站缓存缺标12.9%）· 巨浪 AI</title>
+  <meta name="description" content="2026-12-11 巨浪 AI 实测 775 家 API 中转站仅 360 家在线（46.5%），Claude 5.5 在线报价 9.1%~14.4% 缺标 Prompt Caching 缓存读价。附 Claude Code auto-mode 429 排障与省 65% 避坑指南。" />
+  <link rel="canonical" href="https://jvlangai.com/guides/claude-code-auto-mode-429-agent-context-tax-prompt-caching-relay-audit" />
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-zh.html" />
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-en.html" />
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-eea.html" />
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-eea.html" />
+  <meta property="og:title" content="Claude Code auto-mode 429 限流与 Agent 上下文膨胀税实测（2026-12-11）" />
+  <meta property="og:description" content="775 站仅 360 在线（46.5%），12.9% Claude Opus 5.5 在线报价未标 cacheRead。5 步降本 65%。" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-claude-code-context-tax-2026-1200x630.svg" />
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "2026-12-11 Claude Code Agent 上下文膨胀税与 360 家在线中转站 Prompt Caching 报价实测",
+      "description": "巨浪 AI 实时探测 775 家第三方 API 中转站（360 在线 / 415 失联），统计 Claude Opus 5.5、Sonnet 5.5、Haiku 5.5 与 GPT-6.1 Sol 的清洗中位价与 cacheRead 缺标率。",
+      "url": "https://jvlangai.com/alive",
+      "dateModified": "2026-12-11",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-claude-code-context-tax-2026-1200x630.svg",
+        "width": 1200,
+        "height": 630
+      },
+      "creator": { "@type": "Organization", "name": "巨浪 AI (Jvlang AI)", "url": "https://jvlangai.com" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "为什么 Claude Code 发一句短指令就报 429？", "acceptedAnswer": { "@type": "Answer", "text": "Claude Code 每轮全量重传 CLAUDE.md 与完整历史；开启 auto-mode 触发后台安全分类器翻倍请求，或因切模型/超时触发 Prompt Caching 失效时，未缓存输入瞬间击穿 ITPM 限流。" } },
+        { "@type": "Question", "name": "中转站不透传 Prompt Caching 缓存读价会多花多少？", "acceptedAnswer": { "@type": "Answer", "text": "以 Sonnet 5.5 为例，官方缓存读 $0.10/M 仅为原价 $2.00/M 的 5%（差价 20 倍），缺标或不支持缓存读的野站会让长会话多花 60%~85%。" } },
+        { "@type": "Question", "name": "充值中转站前如何防跑路与避开天价倍率？", "acceptedAnswer": { "@type": "Answer", "text": "2026-12-11 监测 775 站仅 360 在线（46.5%），充值前务必先在 jvlangai.com/alive 核验当日绿灯并对比官方价，首次试充控制在 10~30 元。" } },
+        { "@type": "Question", "name": "国内团队跑 Claude Code 如何搭配最稳？", "acceptedAnswer": { "@type": "Answer", "text": "日常任务与企业开票走阿里云百炼或腾讯云白轨主线，复杂重构切 jvlangai.com/alive 绿灯合作站（如 Sidrune AI）备线。" } },
+        { "@type": "Question", "name": "个人不想折腾 API Key 与 429 排障怎么办？", "acceptedAnswer": { "@type": "Answer", "text": "可直接通过 jvlangai.com/gpt-recharge 成品号直购（¥46 起 / Claude Pro ¥295，微信 2EU5），零配置免外币卡。" } }
+      ]
+    }
+  ]
+  </script>
+  <style>
+    body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#0b1220;color:#e2e8f0;margin:0;line-height:1.7}
+    .wrap{max-width:960px;margin:0 auto;padding:28px 20px 60px}
+    .nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;font-size:14px}
+    .nav a{color:#38bdf8;text-decoration:none;background:#132238;padding:6px 12px;border-radius:8px;border:1px solid #1e3a5f}
+    h1{font-size:30px;line-height:1.3;color:#fff;margin:8px 0 14px}
+    .lead{background:#132238;border-left:4px solid #22c55e;padding:16px 18px;border-radius:10px;font-size:17px;font-weight:600;color:#f8fafc}
+    .hero-img{width:100%;height:auto;border-radius:12px;margin:18px 0;border:1px solid #1e293b}
+    h2{font-size:21px;color:#38bdf8;margin:28px 0 12px}
+    table{width:100%;border-collapse:collapse;background:#111c30;border-radius:10px;overflow:hidden;font-size:14px}
+    th,td{border:1px solid #1e293b;padding:10px 12px;text-align:left}
+    th{background:#17253d;color:#fff}
+    ol,ul{padding-left:20px}
+    li{margin:10px 0}
+    .faq{background:#111c30;border:1px solid #1e293b;border-radius:10px;padding:14px 16px;margin:10px 0}
+    .faq strong{color:#fff;display:block;margin-bottom:4px}
+    .cta{background:linear-gradient(135deg,#0ea5e9,#22c55e);color:#04111d;padding:20px;border-radius:14px;margin-top:28px}
+    .cta h3{margin:0 0 8px;font-size:20px}
+    .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}
+    .btn-dark{background:#0b1220;color:#fff}
+    .btn-light{background:#fff;color:#0b1220}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="index.html">← 775 站存活总榜</a>
+      <a href="hot-claude-code-context-tax-2026-en.html">English Version</a>
+      <a href="hot-claude-code-context-tax-2026-eea.html">EEA Europe (DE/FR/EN · VAT/GDPR)</a>
+      <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=claude_code_context_tax">实时查 360 绿灯站</a>
+    </div>
+
+    <h1>Claude Code auto-mode 429 限流与 Agent「上下文膨胀税」实测：360 家在线站 Prompt Caching 缺标率达 12.9%，5 步避坑省 65%</h1>
+
+    <p class="lead">结论：Claude Code 开 auto-mode 易撞 429，775 站仅 360 在线且 12.9% 缺缓存标价，充前核绿灯省 65%。（因每日有站点失联或改倍率，充值前务必在 <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=claude_code_context_tax" style="color:#4ade80">jvlangai.com/alive</a> 核验今日在线绿灯。）</p>
+
+    <img class="hero-img" src="assets/discover-claude-code-context-tax-2026-1200x630.svg" width="1200" height="630" alt="Claude Code auto-mode 429 与 360 家在线中转站 Prompt Caching 缺标率实测图" />
+
+    <h2>一、2026-12-11 巨浪 AI 360 家在线绿灯站清洗报价与缓存缺标率实测表</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>主力编码模型</th>
+          <th>官方标准价 / 缓存读价（每百万 Token）</th>
+          <th>在线站数 / 报价条数</th>
+          <th>清洗中位价（极端上限）</th>
+          <th>cacheRead 缺标率与避坑结论</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Claude Opus 5.5</td>
+          <td>$4.00 / $20.00（缓存读 $0.20，仅 5%）</td>
+          <td>184 站 / 985 条</td>
+          <td>$5.20 / $28.00（最高 $700/M）</td>
+          <td>127 条缺标（12.9%）；失缓存暴涨 20 倍</td>
+        </tr>
+        <tr>
+          <td>Claude Sonnet 5.5</td>
+          <td>$2.00 / $10.00（缓存读 $0.10，仅 5%）</td>
+          <td>157 站 / 770 条</td>
+          <td>$2.80 / $13.00（最高 $750/M）</td>
+          <td>70 条缺标（9.1%）；配合 /compact 防 429</td>
+        </tr>
+        <tr>
+          <td>Claude Haiku 5.5</td>
+          <td>$0.10 / $0.50（缓存读 $0.01，仅 10%）</td>
+          <td>68 站 / 263 条</td>
+          <td>$0.15 / $0.75（最高 $750/M）</td>
+          <td>38 条缺标（14.4%）；防高倍率野站反薅</td>
+        </tr>
+        <tr>
+          <td>GPT-6.1 Sol</td>
+          <td>$2.00 / $10.00（缓存读 $0.10，仅 5%）</td>
+          <td>107 站 / 463 条</td>
+          <td>$1.80 / $9.00（最高 $312.75/M）</td>
+          <td>49 条缺标（10.6%）；Anthropic 限流最优备胎</td>
+        </tr>
+        <tr>
+          <td>DeepSeek V4 Pro / Qwen3.8 Max</td>
+          <td>DS 峰 $1.32/$3.96 · Qwen 北京 $1.65/$4.95</td>
+          <td>DS 149 站 · Qwen 113 站</td>
+          <td>DS $2.90/$10 · Qwen $4.40/$13.20</td>
+          <td>野站中位反超官价 2 倍，直走阿里/腾讯云白轨</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>二、5 步实操止血方案（摆脱 429 与 20 倍上下文膨胀税）</h2>
+    <ol>
+      <li><strong>第一步：在高频迭代任务中关闭非必要的 Claude Code auto-mode 后台安全分类器循环，或升级修复 CLAUDE_CODE_ATTRIBUTION_HEADER 重试死循环，立砍一半无效 ITPM 消耗。</strong></li>
+      <li><strong>第二步：每完成一个独立功能立即执行 /clear 或 /compact，严禁长会话中途频繁 /model 切模型破坏 Prompt Caching 前缀命中。</strong></li>
+      <li><strong>第三步：充值任何中转站前先在 jvlangai.com/alive 核验当日 360 家在线绿灯并核查 cacheRead 标价，首次试充严控 10~30 元。</strong></li>
+      <li><strong>第四步：采用「阿里云百炼 / 腾讯云白轨主线 + 绿灯中转合作站备线」双活分流，摆脱 Claude 5 小时共享窗口封顶，月账单直降 55%~65%。</strong></li>
+      <li><strong>第五步：个人轻度用户不想折腾 API Key、缓存 TTL 与 429 排障，直接走成品号直购通道（¥46 起 / Claude Pro ¥295，微信 2EU5）零配置上车。</strong></li>
+    </ol>
+
+    <h2>三、巨浪 AI 2026-12-11 探测库 5 个独家实测细节</h2>
+    <ul>
+      <li>全网 775 家监测中转站仅 <strong>360 家在线（存活率 46.5%）</strong>，415 家失联（53.5%）。</li>
+      <li>360 家在线站中，Claude Opus 5.5 有 <strong>12.9%（127/985）</strong>、Sonnet 5.5 有 <strong>9.1%（70/770）</strong>、Haiku 5.5 有 <strong>14.4%（38/263）</strong> 未明标 cacheRead 缓存读价。</li>
+      <li>站间极端倍率差高达数百倍（Sonnet 5.5 输入端 $0.02~$750/M，Opus 5.5 高达 $700/M）。</li>
+      <li>DeepSeek V4 Pro（149 站中位 $2.90/$10）与 Qwen3.8 Max（113 站中位 $4.40/$13.20）野站中位价反超官方直连 2 倍以上。</li>
+      <li>EEA 欧洲团队叠加 19%~25% VAT 与缓存失效后，实际月成本比美元标价高出 35%+。</li>
+    </ul>
+
+    <h2>四、真买家 5 问 FAQ</h2>
+    <div class="faq"><strong>Q1：为什么 Claude Code 发一句短指令就直接报 API Error 429？</strong>每轮全量重传 CLAUDE.md 与历史上下文，开启 auto-mode 叠加后台分类器或触发 Cache Miss 时，未缓存 Token 会瞬间打穿每分钟 ITPM 上限。</div>
+    <div class="faq"><strong>Q2：中转站不支持 Prompt Caching 会多花多少钱？</strong>Sonnet 5.5 官价缓存读 $0.10/M 仅为原价 $2.00/M 的 5%（差价 20 倍），缺缓存折扣的长上下文 Agent 会多花 60%~85%。</div>
+    <div class="faq"><strong>Q3：怎么快速排查中转站今天有没有跑路？</strong>打开 <a href="https://jvlangai.com/alive" style="color:#38bdf8">jvlangai.com/alive</a> 查 360 家实时绿灯状态，再到 <a href="https://jvlangai.com/models/claude-sonnet-5-5" style="color:#38bdf8">Claude Sonnet 5.5 比价页</a> 核对官方基准价。</div>
+    <div class="faq"><strong>Q4：国内团队白轨与中转站怎么搭配最稳？</strong>企业日常与公对公开票走阿里云百炼（/go/aliyun-coding-plan）或腾讯云（/go/tencent-cloud-cps），复杂架构攻坚切绿灯合作站（如 Sidrune AI）。</div>
+    <div class="faq"><strong>Q5：不想折腾 API Key 与汇率换算怎么办？</strong>直接前往 <a href="https://jvlangai.com/gpt-recharge" style="color:#38bdf8">jvlangai.com/gpt-recharge</a> 选购成品号（¥46 起 / Claude Pro ¥295，微信 2EU5）。</div>
+
+    <div class="cta">
+      <h3>防跑路 + 省 65% 上下文税：立即核验今日 360 家在线绿灯站</h3>
+      <div>每日自动巡检 775 站实时状态，附官方基准价对比、合规云白轨与 ¥46 起成品号直购。</div>
+      <div class="btns">
+        <a class="btn btn-dark" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=claude_code_context_tax">核验今日 360 绿灯站 (/alive)</a>
+        <a class="btn btn-light" href="https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=claude_code_context_tax">Claude Sonnet 5.5 实时比价</a>
+        <a class="btn btn-light" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=claude_code_context_tax">成品号直购 (/gpt-recharge)</a>
+        <a class="btn btn-dark" href="https://jvlangai.com/go/aliyun-coding-plan">阿里云百炼白轨</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
