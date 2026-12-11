@@ -5,6 +5,8 @@
 [![Warning](https://img.shields.io/badge/3%2B%20Days%20Down-413%20Providers-red?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![License](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey?style=flat-square)](https://jvlangai.com/?utm_campaign=g1030-20)
 
+> **🔥 [2026-12-11 突发实测：OpenAI 下线 GPT-5 与 o3 迁移避坑与 166 家稳定替代报价](./docs/hot-2026-12-11-gpt5-o3-sunset-zh.md)** | **[English Hot Audit](./docs/hot-2026-12-11-gpt5-o3-sunset-en.md)** | **[Europe EEA (EN/DE/FR · EUR)](https://2eu55.github.io/ai-api-relay-monitor/hot-gpt5-o3-eea.html)**
+>
 > **[English Version (README.en.md)](./README.en.md)** | **[2026-12-11 存活榜与防跑路简报](./docs/alive-2026-12-11.md)** | **[主力模型公开报价对比](./docs/pricing-comparison-2026-12-11.md)** | **[客户端配置与防坑教程](./docs/client-setup-guide.md)**
 
 本仓库由 **[巨浪 AI (jvlangai.com)](https://jvlangai.com/?utm_campaign=g1030-20)** 每日北京时间 06:00 自动采集并同步更新，持续监测全网 **775+ 家**主流第三方 AI API 中转站（主要基于 New-API / One-API 公开报价接口）的**真实连通性、历史存活天数、失联跑路预警**与 **Claude / Codex / GPT-5 / Gemini / DeepSeek 原始公开报价**。

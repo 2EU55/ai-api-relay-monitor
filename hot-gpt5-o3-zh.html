@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAI 12月11日正式下线 GPT-5 与 o3：完整时间线、国内 166 家稳定替代中转站实测价格与迁移避坑 · 巨浪 AI</title>
+  <meta name="description" content="2026年12月11日 OpenAI 正式下线 GPT-5 与 o3；巨浪 AI 实测 775 家中转站仅 360 家在线（46.5%），166 家稳定 Codex 替代站最低标价 $0.15/$1.2。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://jvlangai.com/best/codex-api">
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/hot-gpt5-o3-zh.html">
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/hot-gpt5-o3-en.html">
+  <link rel="alternate" hreflang="en-GB" href="https://2eu55.github.io/ai-api-relay-monitor/hot-gpt5-o3-eea.html">
+  <link rel="alternate" hreflang="de-DE" href="https://2eu55.github.io/ai-api-relay-monitor/hot-gpt5-o3-eea.html">
+  <link rel="alternate" hreflang="fr-FR" href="https://2eu55.github.io/ai-api-relay-monitor/hot-gpt5-o3-eea.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="OpenAI 12月11日正式下线 GPT-5 与 o3：国内 166 家稳定替代中转站实测价格与迁移避坑">
+  <meta property="og:description" content="实测 775 家中转站仅 360 家在线（46.5%），130 家仍挂 gpt-5 报价，附 166 家稳定替代站价格表与 4 步迁移指南。">
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/hot-2026-12-11-discover-1200x630.svg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "NewsArticle",
+        "headline": "OpenAI 12月11日正式下线 GPT-5 与 o3：完整时间线、国内 166 家稳定替代中转站实测价格与迁移避坑",
+        "datePublished": "2026-12-11T15:20:00+08:00",
+        "dateModified": "2026-12-11T15:20:00+08:00",
+        "author": {"@type": "Organization", "name": "巨浪 AI", "url": "https://jvlangai.com"},
+        "image": {"@type": "ImageObject", "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/hot-2026-12-11-discover-1200x630.svg", "width": 1200, "height": 630}
+      },
+      {
+        "@type": "Dataset",
+        "name": "2026-12-11 OpenAI 停服波及与 775 家中转站实时存活/替代报价数据集",
+        "description": "巨浪 AI 2026-12-11 自动探测 775 家 New-API 中转站，360 家在线（46.5%）、413 家连续>=3天失联预警、166 家稳定 Codex 替代站。",
+        "url": "https://jvlangai.com/alive"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "2026年12月11日 OpenAI 停服 GPT-5 和 o3 后中转站还能用吗？", "acceptedAnswer": {"@type": "Answer", "text": "官方直连与纯官转通道立即停止响应，部分中转站临时映射极易 404 或暗加价，建议今天内迁移至 gpt-6.2-sol 或稳定平替。"}},
+          {"@type": "Question", "name": "为什么同一家中转站 GPT-5.5 或 Claude Sonnet 4.6 标价能差 4~5.5 倍？", "acceptedAnswer": {"@type": "Answer", "text": "因上游渠道分为官 Key、Azure、AWS Bedrock 与第三方分组，倍率差异巨大，且需乘以人民币充值汇率核算真实单价。"}}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-serif;background:#0b1220;color:#e2e8f0;margin:0;line-height:1.7}
+    .wrap{max-width:980px;margin:0 auto;padding:28px 20px 64px}
+    .nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px;font-size:14px}
+    .nav a{color:#7dd3fc;text-decoration:none;padding:6px 12px;border:1px solid #334155;border-radius:8px}
+    .lead{background:#162238;border-left:4px solid #ef4444;padding:16px 18px;border-radius:10px;font-size:18px;font-weight:700;color:#fff;margin:18px 0}
+    h1{font-size:30px;line-height:1.3;margin:8px 0 12px;color:#fff}
+    h2{font-size:21px;margin:30px 0 12px;color:#38bdf8;border-bottom:1px solid #1e293b;padding-bottom:6px}
+    img.hero{width:100%;height:auto;border-radius:12px;border:1px solid #334155;margin:14px 0}
+    table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;background:#0f172a}
+    th,td{border:1px solid #1e293b;padding:10px 12px;text-align:left}
+    th{background:#1e293b;color:#f8fafc}
+    .cta{display:block;text-align:center;background:linear-gradient(90deg,#059669,#0284c7);color:#fff;font-weight:800;font-size:18px;padding:16px 20px;border-radius:12px;text-decoration:none;margin:28px 0 12px}
+    .subcta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+    .subcta a{color:#6ee7b7;text-decoration:none;border:1px solid #065f46;padding:8px 14px;border-radius:8px;font-size:14px}
+    li{margin-bottom:10px}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="./index.html">← 返回 775 站存活总榜</a>
+    <a href="./hot-gpt5-o3-en.html">English Global</a>
+    <a href="./hot-gpt5-o3-eea.html">Europe EEA (EN/DE/FR · EUR)</a>
+  </div>
+  <h1>OpenAI 12月11日正式下线 GPT-5 与 o3：完整时间线、国内 166 家稳定替代中转站实测价格与迁移避坑</h1>
+  <div class="lead">2026年12月11日 OpenAI 正式下线 GPT-5 与 o3；巨浪 AI 实测 775 家中转站仅 360 家在线（46.5%），166 家稳定 Codex 替代站最低标价 $0.15/$1.2。</div>
+  <img class="hero" src="./assets/hot-2026-12-11-discover-1200x630.svg" width="1200" height="630" alt="OpenAI 2026年12月11日下线 GPT-5 与 o3 实测数据对比图">
+
+  <h2>一、2026-12-11 停服波及与替代模型真实采集报价对比表</h2>
+  <table>
+    <thead><tr><th>模型 / 定位</th><th>官方状态</th><th>本站今日报价站数</th><th>实测标价区间（$/百万Token）</th><th>避坑提示</th></tr></thead>
+    <tbody>
+      <tr><td>GPT-5 (gpt-5/mini/nano/pro)</td><td>2026-12-11 停服</td><td>130 家仍挂报价</td><td>$1.25/$10 ～ $6.25/$50</td><td>上游截断易 404 或静默加价</td></tr>
+      <tr><td>o3 / o3-pro</td><td>2026-12-11 停服</td><td>100 家仍挂报价</td><td>$0.22/$0.88 ～ $1.98/$7.92</td><td>官方推荐迁至 gpt-6.2-sol (pro)</td></tr>
+      <tr><td>Codex / GPT-5.3-codex</td><td>主力编程替代</td><td>166 家稳定站</td><td>$0.15/$1.2 ～ $1.25/$10</td><td>Happy API $0.15/$1.2 · Apilio $0.25/$2</td></tr>
+      <tr><td>GPT-5.5</td><td>现役平滑替代</td><td>149 家公开报价</td><td>$1.21/$7.26 ～ $5/$30</td><td>同站分组差价高达 4.1 倍</td></tr>
+      <tr><td>Claude Sonnet 4.6</td><td>跨厂编程平替</td><td>312 家 / 241 家稳定</td><td>$2.4/$12 ～ $13.2/$66</td><td>第三方分组 vs 官 Key 差 5.5 倍</td></tr>
+      <tr><td>Gemini 3.1 Pro</td><td>性价比平替</td><td>173 家 / 216 家稳定</td><td>$4/$24 ～ $4/$48</td><td>长上下文分组跳升至 $10/$180</td></tr>
+    </tbody>
+  </table>
+
+  <h2>二、4 步零报错迁移实操步骤</h2>
+  <ol>
+    <li><strong>立即全局检索代码与配置文件中的 gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro、o3 与 o3-pro 模型 ID，避免 12 月 11 日截断后业务大面积报错。</strong> 官方推荐映射为 gpt-5/o3 → gpt-6.2-sol、gpt-5-mini → gpt-6.1-terra、gpt-5-nano → gpt-6-luna（12 月 15 日关闭旧模型自助微调）。</li>
+    <li><strong>切换中转站或新模型前，必须先查 30 天存活记录并剔除已连续失联站点，不要在仅靠低价引流的小站预充大额余额。</strong> 今日 775 家站点中已有 413 家连续 ≥3 天失联预警，首充建议 10~30 元实测 48 小时。</li>
+    <li><strong>用「实际单价 = 站内美元标价 × 分组倍率 × 人民币充值汇率」核算真实迁移成本，防止新代际模型与默认分组叠加导致账单翻倍。</strong></li>
+    <li><strong>采用「主力模型 + 跨厂兜底」双路由架构，将高消耗代码补全分流至 Codex 稳定专区或 Claude Sonnet 4.6 / Gemini 3.1 Pro。</strong></li>
+  </ol>
+
+  <h2>三、巨浪 AI 探测库独家 5 个真实异动细节</h2>
+  <ul>
+    <li><strong>全网存活率跌破五成：</strong>2026-12-11 自动巡检 775 家站点，仅 360 家在线（46.5%），413 家连续 ≥3 天失联，本周新增失联 2 家（清风阁API、LinkAPI）。</li>
+    <li><strong>停服遗留报价高发：</strong>今日 06:08 批次仍有 130 家挂着 gpt-5、100 家挂着 o3 报价，直接调用极易 404 或被静默转发至高价通道。</li>
+    <li><strong>GPT-5.5 同站分组差价 4.1 倍：</strong>4Z API Azure-Gpt-3 ($1.21/$7.26) 与 Azure-Gpt-6 ($4.95/$29.7) 差 4.1 倍；123Api gpt ($1.5/$9) 与 default ($5/$30) 差 3.3 倍。</li>
+    <li><strong>Claude Sonnet 4.6 差价 5.5 倍：</strong>123Api Claude-kiro ($2.4/$12) 与官 Key 分组 ($13.2/$66) 差 5.5 倍。</li>
+    <li><strong>166 家 Codex 稳定专区供给分化：</strong>KFC V50 API 含 221 条系列报价 ($0.875/$7)，Apilio/comfly $0.25/$2，Happy API $0.15/$1.2。</li>
+  </ul>
+
+  <h2>四、5 条真买家高频 FAQ</h2>
+  <ol>
+    <li><strong>Q：12月11日停服后中转站里的 gpt-5 / o3 还能用吗？</strong> A：纯官转立即失效，少数代理映射随时报错或暗加价，务必今天内迁移。</li>
+    <li><strong>Q：迁到 GPT-6 系列账单会暴涨吗？</strong> A：全量切旗舰推理档会涨价，通过任务分层 + 低倍率分组 + Prompt Caching 可压平成本。</li>
+    <li><strong>Q：同一站同模型为什么差 4~5.5 倍？</strong> A：官 Key、Azure、AWS 与第三方分组倍率不同，且需乘以人民币充值汇率。</li>
+    <li><strong>Q：怎么防中转站跑路？</strong> A：先查巨浪 AI /alive 30 天存活记录，避开 413 家失联预警站，小额分批充值。</li>
+    <li><strong>Q：不想折腾中转站迁移怎么办？</strong> A：可直接通过巨浪 AI 直购号店（/gpt-recharge）获取稳定合规账号与代充方案。</li>
+  </ol>
+
+  <a class="cta" href="https://jvlangai.com/best/codex-api?utm_source=github-pages&utm_medium=hot-zh&utm_campaign=openai-dec11-sunset">立即查看 166 家 Codex / GPT 稳定替代站实时报价 ↗</a>
+  <div class="subcta">
+    <a href="https://jvlangai.com/alive?utm_source=github-pages&utm_medium=hot-zh&utm_campaign=openai-dec11-sunset">775 家中转站防跑路存活榜</a>
+    <a href="https://jvlangai.com/gpt-recharge?utm_source=github-pages&utm_medium=hot-zh&utm_campaign=openai-dec11-sunset">免折腾稳定直充 /gpt-recharge</a>
+  </div>
+</div>
+</body>
+</html>
