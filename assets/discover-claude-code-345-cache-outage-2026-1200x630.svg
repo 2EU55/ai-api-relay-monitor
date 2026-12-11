@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="55%" stop-color="#0d1b2f"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="warn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#38bdf8" stroke-width="1">
+    <line x1="0" y1="90" x2="1200" y2="90"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+  </g>
+  <rect x="48" y="34" width="330" height="36" rx="18" fill="#0f2942" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="68" y="57" fill="#7dd3fc" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">2026-12-11 巨浪 AI 实时探测 · 热点实测</text>
+  <text x="1152" y="57" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600">jvlangai.com/alive</text>
+
+  <text x="48" y="132" fill="#f8fafc" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="38" font-weight="800">Claude Code v2.1.345 保缓存改版 + Codex 12/10 故障</text>
+  <text x="48" y="178" fill="#cbd5e1" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500">3 分钟切后台防 5-Min TTL 暴涨 10x · 全网 775 家中转站实测仅 360 家在线（Claude 347 家）</text>
+
+  <!-- 4 Metric Cards -->
+  <rect x="48" y="210" width="262" height="128" rx="14" fill="#0f172a" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="70" y="244" fill="#86efac" font-family="Segoe UI, PingFang SC, sans-serif" font-size="16" font-weight="700">Claude 稳定在线中转站</text>
+  <text x="70" y="294" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="42" font-weight="800">347 家</text>
+  <text x="70" y="322" fill="#94a3b8" font-family="Segoe UI, PingFang SC, sans-serif" font-size="14">全网 775 测 / 360 在线 (46.5%)</text>
+
+  <rect x="328" y="210" width="262" height="128" rx="14" fill="#0f172a" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="350" y="244" fill="#fca5a5" font-family="Segoe UI, PingFang SC, sans-serif" font-size="16" font-weight="700">失联 / 跑路预警拦截</text>
+  <text x="350" y="294" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="42" font-weight="800">415 家</text>
+  <text x="350" y="322" fill="#94a3b8" font-family="Segoe UI, PingFang SC, sans-serif" font-size="14">413 家连续 ≥3 天失联 · 本周 +2</text>
+
+  <rect x="608" y="210" width="262" height="128" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="630" y="244" fill="#7dd3fc" font-family="Segoe UI, PingFang SC, sans-serif" font-size="16" font-weight="700">Claude Opus 5.5 实测区间</text>
+  <text x="630" y="294" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="34" font-weight="800">$0.045~$337</text>
+  <text x="630" y="322" fill="#94a3b8" font-family="Segoe UI, PingFang SC, sans-serif" font-size="14">161 站 · 官价 $4/$20 缓存 $0.20</text>
+
+  <rect x="888" y="210" width="264" height="128" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="910" y="244" fill="#fde68a" font-family="Segoe UI, PingFang SC, sans-serif" font-size="16" font-weight="700">Prompt Cache TTL 差距</text>
+  <text x="910" y="294" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="36" font-weight="800">5m vs 1h</text>
+  <text x="910" y="322" fill="#94a3b8" font-family="Segoe UI, PingFang SC, sans-serif" font-size="14">API 默认 5 分钟 · 订阅号享 1 小时</text>
+
+  <!-- Data Table Strip -->
+  <rect x="48" y="362" width="1104" height="162" rx="14" fill="#0b1526" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="72" y="394" fill="#38bdf8" font-family="Segoe UI, PingFang SC, sans-serif" font-size="16" font-weight="700">模型 / 方案</text>
+  <text x="355" y="394" fill="#38bdf8" font-family="Segoe UI, PingFang SC, sans-serif" font-size="16" font-weight="700">官方挂牌价 (缓存读)</text>
+  <text x="665" y="394" fill="#38bdf8" font-family="Segoe UI, PingFang SC, sans-serif" font-size="16" font-weight="700">本站实测在线站数</text>
+  <text x="875" y="394" fill="#38bdf8" font-family="Segoe UI, PingFang SC, sans-serif" font-size="16" font-weight="700">实测最低输入/输出</text>
+  <line x1="68" y1="406" x2="1132" y2="406" stroke="#1e293b"/>
+
+  <text x="72" y="436" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600">Claude Opus 5.5</text>
+  <text x="355" y="436" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="16">$4.00 / $20.00 ($0.20)</text>
+  <text x="665" y="436" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">161 家稳定在线</text>
+  <text x="875" y="436" fill="#fef08a" font-family="Segoe UI, sans-serif" font-size="16">$0.0448 / $0.2238</text>
+
+  <text x="72" y="470" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600">Claude Sonnet 5.5</text>
+  <text x="355" y="470" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="16">$2.00 / $10.00 ($0.10-$0.20)</text>
+  <text x="665" y="470" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">149 家稳定在线</text>
+  <text x="875" y="470" fill="#fef08a" font-family="Segoe UI, sans-serif" font-size="16">$0.0299 / $0.1497</text>
+
+  <text x="72" y="504" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600">Claude Haiku 5.5</text>
+  <text x="355" y="504" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="16">$0.10 / $0.50 (≤100K)</text>
+  <text x="665" y="504" fill="#86efac" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">73 家稳定在线</text>
+  <text x="875" y="504" fill="#fef08a" font-family="Segoe UI, sans-serif" font-size="16">$0.0075 / $0.0374</text>
+
+  <!-- Footer CTA -->
+  <rect x="48" y="556" width="1104" height="48" rx="10" fill="url(#accent)" opacity="0.16"/>
+  <text x="72" y="586" fill="#e2e8f0" font-family="Segoe UI, PingFang SC, sans-serif" font-size="17" font-weight="700">防 502 断连与失联跑路：充值前核验 jvlangai.com/alive · 双路由配置器 /tools/config-generator · 1h 缓存成品号 /gpt-recharge</text>
+</svg>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Code v2.1.345 3-Min Cache Guard &amp; OpenAI Codex Dec 10 Outage Audit: 347 Live Claude Relays vs 415 Down</title>
+  <meta name="description" content="On Dec 10, 2026, Claude Code v2.1.345 added 3-minute auto-backgrounding to protect 5-minute prompt cache TTL and /workflows resume (p) right as OpenAI Codex Web wobbled after Anthropic's Dec 7 outage. Live audit of 775 relays: 360 online (347 Claude), 415 down.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://jvlangai.com/guides/claude-code-2-1-345-cache-ttl-openai-codex-dec10-outage-relay-audit">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude Code v2.1.345 Cache Guard &amp; Dec 10 Outage Audit: 347 Live Claude Relays">
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-claude-code-345-cache-outage-2026-1200x630.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Claude Code v2.1.345 3-Min Cache Guard & OpenAI Codex Dec 10 Outage Audit: 347 Live Claude Relays vs 415 Down",
+    "datePublished": "2026-12-11T12:20:00Z",
+    "author": {"@type": "Organization", "name": "Jvlang AI Probe Lab", "url": "https://jvlangai.com"},
+    "image": {"@type": "ImageObject", "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-claude-code-345-cache-outage-2026-1200x630.svg", "width": 1200, "height": 630}
+  }
+  </script>
+  <style>
+    :root { --bg:#0b1220; --card:#111a2e; --text:#e5edf7; --muted:#94a3b8; --accent:#38bdf8; --green:#22c55e; --border:#1e293b; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; }
+    .wrap { max-width:980px; margin:0 auto; padding:28px 20px 64px; }
+    .langbar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:18px; font-size:14px; }
+    .langbar a { color:#7dd3fc; text-decoration:none; padding:5px 12px; border:1px solid var(--border); border-radius:999px; background:#0f172a; }
+    .langbar a.active { background:#0284c7; color:#fff; border-color:#38bdf8; }
+    h1 { font-size:28px; line-height:1.3; margin:8px 0 14px; color:#fff; }
+    h2 { font-size:20px; margin:28px 0 12px; color:#7dd3fc; border-left:4px solid var(--accent); padding-left:10px; }
+    .lead { background:linear-gradient(135deg,#0f2942,#111827); border:1px solid #38bdf8; border-radius:12px; padding:16px 18px; font-size:16px; font-weight:600; color:#f8fafc; margin:16px 0; }
+    table { width:100%; border-collapse:collapse; margin:14px 0 20px; font-size:14px; background:var(--card); border-radius:10px; overflow:hidden; }
+    th, td { padding:11px 12px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; }
+    th { background:#0f243d; color:#7dd3fc; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin:12px 0; }
+    .cta { background:linear-gradient(135deg,#0c4a6e,#14532d); border:1px solid #22c55e; border-radius:14px; padding:20px; margin-top:26px; }
+    .btn { display:inline-block; background:#22c55e; color:#052e16; font-weight:800; padding:11px 20px; border-radius:10px; text-decoration:none; margin:6px 8px 6px 0; }
+    .btn-sec { display:inline-block; background:#0f172a; color:#7dd3fc; border:1px solid #38bdf8; font-weight:600; padding:9px 15px; border-radius:10px; text-decoration:none; margin:6px 8px 6px 0; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="langbar">
+      <a href="hot-claude-code-345-cache-outage-2026-zh.html">简体中文版</a>
+      <a class="active" href="hot-claude-code-345-cache-outage-2026-en.html">Global English</a>
+      <a href="hot-claude-code-345-cache-outage-2026-eea.html">EEA Europe (EN/DE/FR · GDPR &amp; VAT)</a>
+      <a href="index.html">← Hub</a>
+    </div>
+    <p style="color:#94a3b8;font-size:13px;">Updated: 2026-12-11 UTC · Live Probe Snapshot: 775 AI API Relays Monitored / 360 Online (46.5%) / 347 Claude-Ready</p>
+    <h1>Claude Code v2.1.345 3-Min Cache Guard &amp; OpenAI Codex Dec 10 Outage Audit: 347 Live Claude Relays vs 415 Down</h1>
+
+    <div class="lead">
+      Claude Code v2.1.345 guards 5-min prompt cache TTL after Dec 7–10 Anthropic/OpenAI wobbles; our live Dec 11 probe shows 360/775 relays online (347 Claude) and 415 down—verify green status on jvlangai.com before topping up.
+    </div>
+
+    <img style="width:100%;border-radius:12px;border:1px solid #1e293b;margin:10px 0 18px;" src="assets/discover-claude-code-345-cache-outage-2026-1200x630.svg" width="1200" height="630" alt="Claude Code v2.1.345 Cache TTL & 347 Live Claude Relays Comparison">
+
+    <h2>1. Dec 7–11 Outage Timeline &amp; Live Relay Pricing Table</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Model / Failover Path</th>
+          <th>Official Rate (1M Tokens / Cache Read)</th>
+          <th>Live Stable Relays (Dec 11)</th>
+          <th>Cleaned Relay Input Range</th>
+          <th>Cache &amp; Reliability Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Claude Opus 5.5</strong> (<code>claude-opus-5-5</code>)</td>
+          <td>$4.00 / $20.00 (Cache $0.20, 5%)</td>
+          <td>161 stable relays</td>
+          <td>$0.0448–$337.50/M (TokenDos $0.0448, SynthAPI $0.0504, openkun $0.09)</td>
+          <td>API keys default to 5-min TTL; missing cache passthrough multiplies input cost 10–20x</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Sonnet 5.5</strong> (<code>claude-sonnet-5-5</code>)</td>
+          <td>$2.00 / $10.00 (Cache $0.10–$0.20)</td>
+          <td>149 stable relays</td>
+          <td>$0.0299–$337.50/M (TokenDos $0.0299, openkun $0.045, API-Paths $0.12)</td>
+          <td>Prefer explicit cache-preserving groups with ≥3 consecutive green days</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Opus 5 / Sonnet 5</strong></td>
+          <td>$5/$25 ($0.50) · $2/$10</td>
+          <td>181 relays each</td>
+          <td>Opus 5: $0.0559–$337.50/M · Sonnet 5: $0.0224–$75/M</td>
+          <td>Reliable fallback when Opus 5.5 fast mode spikes errors</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Haiku 5.5</strong> (<code>claude-haiku-5-5</code>)</td>
+          <td>$0.10 / $0.50 (≤100K)</td>
+          <td>73 stable relays</td>
+          <td>$0.0075–$337.50/M</td>
+          <td>Best for high-frequency subagents; verify live listing before routing</td>
+        </tr>
+        <tr>
+          <td><strong>Managed Cloud / Subscription</strong></td>
+          <td>Alibaba Model Studio / Tencent Lighthouse / Flat Plan</td>
+          <td>Zero relay runaway risk</td>
+          <td>1-Hour Prompt Cache TTL on native Claude Code main sessions</td>
+          <td>Enterprise SLA + zero-upload dual-route failover via /tools/config-generator</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. 4 Quotable Steps to Prevent Cache-Miss Bill Spikes</h2>
+    <ol>
+      <li><strong>Upgrade to Claude Code v2.1.345 immediately so background subagents auto-background shell commands after 3 minutes across all providers.</strong> This prevents long test or build runs from busting the 5-minute API prompt cache TTL window.</li>
+      <li><strong>Press <code>p</code> inside <code>/workflows</code> to resume interrupted runs instead of restarting from scratch after a 502 or 429 error.</strong> Completed agents are skipped, stopping duplicate token burn during Anthropic or OpenAI wobbles.</li>
+      <li><strong>Check jvlangai.com/alive before funding any third-party Claude API relay and cap test top-ups at $2–$5.</strong> As of Dec 11, 415 of 775 monitored relays are offline (413 down ≥3 consecutive days; 2 newly down this week).</li>
+      <li><strong>Pair a compliant cloud endpoint or native 1-hour TTL subscription with a verified green-light relay via zero-upload dual routing.</strong></li>
+    </ol>
+
+    <h2>3. Five Exclusive Findings From Our Dec 11 Live Probe</h2>
+    <div class="card">
+      <ul>
+        <li>Only <strong>360 of 775</strong> monitored relays are online today (<strong>46.5%</strong>), with <strong>413</strong> flagged offline ≥3 consecutive days and <strong>2</strong> newly offline this week (<code>api.996444.cn</code>, <code>linkapi.ai</code>).</li>
+        <li><strong>347</strong> live relays serve Claude models; top quote-volume green relays include KFC V50 API (7,355 quotes), api.ai-gaochao.cn (3,998), Apilio (3,008), and comfly (2,962).</li>
+        <li>Cleaned <code>claude-opus-5-5</code> quotes span <strong>$0.0448 to $337.50/M</strong> across 161 relays—blindly picking an unverified default group can cost 80x official pricing.</li>
+        <li><code>claude-haiku-5-5</code> is stocked by only <strong>73</strong> stable relays (less than half of Opus 5's 181), causing silent 404/fallback errors in multi-agent setups.</li>
+        <li>Native Claude subscriptions unlock a <strong>1-hour</strong> main-session prompt cache TTL versus the <strong>5-minute</strong> API key default—critical for interactive coding sessions.</li>
+      </ul>
+    </div>
+
+    <h2>4. Five Buyer FAQs</h2>
+    <div class="card">
+      <p><strong>Q1: Why does Claude Code v2.1.345 move shell commands to the background at 3 minutes?</strong><br>A: To keep requests inside Anthropic's 5-minute API prompt cache TTL so cache read discounts (5%–10% of base input) stay active.</p>
+      <p><strong>Q2: Did AWS Bedrock or Vertex AI go down during Anthropic's Dec 7 outage?</strong><br>A: Cloud-hosted enterprise endpoints remained operational while direct API and Claude Code pipelines saw elevated errors, proving the value of dual routing.</p>
+      <p><strong>Q3: How do I verify whether a relay preserves Claude prompt caching?</strong><br>A: Run a 2-turn test and inspect <code>cache_read_input_tokens</code> in usage metadata; avoid round-robin default groups that rotate upstream accounts.</p>
+      <p><strong>Q4: Why are 415 of 775 relays offline in the Dec 11 probe?</strong><br>A: Upstream key bans, margin compression, and abandoned reseller domains cause constant churn—always verify daily uptime before recharging.</p>
+      <p><strong>Q5: Where can I generate a zero-upload dual-route config for Claude Code?</strong><br>A: Use the browser-only exporter at <code>jvlangai.com/tools/config-generator</code> (no API keys ever leave your browser).</p>
+    </div>
+
+    <div class="cta">
+      <h2 style="margin-top:0;border:none;padding:0;color:#fff;">Verify Live Green-Light Status Before Topping Up Any Claude Relay</h2>
+      <a class="btn" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_en&utm_campaign=claude-code-345-cache-outage-2026">Check 360/775 Live Relays →</a>
+      <a class="btn-sec" href="https://jvlangai.com/models/claude-opus-5-5?utm_source=github_pages&utm_campaign=claude-code-345-cache-outage-2026">Claude Opus 5.5 Live Prices (161 Relays)</a>
+      <a class="btn-sec" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages&utm_campaign=claude-code-345-cache-outage-2026">Zero-Upload Failover Config Generator</a>
+      <a class="btn-sec" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_campaign=claude-code-345-cache-outage-2026">1-Hr Cache Native Plans (/gpt-recharge)</a>
+    </div>
+  </div>
+</body>
+</html>

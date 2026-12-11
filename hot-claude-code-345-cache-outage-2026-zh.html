@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Code v2.1.345 紧急改版保缓存 + OpenAI Codex 12/10 故障时间线实测：347 家 Claude 中转站绿灯与高缓分组避坑</title>
+  <meta name="description" content="2026-12-10 Claude Code 发布 v2.1.345（3分钟自动切后台防5分钟缓存过期+/workflows按p断点续跑），叠加 OpenAI Codex 12/10 波动与 Anthropic 12月连续故障。巨浪 AI 12月11日实测全网775家中转站仅360家在线（Claude 347家），415家失联，附Opus 5.5/Sonnet 5.5实测价差与双路由防断连方案。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://jvlangai.com/guides/claude-code-2-1-345-cache-ttl-openai-codex-dec10-outage-relay-audit">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude Code v2.1.345 保缓存改版 + OpenAI Codex 12/10 故障实测：347 家 Claude 中转站绿灯避坑">
+  <meta property="og:description" content="全网 775 家中转站实测仅 360 家在线（Claude 347 家），415 家失联。附 Claude Opus 5.5 / Sonnet 5.5 实测底价与 5-Min vs 1-Hr Prompt Cache TTL 省钱指南。">
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-claude-code-345-cache-outage-2026-1200x630.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "Claude Code v2.1.345 紧急改版保缓存 + OpenAI Codex 12/10 故障时间线实测：347 家 Claude 中转站绿灯与高缓分组避坑",
+        "datePublished": "2026-12-11T20:20:00+08:00",
+        "dateModified": "2026-12-11T20:20:00+08:00",
+        "author": {"@type": "Organization", "name": "巨浪 AI 自动化探测实验室", "url": "https://jvlangai.com"},
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-claude-code-345-cache-outage-2026-1200x630.svg",
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "@type": "Dataset",
+        "name": "2026-12-11 Claude Code v2.1.345 兼容中转站存活与报价探测库",
+        "description": "巨浪 AI 2026-12-11 自动化探测 775 家大模型 API 中转站（360 家在线、415 家不可用，含 347 家 Claude 稳定站）及 Opus 5.5 / Sonnet 5.5 / Haiku 5.5 实时清洗报价。",
+        "url": "https://jvlangai.com/alive",
+        "creator": {"@type": "Organization", "name": "巨浪 AI"}
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Claude Code v2.1.345 为什么要把超过 3 分钟的命令自动切到后台？", "acceptedAnswer": {"@type": "Answer", "text": "因为通过 API Key 或 Subagent 调用 Claude 时，Anthropic 默认 Prompt Cache TTL 只有 5 分钟。长耗时命令卡住超过 5 分钟会导致缓存失效，下轮输入单价从缓存读 5%~10% 暴涨 10~20 倍。"}},
+          {"@type": "Question", "name": "为什么中转站跑 Claude Code 经常缓存失效或 502 中断？", "acceptedAnswer": {"@type": "Answer", "text": "巨浪 AI 2026-12-11 实测全网 775 家中转站有 415 家已失联（存活率仅 46.5%），且大量低价默认分组采用轮询上游或未透传缓存头，导致 Prompt Cache 命中归零。建议优先核验带高缓标识的稳定绿灯站或用阿里云百炼白轨兜底。"}},
+          {"@type": "Question", "name": "官方订阅成品号（/gpt-recharge）和 API 中转站在缓存时长上有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "Claude Code 主交互会话在原生官方订阅下默认享 1 小时 Prompt Cache TTL，而第三方 API Key 与 Subagent 默认仅 5 分钟 TTL。高频写代码且常思考停顿的个人开发者，固定月费订阅号往往更稳更省。"}},
+          {"@type": "Question", "name": "2026 年 12 月 Anthropic 和 OpenAI 连续波动，开发者怎么防中断？", "acceptedAnswer": {"@type": "Answer", "text": "用巨浪 AI 零上传配置导出器（jvlangai.com/tools/config-generator）预配主备双路由：主力走阿里云百炼 Coding Plan 或 3 天以上连续绿灯站，备线挂腾讯云海外轻量自建 LiteLLM 网关，配合 v2.1.345 的 /workflows 按 p 断点续跑即可零重烧。"}},
+          {"@type": "Question", "name": "Claude Opus 5.5 和 Sonnet 5.5 目前在中转站的真实价格区间是多少？", "acceptedAnswer": {"@type": "Answer", "text": "截至 2026-12-11，巨浪 AI 实测 claude-opus-5-5 有 161 家稳定站（输入 $0.0448~$337.50/M），claude-sonnet-5-5 有 149 家稳定站（输入 $0.0299~$337.50/M），价差高达数千倍，充值前务必在 jvlangai.com/alive 核验绿灯并严控 10~30 元小额试充。"}}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#0b1220; --card:#111a2e; --text:#e5edf7; --muted:#94a3b8; --accent:#38bdf8; --green:#22c55e; --warn:#f59e0b; --border:#1e293b; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.72; }
+    .wrap { max-width:980px; margin:0 auto; padding:28px 20px 64px; }
+    .langbar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:18px; font-size:14px; }
+    .langbar a { color:#7dd3fc; text-decoration:none; padding:5px 12px; border:1px solid var(--border); border-radius:999px; background:#0f172a; }
+    .langbar a.active { background:#0284c7; color:#fff; border-color:#38bdf8; }
+    h1 { font-size:28px; line-height:1.35; margin:8px 0 14px; color:#fff; }
+    h2 { font-size:20px; margin:28px 0 12px; color:#7dd3fc; border-left:4px solid var(--accent); padding-left:10px; }
+    .lead { background:linear-gradient(135deg,#0f2942,#111827); border:1px solid #38bdf8; border-radius:12px; padding:16px 18px; font-size:17px; font-weight:600; color:#f8fafc; margin:16px 0; }
+    .hero-img { width:100%; border-radius:12px; border:1px solid var(--border); margin:12px 0 20px; }
+    table { width:100%; border-collapse:collapse; margin:14px 0 20px; font-size:14px; background:var(--card); border-radius:10px; overflow:hidden; }
+    th, td { padding:11px 12px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; }
+    th { background:#0f243d; color:#7dd3fc; font-weight:700; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin:12px 0; }
+    .cta { background:linear-gradient(135deg,#0c4a6e,#14532d); border:1px solid #22c55e; border-radius:14px; padding:20px; margin-top:26px; }
+    .btn { display:inline-block; background:#22c55e; color:#052e16; font-weight:800; padding:11px 20px; border-radius:10px; text-decoration:none; margin:6px 8px 6px 0; }
+    .btn-sec { display:inline-block; background:#0f172a; color:#7dd3fc; border:1px solid #38bdf8; font-weight:600; padding:9px 15px; border-radius:10px; text-decoration:none; margin:6px 8px 6px 0; font-size:14px; }
+    ul, ol { padding-left:20px; }
+    li { margin-bottom:8px; }
+    .meta { color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="langbar">
+      <a class="active" href="hot-claude-code-345-cache-outage-2026-zh.html">简体中文版</a>
+      <a href="hot-claude-code-345-cache-outage-2026-en.html">Global English</a>
+      <a href="hot-claude-code-345-cache-outage-2026-eea.html">EEA Europe (EN/DE/FR · GDPR &amp; VAT)</a>
+      <a href="index.html">← 返回巨浪 AI 开源监测总枢纽</a>
+    </div>
+    <div class="meta">发布时间：2026-12-11 20:20 CST · 数据批次：巨浪 AI 2026-12-11 实时探测（775 站监测 / 360 站在绿灯）</div>
+    <h1>Claude Code v2.1.345 紧急改版保缓存 + OpenAI Codex 12/10 故障时间线实测：347 家 Claude 中转站绿灯与高缓分组避坑</h1>
+
+    <div class="lead">
+      Claude Code 2.1.345 切后台保 5 分钟缓存，叠加 Codex 12/10 波动；实测 775 家站仅 360 在线，充前须查 jvlangai.com 绿灯。
+    </div>
+
+    <img class="hero-img" src="assets/discover-claude-code-345-cache-outage-2026-1200x630.svg" width="1200" height="630" alt="Claude Code v2.1.345 保缓存改版与 347 家 Claude 中转站实时探测对比图">
+
+    <h2>一、事件时间线与 2026-12-11 本站实时探测对比表</h2>
+    <p>12 月 7 日 Anthropic 爆发全线故障（仅 AWS/GCP/Foundry 企业托管存活），随后 Opus 5.5 Fast / Fable 5.2 持续高错误；12 月 10 日 OpenAI Codex Web 与 Agents API 出现波动，同日 Anthropic 推出 <strong>Claude Code v2.1.345</strong>（3 分钟自动切后台保 Prompt Cache、<code>/workflows</code> 按 <code>p</code> 断点续跑不重烧）。以下为巨浪 AI 2026-12-11 经远程 MCP 清洗的真实对比：</p>
+    <table>
+      <thead>
+        <tr>
+          <th>模型 / 稳定接入方案</th>
+          <th>官方挂牌价（每百万 Token / 缓存读）</th>
+          <th>本站 12-11 实测稳定在线站数</th>
+          <th>实时清洗输入区间与低价样本</th>
+          <th>缓存 TTL 与防断连避坑提示</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Claude Opus 5.5</strong><br><code>claude-opus-5-5</code></td>
+          <td>$4.00 / $20.00<br>缓存读 $0.20（仅 5%）</td>
+          <td>161 家稳定站</td>
+          <td>$0.0448~$337.50/M<br>TokenDos $0.0448 · SynthAPI cc_svip $0.0504 · 毛利api 高缓 $0.09</td>
+          <td>API 缓存默认 5 分钟 TTL，不透传缓存的中转默认组实付可暴涨 10~20 倍</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Sonnet 5.5</strong><br><code>claude-sonnet-5-5</code></td>
+          <td>$2.00 / $10.00<br>缓存读 $0.10~$0.20</td>
+          <td>149 家稳定站</td>
+          <td>$0.0299~$337.50/M<br>TokenDos $0.0299 · 毛利api 高缓 $0.045 · API-Paths 高缓 $0.12</td>
+          <td>优先挑选明确标注「高缓 / Claude 专属」且连续 3 天绿灯分组</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Opus 5 / Sonnet 5</strong></td>
+          <td>Opus 5: $5/$25 ($0.50)<br>Sonnet 5: $2/$10</td>
+          <td>各 181 家稳定站</td>
+          <td>Opus 5: $0.0559~$337.50/M<br>Sonnet 5: $0.0224~$75.00/M</td>
+          <td>主线报错时可降级至 Sonnet 5 兜底，务必查验 3 日连续在线记录</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Haiku 5.5</strong><br><code>claude-haiku-5-5</code></td>
+          <td>$0.10 / $0.50（≤100K）</td>
+          <td>73 家稳定站</td>
+          <td>$0.0075~$337.50/M<br>高并发 Subagent 轻任务主力</td>
+          <td>子代理高频调用最易触发 5 分钟缓存失效，升级 v2.1.345 收益最大</td>
+        </tr>
+        <tr>
+          <td><strong>合规白轨 + 原生 1h 订阅兜底</strong></td>
+          <td>阿里云百炼 ¥39~¥499/月<br>腾讯云轻量 ¥20~40/月<br>号店固定月费</td>
+          <td>零失联跑路风险<br>（对比中转 415/775 失联）</td>
+          <td>全天候企业专票白轨 + 巨浪优选 Sidrune AI 稳定通道</td>
+          <td>原生订阅主会话享 1 小时 Prompt Cache TTL，告别 5 分钟超时重烧</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>二、防缓存失效与防 502 断连 4 步实操</h2>
+    <ol>
+      <li><strong>第一步：立即将 Claude Code 升级至 v2.1.345 并开启后台保活，堵住 5 分钟 Prompt Cache 过期漏洞。</strong>新版本在全渠道将超过 3 分钟的 Subagent Shell 命令自动转后台，避免测试/构建阻塞导致上下文缓存失效、输入单价飙升 10~20 倍。</li>
+      <li><strong>第二步：遇到上游 502/429 或官方波动时，直接在 <code>/workflows</code> 按 <code>p</code> 断点续跑，绝不整条任务重启。</strong>v2.1.345 会跳过已完成的子代理节点，避免中转站偶发抖动导致整轮百万 Token 重烧。</li>
+      <li><strong>第三步：接入任何第三方中转站前，先在 jvlangai.com/alive 核验 347 家 Claude 稳定站绿灯，并强制验证高缓分组。</strong>单次预充严控 10~30 元，用零上传配置器（<code>/tools/config-generator</code>）配好「白轨主线 + 绿灯备线」双路由。</li>
+      <li><strong>第四步：重度个人编码直接选原生 1 小时缓存 TTL 成品号，团队白班走阿里云百炼与腾讯云海外轻量白轨。</strong>每日有站点失联或暗改倍率，充值前务必回站核对今日在线状态。</li>
+    </ol>
+
+    <h2>三、巨浪 AI 探测库 5 个独占真实细节（2026-12-11）</h2>
+    <div class="card">
+      <ul>
+        <li><strong>全网存活率跌破五成（46.5%）</strong>：今日自动化探针覆盖 775 家中转站，仅 360 家在线绿灯、415 家不可用（含 413 家连续 ≥3 天失联预警，本周新增失联 2 家：清风阁API <code>api.996444.cn</code>、LinkAPI <code>linkapi.ai</code>）。</li>
+        <li><strong>Claude 稳定供给集中度高</strong>：360 家活站中有 347 家提供 Claude 系列，头部稳定供给如 KFC V50 API（7,355 条报价）、数标标API（3,998 条）、Apilio（3,008 条）、comfly（2,962 条）均连续 3 天绿灯。</li>
+        <li><strong>Opus 5.5 / Sonnet 5.5 价差超数千倍</strong>：经远程 MCP 清洗 0 元按次与异常项后，<code>claude-opus-5-5</code>（161 站）输入仍横跨 $0.0448~$337.50/M，<code>claude-sonnet-5-5</code>（149 站）横跨 $0.0299~$337.50/M。</li>
+        <li><strong>高缓分组与普通组真实差价明显</strong>：例如毛利api「Claude 高缓kiro」分组（Sonnet 5.5 $0.045/$0.225、Opus 5.5 $0.09/$0.45）与 API-Paths「Claude-kiro-高缓」（$0.12/$0.60）主打缓存透传，明显区别于普通盲路由默认组。</li>
+        <li><strong>Haiku 5.5 铺货不足一半</strong>：仅 73 家稳定站上架 <code>claude-haiku-5-5</code>（$0.0075~$337.50/M），远低于 Opus 5（181 家），Subagent 路由到 Haiku 前须核实目标站是否真实在线。</li>
+      </ul>
+    </div>
+
+    <h2>四、真买家高频 5 问（FAQ）</h2>
+    <div class="card">
+      <p><strong>Q1：Claude Code v2.1.345 为什么要把超过 3 分钟的命令自动切后台？</strong><br>A：API Key 与 Subagent 默认 Prompt Cache TTL 仅 5 分钟，长命令超过 5 分钟会使缓存失效，下轮输入费用从 5%~10% 暴涨 10~20 倍。</p>
+      <p><strong>Q2：为什么中转站跑 Claude Code 经常缓存命中率为 0？</strong><br>A：多数低价默认组采用多上游随机轮询或未透传缓存头，导致无法命中同一上游缓存节点。选站应认准连续 3 天绿灯且支持高缓透传的分组。</p>
+      <p><strong>Q3：官方订阅成品号（/gpt-recharge）和 API 中转站怎么选？</strong><br>A：官方订阅主会话默认享 1 小时 Prompt Cache TTL 且固定月费封顶；API 中转站适合自动化批处理与多模型切换，两者搭配最稳。</p>
+      <p><strong>Q4：Anthropic 和 OpenAI 12 月连续波动，如何实现零中断？</strong><br>A：通过巨浪 AI 双路由配置器导出「阿里云百炼 / 腾讯云轻量自建网关 + 绿灯中转备线」，结合 v2.1.345 断点续跑即可秒级切换。</p>
+      <p><strong>Q5：现在在中转站充值 Claude API 最容易踩什么坑？</strong><br>A：最大坑是大额囤余额遇到跑路站（全网 415/775 家已失联）或选错高倍率分组。充值前先查 <code>jvlangai.com/alive</code>，单次只充 10~30 元。</p>
+    </div>
+
+    <div class="cta">
+      <h2 style="margin-top:0;border:none;padding:0;color:#fff;">充值与切换前，先核验今日 360 家实时绿灯与双轨兜底</h2>
+      <p style="margin:8px 0 14px;color:#d1fae5;">因每日均有中转站失联或暗改倍率，建议充值前在巨浪 AI 实时核验最新绿灯与真实折算价：</p>
+      <a class="btn" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=claude-code-345-cache-outage-2026">查 775 家实时存活绿灯榜 →</a>
+      <a class="btn-sec" href="https://jvlangai.com/models/claude-opus-5-5?utm_source=github_pages&utm_campaign=claude-code-345-cache-outage-2026">Claude Opus 5.5 (161 站) 实测比价</a>
+      <a class="btn-sec" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages&utm_campaign=claude-code-345-cache-outage-2026">零上传双路由配置导出器</a>
+      <a class="btn-sec" href="https://jvlangai.com/go/aliyun-coding-plan?utm_source=github_pages&utm_campaign=claude-code-345-cache-outage-2026">阿里云百炼官方 Coding Plan</a>
+      <a class="btn-sec" href="https://jvlangai.com/go/tencent-lighthouse?utm_source=github_pages&utm_campaign=claude-code-345-cache-outage-2026">腾讯云轻量自建网关</a>
+      <a class="btn-sec" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_campaign=claude-code-345-cache-outage-2026">1h 缓存原生订阅成品号 /gpt-recharge</a>
+    </div>
+  </div>
+</body>
+</html>

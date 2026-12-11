@@ -5,6 +5,8 @@
 [![Warning](https://img.shields.io/badge/3%2B%20Days%20Down-413%20Providers-red?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![License](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey?style=flat-square)](https://jvlangai.com/?utm_campaign=g1030-20)
 
+> **🚨 [2026-12-11 20:20 突发实测：Claude Code v2.1.345 紧急改版保 5 分钟缓存 + OpenAI Codex 12/10 故障时间线实测（347 家 Claude 稳定站避坑）](https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-345-cache-outage-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-345-cache-outage-2026-en.html)** | **[🇪🇺 EEA Europe (DE/FR/EN · GDPR & 19%–23% VAT)](https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-345-cache-outage-2026-eea.html)**
+>
 > **🔥 [2026-12-11 19:50 突发实测：DeepSeek V4 峰谷 2× 计价 vs MiniMax M4（1M $0.80）与 Gemini 3.8 Flash 年底涨价 30 天避坑](https://2eu55.github.io/ai-api-relay-monitor/hot-deepseek-peak-minimax-m4-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-deepseek-peak-minimax-m4-2026-en.html)** | **[🇪🇺 EEA Europe (EN/DE/FR · 11:00 CET 5 折 & GDPR)](https://2eu55.github.io/ai-api-relay-monitor/hot-deepseek-peak-minimax-m4-2026-eea.html)**
 >
 > **🔥 [2026-12-11 19:20 突发实测：Cursor 更名 Grok Build 取消 $20 Pro vs 阿里云百炼双十二 & 360 家在线中转站避坑](https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-en.html)** | **[🇪🇺 EEA Europe (EN/DE/FR · EUR & GDPR)](https://2eu55.github.io/ai-api-relay-monitor/hot-cursor-grok-build-2026-eea.html)**
