@@ -15,6 +15,8 @@
 [![Warning](https://img.shields.io/badge/3%2B%20Days%20Down-413%20Providers-red?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![License](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey?style=flat-square)](https://jvlangai.com/?utm_campaign=g1030-20)
 
+> **🚨 [2026-12-11 22:50 突发实测：GitHub Copilot 12月14日批量停服 6 模型（Kimi K3 断供 / Fable 5.2 企业不自动开）+ AI Credits 按量限流倒计时 3 天：360 家绿灯站 BYOK 省 45%~60%](https://2eu55.github.io/ai-api-relay-monitor/hot-copilot-dec14-6models-sunset-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-copilot-dec14-6models-sunset-2026-en.html)** | **[🇪🇺 EEA Europe (DE/FR/EN · 19%–25% VAT & DSGVO)](https://2eu55.github.io/ai-api-relay-monitor/hot-copilot-dec14-6models-sunset-2026-eea.html)**
+>
 > **🚨 [2026-12-11 22:18 突发实测：OpenAI 提前冻结自助微调（12月15日关停 + 1月14日 GPT-4o/4.1 停服）倒计时 4 天：Prompt Caching 省 75%~88% + 360 家绿灯站避坑](https://2eu55.github.io/ai-api-relay-monitor/hot-openai-dec15-finetuning-freeze-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-openai-dec15-finetuning-freeze-2026-en.html)** | **[🇪🇺 EEA Europe (DE/FR/EN · +10% EU Residency & 19%–25% VAT)](https://2eu55.github.io/ai-api-relay-monitor/hot-openai-dec15-finetuning-freeze-2026-eea.html)**
 >
 > **🚨 [2026-12-11 21:48 突发实测：Google AI Ultra ($249.99/月) 30 天开放 OpenCode/Amp 等 7 款 Agent 试点却踢出 Workspace 且严打反代封号（360 家绿灯站省 74%~90%）](https://2eu55.github.io/ai-api-relay-monitor/hot-google-ultra-7agents-pilot-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-google-ultra-7agents-pilot-2026-en.html)** | **[🇪🇺 EEA Europe (DE/FR/EN · €275–€292 VAT & DSGVO)](https://2eu55.github.io/ai-api-relay-monitor/hot-google-ultra-7agents-pilot-2026-eea.html)**
