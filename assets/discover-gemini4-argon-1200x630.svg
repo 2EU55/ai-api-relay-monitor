@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="60%" stop-color="#111d38"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="url(#bar)"/>
+
+  <rect x="52" y="38" width="330" height="38" rx="19" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="217" y="64" text-anchor="middle" fill="#38bdf8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="19" font-weight="700">JVLANG AI · 2026-12-11 LIVE AUDIT</text>
+  <text x="1148" y="64" text-anchor="end" fill="#94a3b8" font-family="Microsoft YaHei, sans-serif" font-size="19">jvlangai.com/best/gemini-api</text>
+
+  <text x="52" y="138" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="44" font-weight="900">Gemini 4 Argon 12/15 退场 · Flash 元旦翻倍涨价</text>
+  <text x="52" y="188" fill="#fb7185" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="700">实测 775 家中转站仅 46.5% 在线 · 216 家稳定 Gemini 站同站价差 6.65 倍</text>
+
+  <!-- 4 Metric Boxes -->
+  <rect x="52" y="228" width="256" height="142" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="74" y="266" fill="#94a3b8" font-family="Microsoft YaHei, sans-serif" font-size="18">Gemini 稳定站供给</text>
+  <text x="74" y="324" fill="#38bdf8" font-family="Microsoft YaHei, sans-serif" font-size="46" font-weight="900">216 家</text>
+  <text x="74" y="354" fill="#cbd5e1" font-family="Microsoft YaHei, sans-serif" font-size="16">15,264 条实时有效报价</text>
+
+  <rect x="330" y="228" width="256" height="142" rx="16" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="352" y="266" fill="#94a3b8" font-family="Microsoft YaHei, sans-serif" font-size="18">同站分组暗差</text>
+  <text x="352" y="324" fill="#fbbf24" font-family="Microsoft YaHei, sans-serif" font-size="46" font-weight="900">6.65x</text>
+  <text x="352" y="354" fill="#cbd5e1" font-family="Microsoft YaHei, sans-serif" font-size="16">4Z API $0.316 vs $2.103</text>
+
+  <rect x="608" y="228" width="256" height="142" rx="16" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+  <text x="630" y="266" fill="#94a3b8" font-family="Microsoft YaHei, sans-serif" font-size="18">Gemini 3.1 Pro 覆盖</text>
+  <text x="630" y="324" fill="#34d399" font-family="Microsoft YaHei, sans-serif" font-size="46" font-weight="900">173 家</text>
+  <text x="630" y="354" fill="#cbd5e1" font-family="Microsoft YaHei, sans-serif" font-size="16">683 条报价 / 235 分组</text>
+
+  <rect x="886" y="228" width="262" height="142" rx="16" fill="#2b0d14" stroke="#f43f5e" stroke-width="1.5"/>
+  <text x="908" y="266" fill="#fda4af" font-family="Microsoft YaHei, sans-serif" font-size="18">全网失联跑路预警</text>
+  <text x="908" y="324" fill="#fb7185" font-family="Microsoft YaHei, sans-serif" font-size="46" font-weight="900">413 家</text>
+  <text x="908" y="354" fill="#fda4af" font-family="Microsoft YaHei, sans-serif" font-size="16">仅 360/775 在线（46.5%）</text>
+
+  <!-- Bottom Highlight -->
+  <rect x="52" y="404" width="1096" height="176" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="80" y="448" fill="#ffffff" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700">关键节点：12/15 gemini-4-argon 自动路由至翻倍价 Carbon（$4/$20） · 12/31 Flash 优惠到期翻倍至 $1.5/$7.5</text>
+  <text x="80" y="490" fill="#cbd5e1" font-family="Microsoft YaHei, sans-serif" font-size="20">避坑实测：128api 长上下文跳至 $10/$180（3.75x） · 147 AI 标价异常 $337.5/$1,350 · 充值前必查今日绿灯</text>
+  <rect x="80" y="514" width="460" height="44" rx="10" fill="#0284c7"/>
+  <text x="310" y="543" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="700">立即查实时比价：jvlangai.com/best/gemini-api</text>
+  <text x="1120" y="543" text-anchor="end" fill="#34d399" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="700">防跑路榜：/alive · 官方号店：/gpt-recharge</text>
+</svg>
