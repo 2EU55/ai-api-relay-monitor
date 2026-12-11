@@ -1,3 +1,5 @@
+- **[2026-12-11 · Site #21 + Homebrew/Scoop]** [`responses-api-relay-fixer-kit`](https://2eu55.github.io/responses-api-relay-fixer-kit/) — Vercel AI SDK / LangGraph / PydanticAI `/v1/responses` 400/404 Fallback Patcher, Claude Thinking Signature Curl Audit, Immersive Translate/Raycast/Obsidian/Bob Rules & EEA PT/EE/LV/LT/DE/FR VAT ([GitHub](https://github.com/2EU55/responses-api-relay-fixer-kit) · [Homebrew Tap](https://github.com/2EU55/homebrew-tap) · [Scoop Bucket](https://github.com/2EU55/scoop-bucket))
+
 # AI API 中转站存活榜、防跑路预警与公开报价对比（2026-12-11 实时监测）
 
 [![Daily Monitor](https://img.shields.io/badge/Daily%20Monitor-775%20Providers-blue?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
