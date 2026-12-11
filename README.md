@@ -20,6 +20,8 @@
 [![Warning](https://img.shields.io/badge/3%2B%20Days%20Down-413%20Providers-red?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![License](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey?style=flat-square)](https://jvlangai.com/?utm_campaign=g1030-20)
 
+> **🔥 [2026-12-11 23:46 高买单实测：WildCard 野卡停服与 $20 无限额终结后怎么买？Claude Pro / ChatGPT Plus / API 5 条替代路径实测（775 站仅 360 在线 · 成品号 ¥46 起 / Codex ¥28 起）](https://2eu55.github.io/ai-api-relay-monitor/hot-wildcard-vcc-alternatives-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-wildcard-vcc-alternatives-2026-en.html)** | **[🇪🇺 EEA Europe (DE/FR/EN · 19% MwSt / 20% TVA & DSGVO/RGPD)](https://2eu55.github.io/ai-api-relay-monitor/hot-wildcard-vcc-alternatives-2026-eea.html)**
+>
 > **🚨 [2026-12-11 23:18 突发实测：Claude Code auto-mode 429 限流与 Agent「上下文膨胀税」实测：360 家在线站 Prompt Caching 缺标率达 12.9%，5 步省 65%](https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-en.html)** | **[🇪🇺 EEA Europe (DE/FR/EN · 19%–20% MwSt/TVA & DSGVO/RGPD)](https://2eu55.github.io/ai-api-relay-monitor/hot-claude-code-context-tax-2026-eea.html)**
 >
 > **🚨 [2026-12-11 22:50 突发实测：GitHub Copilot 12月14日批量停服 6 模型（Kimi K3 断供 / Fable 5.2 企业不自动开）+ AI Credits 按量限流倒计时 3 天：360 家绿灯站 BYOK 省 45%~60%](https://2eu55.github.io/ai-api-relay-monitor/hot-copilot-dec14-6models-sunset-2026-zh.html)** | **[Global EN](https://2eu55.github.io/ai-api-relay-monitor/hot-copilot-dec14-6models-sunset-2026-en.html)** | **[🇪🇺 EEA Europe (DE/FR/EN · 19%–25% VAT & DSGVO)](https://2eu55.github.io/ai-api-relay-monitor/hot-copilot-dec14-6models-sunset-2026-eea.html)**

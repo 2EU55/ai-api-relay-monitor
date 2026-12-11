@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#16233b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="44" y="36" width="1112" height="558" rx="22" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <rect x="76" y="68" width="318" height="36" rx="18" fill="#1e293b"/>
+  <text x="96" y="92" fill="#38bdf8" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">巨浪 AI 2026-12-11 实测快报 · 775 站探针</text>
+  <text x="76" y="160" fill="#f8fafc" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="42" font-weight="800">WildCard 野卡停服 &amp; $20 无限额终结</text>
+  <text x="76" y="210" fill="#94a3b8" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600">Claude Pro / ChatGPT Plus / API 充值 5 条替代路径避坑对比</text>
+  <rect x="76" y="246" width="324" height="170" rx="16" fill="#172554" stroke="#38bdf8" stroke-width="2"/>
+  <text x="100" y="284" fill="#93c5fd" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700">全网中转站存活实测</text>
+  <text x="100" y="346" fill="#f8fafc" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="52" font-weight="800">360 / 775</text>
+  <text x="100" y="388" fill="#f87171" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700">失联率 53.5% · 充前必查绿灯</text>
+  <rect x="438" y="246" width="324" height="170" rx="16" fill="#052e16" stroke="#22c55e" stroke-width="2"/>
+  <text x="462" y="284" fill="#86efac" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700">免外币卡直充 / 成品号</text>
+  <text x="462" y="346" fill="#f8fafc" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="52" font-weight="800">¥46 起</text>
+  <text x="462" y="388" fill="#4ade80" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700">40 款现货 · Plus ¥163 · Claude ¥295</text>
+  <rect x="800" y="246" width="324" height="170" rx="16" fill="#2e1065" stroke="#a78bfa" stroke-width="2"/>
+  <text x="824" y="284" fill="#c4b5fd" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700">Codex 永久额度 &amp; 云白轨</text>
+  <text x="824" y="346" fill="#f8fafc" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="52" font-weight="800">¥28 起</text>
+  <text x="824" y="388" fill="#ddd6fe" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700">500 美金 ¥88 永久 · 云白轨可开票</text>
+  <rect x="76" y="452" width="1048" height="104" rx="16" fill="#1e293b"/>
+  <rect x="76" y="452" width="10" height="104" rx="5" fill="url(#accent)"/>
+  <text x="108" y="495" fill="#f8fafc" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700">核验今日 360 家绿灯 + 40 款免卡现货直购：jvlangai.com/gpt-recharge</text>
+  <text x="108" y="534" fill="#94a3b8" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="19">防跑路榜 jvlangai.com/alive · 10秒配置 jvlangai.com/tools/config-generator · 微信售后：2EU5</text>
+</svg>
