@@ -1,0 +1,46 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "_comment": "Sanitized multi-relay OpenCode template by jvlangai.com (2026-12-11). Replace placeholder API keys with your own environment variables. Verify daily relay uptime at https://jvlangai.com/alive before recharging.",
+  "provider": {
+    "aliyun-bailian-primary": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Aliyun Bailian (Official 6% VAT Invoice Track)",
+      "options": {
+        "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "apiKey": "{env:DASHSCOPE_API_KEY}"
+      },
+      "models": {
+        "qwen3-8-max": {
+          "name": "Qwen 3.8 Max"
+        },
+        "deepseek-v4-pro": {
+          "name": "DeepSeek V4 Pro"
+        }
+      }
+    },
+    "sidrune-green-relay": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Sidrune AI (Verified Green-Light Relay Backup)",
+      "options": {
+        "baseURL": "https://YOUR_VERIFIED_RELAY_DOMAIN/v1",
+        "apiKey": "{env:RELAY_PRIMARY_API_KEY}"
+      },
+      "models": {
+        "claude-sonnet-5-5": {
+          "name": "Claude Sonnet 5.5"
+        },
+        "claude-opus-5-5": {
+          "name": "Claude Opus 5.5"
+        },
+        "gpt-6-1-sol": {
+          "name": "GPT-6.1 Sol"
+        },
+        "gemini-3-8-flash": {
+          "name": "Gemini 3.8 Flash"
+        }
+      }
+    }
+  },
+  "model": "sidrune-green-relay/claude-sonnet-5-5",
+  "small_model": "aliyun-bailian-primary/qwen3-8-max"
+}
