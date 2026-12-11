@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero-Install Remote MCP Server for Live LLM API Pricing & Relay Uptime (776 Endpoints · 2026-12-12)</title>
+<meta name="description" content="Connect Cursor, Claude Code, or Windsurf to https://jvlangai.com/mcp via Streamable HTTP to query live uptime across 776 LLM relays (356 online, 45.9%) and 18 flagship model prices.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/global-mcp-llm-pricing-uptime-benchmark.html">
+<meta property="og:title" content="Zero-Install Remote MCP Server for Live LLM API Pricing & Relay Uptime (776 Endpoints · 2026-12-12)">
+<meta property="og:description" content="Connect Cursor, Claude Code, or Windsurf to https://jvlangai.com/mcp via Streamable HTTP to query live uptime across 776 LLM relays (356 online, 45.9%) and 18 flagship model prices.">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-wave48-eea-tco-2026-12-12.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Zero-Install Remote MCP Server for Live LLM API Pricing & Relay Uptime (776 Endpoints · 2026-12-12)","description":"Connect Cursor, Claude Code, or Windsurf to https://jvlangai.com/mcp via Streamable HTTP to query live uptime across 776 LLM relays (356 online, 45.9%) and 18 flagship model prices.","license":"https://creativecommons.org/licenses/by/4.0/","dateModified":"2026-12-12","creator":{"@type":"Organization","name":"JvlangAI","url":"https://jvlangai.com"},"image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-wave48-eea-tco-2026-12-12.svg","width":1200,"height":630}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does jvlangai.com/mcp require an API key or login?","acceptedAnswer":{"@type":"Answer","text":"No. It is a public, stateless, read-only JSON-RPC 2.0 Streamable HTTP endpoint serving live telemetry."}},{"@type":"Question","name":"Does the MCP server collect my prompts or API keys?","acceptedAnswer":{"@type":"Answer","text":"Never. It only accepts model/domain lookup parameters and never asks for user credentials."}},{"@type":"Question","name":"What models are tracked in the 2026-12-12 snapshot?","acceptedAnswer":{"@type":"Answer","text":"318+ upstream OpenRouter models including GPT-6.3 Astra, Gemini 4 Neon/Carbon/Hydrogen/Argon, and Claude 5.2/5.5."}},{"@type":"Question","name":"Is there a local CLI alternative for CI/CD pipelines?","acceptedAnswer":{"@type":"Answer","text":"Yes, use the zero-dependency MIT CLI at github.com/2EU55/jvlang-relay-cli."}},{"@type":"Question","name":"How often is the uptime telemetry refreshed?","acceptedAnswer":{"@type":"Answer","text":"Automated probes refresh daily across all 776 monitored relays (356 online as of 2026-12-12)."}}]}</script>
+<style>
+  :root{--bg:#0b1120;--card:#111827;--bd:#334155;--tx:#f8fafc;--mut:#94a3b8;--acc:#38bdf8;--ok:#34d399;}
+  body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;padding:24px 16px;}
+  main{max-width:980px;margin:0 auto;}
+  .card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:22px;margin:18px 0;}
+  h1{font-size:1.75rem;margin:0 0 12px;line-height:1.3;}
+  h2{font-size:1.25rem;color:var(--acc);margin:0 0 12px;}
+  .lead{background:#0f172a;border-left:4px solid var(--acc);padding:14px 16px;border-radius:8px;font-size:1.02rem;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0;}
+  .btn{display:inline-block;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700;background:#0ea5e9;color:#0b1120;}
+  .btn.sec{background:#1e293b;color:#f8fafc;border:1px solid #475569;}
+  table{width:100%;border-collapse:collapse;font-size:.94rem;}
+  th,td{padding:10px 8px;border-bottom:1px solid #1e293b;text-align:left;}
+  th{color:#93c5fd;background:#0f172a;}
+  a{color:var(--acc);}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;}
+  label{display:block;font-size:.86rem;color:var(--mut);margin-bottom:4px;}
+  input,select{width:100%;box-sizing:border-box;padding:8px 10px;border-radius:6px;border:1px solid #475569;background:#0f172a;color:#f8fafc;}
+  .out{margin-top:14px;padding:14px;background:#0f172a;border-radius:8px;border:1px solid #0ea5e9;font-family:monospace;}
+  details{border-bottom:1px solid #1e293b;padding:10px 0;}
+  summary{cursor:pointer;font-weight:700;}
+  footer{margin-top:28px;font-size:.86rem;color:var(--mut);}
+</style>
+</head>
+<body>
+<main>
+  <p style="font-size:.88rem;color:#94a3b8"><a href="index.html">← Back to 776-Relay Monitor Hub</a> · Snapshot: 2026-12-12 · License: CC-BY-4.0</p>
+  <h1>Remote Streamable HTTP MCP for Live LLM Relay Uptime & Pricing</h1>
+  <div class="lead">Stop hardcoding dead LLM endpoints: as of 2026-12-12, 420 of 776 monitored relays (54.1%) are offline. Connect your IDE to the free read-only Remote MCP server at https://jvlangai.com/mcp (zero install, zero API key upload) and verify green-light routes live.</div>
+  <div class="cta-row">
+    <a class="btn" href="https://jvlangai.com/open-data?utm_source=github_w48_mcp&utm_campaign=g1030-20" target="_blank" rel="noopener">Copy Remote MCP Endpoint & Open Data Spec →</a>
+    <a class="btn sec" href="https://github.com/2EU55/jvlang-relay-cli" target="_blank" rel="noopener">MIT Open-Source CLI & MCP Repo on GitHub →</a>
+  </div>
+  <img src="assets/discover-wave48-eea-tco-2026-12-12.svg" alt="Remote Streamable HTTP MCP for Live LLM Relay Uptime & Pricing" width="1200" height="630" style="width:100%;height:auto;border-radius:12px;border:1px solid #334155;">
+
+  <section class="card">
+    <h2>Live 2026-12-12 Official Pricing & 356 Online Relay Coverage</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead><tr><th>Model</th><th>Vendor</th><th>Official (In/Out /1M)</th><th>Context</th><th>Live Relays</th><th>Live Prices</th></tr></thead>
+        <tbody>
+          <tr><td><strong>GPT-6.3 Astra</strong></td><td>OpenAI</td><td>$8 / $40</td><td>1050K</td><td>0</td><td><a href="https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>GPT-6.2 Astra</strong></td><td>OpenAI</td><td>$8 / $40</td><td>1050K</td><td>0</td><td><a href="https://jvlangai.com/models/gpt-6-2-astra?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>GPT-6.2 Sol</strong></td><td>OpenAI</td><td>$2 / $10</td><td>1050K</td><td>0</td><td><a href="https://jvlangai.com/models/gpt-6-2-sol?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>Gemini 4 Neon</strong></td><td>Google</td><td>$3 / $15</td><td>1049K</td><td>0</td><td><a href="https://jvlangai.com/models/gemini-4-neon?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>Gemini 4 Argon</strong></td><td>Google</td><td>$4 / $20</td><td>1049K</td><td>0</td><td><a href="https://jvlangai.com/models/gemini-4-argon?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>Claude Fable 5.2</strong></td><td>Anthropic</td><td>$8 / $40</td><td>1000K</td><td>0</td><td><a href="https://jvlangai.com/models/claude-fable-5-2?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>Claude Opus 5.5</strong></td><td>Anthropic</td><td>$4 / $20</td><td>1000K</td><td>0</td><td><a href="https://jvlangai.com/models/claude-opus-5-5?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>Claude Sonnet 5.5</strong></td><td>Anthropic</td><td>$2 / $10</td><td>1000K</td><td>0</td><td><a href="https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>GLM 5.4</strong></td><td>Zhipu</td><td>$1.4 / $4.4</td><td>1049K</td><td>0</td><td><a href="https://jvlangai.com/models/glm-5-4?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>MiniMax M4</strong></td><td>MiniMax</td><td>$0.8 / $3.1</td><td>1000K</td><td>0</td><td><a href="https://jvlangai.com/models/minimax-m4?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>Qwen4 Max</strong></td><td>Qwen</td><td>$1.425 / $4.275</td><td>1000K</td><td>0</td><td><a href="https://jvlangai.com/models/qwen4-max?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+<tr><td><strong>DeepSeek V4 Pro 0423</strong></td><td>DeepSeek</td><td>$0.4615 / $1.5157</td><td>1049K</td><td>0</td><td><a href="https://jvlangai.com/models/deepseek-v4-pro?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">Live 0 relays →</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Interactive Monthly TCO & Cache Trap Calculator (USD Direct)</h2>
+    <div class="grid">
+      <div><label>Monthly Input (M tokens)</label><input id="inM" type="number" value="20" min="1"></div>
+      <div><label>Monthly Output (M tokens)</label><input id="outM" type="number" value="4" min="0.5" step="0.5"></div>
+      <div><label>Prompt Cache Hit (%)</label><input id="hit" type="number" value="75" min="0" max="95"></div>
+      <div><label>Model Baseline ($ In/Out)</label>
+        <select id="mdl">
+          <option value="8,40">GPT-6.3 Astra ($8 / $40)</option>
+          <option value="5,25">Claude Opus 5.5 ($5 / $25)</option>
+          <option value="3,15">Claude Sonnet 5.5 ($3 / $15)</option>
+          <option value="4,20">Gemini 4 Carbon ($4 / $20)</option>
+          <option value="0.5,2">DeepSeek V4 / Qwen4 Hybrid ($0.5 / $2)</option>
+        </select>
+      </div>
+    </div>
+    <div class="out" id="calcOut"></div>
+  </section>
+
+  <section class="card">
+    <h2>3-Step Action Playbook</h2>
+    <ol>
+      <li><strong>Add the Streamable HTTP URL to your IDE:</strong> Point Cursor, Claude Code, or Windsurf to <code>https://jvlangai.com/mcp</code> (metadata at <code>/.well-known/mcp/server.json</code>).</li>
+<li><strong>Call read-only tools without sharing secrets:</strong> Query <code>check_relay_status</code>, <code>get_cheapest_model</code>, and <code>list_stable_relays</code> directly from chat.</li>
+<li><strong>Cross-verify before topping up:</strong> Every MCP response returns canonical links to jvlangai.com/alive for 30-day uptime verification.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>Top 5 Developer FAQs</h2>
+    <details open><summary>1. Does jvlangai.com/mcp require an API key or login?</summary><p>No. It is a public, stateless, read-only JSON-RPC 2.0 Streamable HTTP endpoint serving live telemetry.</p></details>
+<details><summary>2. Does the MCP server collect my prompts or API keys?</summary><p>Never. It only accepts model/domain lookup parameters and never asks for user credentials.</p></details>
+<details><summary>3. What models are tracked in the 2026-12-12 snapshot?</summary><p>318+ upstream OpenRouter models including GPT-6.3 Astra, Gemini 4 Neon/Carbon/Hydrogen/Argon, and Claude 5.2/5.5.</p></details>
+<details><summary>4. Is there a local CLI alternative for CI/CD pipelines?</summary><p>Yes, use the zero-dependency MIT CLI at github.com/2EU55/jvlang-relay-cli.</p></details>
+<details><summary>5. How often is the uptime telemetry refreshed?</summary><p>Automated probes refresh daily across all 776 monitored relays (356 online as of 2026-12-12).</p></details>
+  </section>
+
+  <footer>
+    Data Source: <a href="https://jvlangai.com/alive?utm_source=github_w48_footer&utm_campaign=g1030-20" target="_blank" rel="noopener">JvlangAI (jvlangai.com)</a> ·
+    Open Dataset: <a href="data/flagship-18-models-2026-12-12.json">JSON</a> / <a href="data/flagship-18-models-2026-12-12.csv">CSV</a> ·
+    Remote MCP: <code>https://jvlangai.com/mcp</code>
+  </footer>
+</main>
+<script>
+(function(){
+  const vat = 0;
+  const isZh = false;
+  function calc(){
+    const inM = parseFloat(document.getElementById('inM').value)||0;
+    const outM = parseFloat(document.getElementById('outM').value)||0;
+    const hit = Math.min(95, Math.max(0, parseFloat(document.getElementById('hit').value)||0))/100;
+    const [pi, po] = document.getElementById('mdl').value.split(',').map(Number);
+    const official10 = inM*(1-hit)*pi + inM*hit*pi*0.10 + outM*po;
+    const trap30 = inM*(1-hit)*pi + inM*hit*pi*0.30 + outM*po;
+    const hybrid80 = official10*0.2 + (inM*0.8*0.4 + outM*0.8*1.6);
+    if (isZh) {
+      const fx = 7.25;
+      document.getElementById('calcOut').innerHTML =
+        '官方标准 10% 缓存月成本: $' + official10.toFixed(2) + ' (≈ ¥' + (official10*fx).toFixed(0) + ')<br>' +
+        '黑心站 30% 缓存陷阱成本: $' + trap30.toFixed(2) + ' (多花 ¥' + ((trap30-official10)*fx).toFixed(0) + '/月)<br>' +
+        '80/20 国产新旗舰混合路由: $' + hybrid80.toFixed(2) + ' (≈ ¥' + (hybrid80*fx).toFixed(0) + '，立省 ' + Math.round((1-hybrid80/official10)*100) + '%)';
+    } else {
+      const eur = 0.925;
+      const vatMul = 1 + vat/100;
+      document.getElementById('calcOut').innerHTML =
+        'Official 10% Cache Monthly: $' + official10.toFixed(2) + ' (€' + (official10*eur).toFixed(2) + ' net / €' + (official10*eur*vatMul).toFixed(2) + ' incl. ' + vat + '% VAT)<br>' +
+        '30% Unofficial Cache Trap: $' + trap30.toFixed(2) + ' (+$' + (trap30-official10).toFixed(2) + '/mo hidden markup)<br>' +
+        '80/20 Open-Weight Hybrid Route: $' + hybrid80.toFixed(2) + ' (Save ' + Math.round((1-hybrid80/official10)*100) + '%)';
+    }
+  }
+  ['inM','outM','hit','mdl'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+  calc();
+})();
+</script>
+</body>
+</html>

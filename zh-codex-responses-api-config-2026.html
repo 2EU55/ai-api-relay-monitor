@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 Codex CLI wire_api="responses" 与 GPT-6.3 Astra / GPT-6.2 Sol 接入配置与底价实测</title>
+<meta name="description" content="2026-12-12 实测 776 家中转站仅 356 家在线（45.9%）。详解 Codex CLI responses 协议配置、GPT-6.3 Astra ($8/$40) 与 GPT-6.2 Sol (93家报价) 官方价 vs 国内直连对比及一键零上传配置器。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/zh-codex-responses-api-config-2026.html">
+<meta property="og:title" content="2026 Codex CLI wire_api="responses" 与 GPT-6.3 Astra / GPT-6.2 Sol 接入配置与底价实测">
+<meta property="og:description" content="2026-12-12 实测 776 家中转站仅 356 家在线（45.9%）。详解 Codex CLI responses 协议配置、GPT-6.3 Astra ($8/$40) 与 GPT-6.2 Sol (93家报价) 官方价 vs 国内直连对比及一键零上传配置器。">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-wave48-zh-flagships-2026-12-12.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"2026 Codex CLI wire_api=\"responses\" 与 GPT-6.3 Astra / GPT-6.2 Sol 接入配置与底价实测","description":"2026-12-12 实测 776 家中转站仅 356 家在线（45.9%）。详解 Codex CLI responses 协议配置、GPT-6.3 Astra ($8/$40) 与 GPT-6.2 Sol (93家报价) 官方价 vs 国内直连对比及一键零上传配置器。","license":"https://creativecommons.org/licenses/by/4.0/","dateModified":"2026-12-12","creator":{"@type":"Organization","name":"JvlangAI","url":"https://jvlangai.com"},"image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-wave48-zh-flagships-2026-12-12.svg","width":1200,"height":630}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"GPT-6.3 Astra 官方价是多少，国内中转站支持了吗？","acceptedAnswer":{"@type":"Answer","text":"OpenRouter 实时同步显示 GPT-6.3 Astra 官方价为输入 $8/1M、输出 $40/1M（1.05M 上下文），2026-12-12 已有首批 3 家中转站上线报价。"}},{"@type":"Question","name":"Codex CLI 报 404 或不支持 responses 接口怎么办？","acceptedAnswer":{"@type":"Answer","text":"说明当前中转站未透传 /v1/responses 端点，请换用支持原生 Responses 协议的绿灯站，或使用 jvlangai.com/tools/config-generator 生成正确配置。"}},{"@type":"Question","name":"GPT-6.2 Sol 和 GPT-6.3 Astra 日常写代码怎么选？","acceptedAnswer":{"@type":"Answer","text":"GPT-6.2 Sol 已覆盖 93 家站点且价格低，适合高频日常编码；复杂 24h Agent 与多模态推理再切 GPT-6.3 Astra。"}},{"@type":"Question","name":"不想折腾 API 配置和防跑路有什么省心替代？","acceptedAnswer":{"@type":"Answer","text":"轻中度用户可直接走官方成品号通道 jvlangai.com/gpt-recharge，或加客服微信 2EU5 获取稳定成品号与合规云方案。"}},{"@type":"Question","name":"如何避免充值后遇到中转站跑路？","acceptedAnswer":{"@type":"Answer","text":"充值前先查 jvlangai.com/alive 近 30 天连续在线记录，坚持 10~30 元小额充值并准备双通道备胎。"}}]}</script>
+<style>
+  :root{--bg:#0b1120;--card:#111827;--bd:#334155;--tx:#f8fafc;--mut:#94a3b8;--acc:#38bdf8;--ok:#34d399;}
+  body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;padding:24px 16px;}
+  main{max-width:980px;margin:0 auto;}
+  .card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:22px;margin:18px 0;}
+  h1{font-size:1.75rem;margin:0 0 12px;line-height:1.3;}
+  h2{font-size:1.25rem;color:var(--acc);margin:0 0 12px;}
+  .lead{background:#0f172a;border-left:4px solid var(--acc);padding:14px 16px;border-radius:8px;font-size:1.02rem;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0;}
+  .btn{display:inline-block;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700;background:#0ea5e9;color:#0b1120;}
+  .btn.sec{background:#1e293b;color:#f8fafc;border:1px solid #475569;}
+  table{width:100%;border-collapse:collapse;font-size:.94rem;}
+  th,td{padding:10px 8px;border-bottom:1px solid #1e293b;text-align:left;}
+  th{color:#93c5fd;background:#0f172a;}
+  a{color:var(--acc);}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;}
+  label{display:block;font-size:.86rem;color:var(--mut);margin-bottom:4px;}
+  input,select{width:100%;box-sizing:border-box;padding:8px 10px;border-radius:6px;border:1px solid #475569;background:#0f172a;color:#f8fafc;}
+  .out{margin-top:14px;padding:14px;background:#0f172a;border-radius:8px;border:1px solid #0ea5e9;font-family:monospace;}
+  details{border-bottom:1px solid #1e293b;padding:10px 0;}
+  summary{cursor:pointer;font-weight:700;}
+  footer{margin-top:28px;font-size:.86rem;color:var(--mut);}
+</style>
+</head>
+<body>
+<main>
+  <p style="font-size:.88rem;color:#94a3b8"><a href="index.html">← Back to 776-Relay Monitor Hub</a> · Snapshot: 2026-12-12 · License: CC-BY-4.0</p>
+  <h1>Codex CLI responses 协议与 GPT-6.3 Astra / GPT-6.2 Sol 接入实测（2026-12-12）</h1>
+  <div class="lead">截至 2026-12-12 巨浪 AI 实测，全网 776 家 AI 中转站仅 356 家（45.9%）稳定在线；GPT-6.3 Astra 官价 $8/$40（1.05M 上下文，首批 3 家支持），GPT-6.2 Sol 已覆盖 93 家稳定站。因中转站每日均有失联或改倍率，充值前须在 jvlangai.com/alive 核验今日绿灯。</div>
+  <div class="cta-row">
+    <a class="btn" href="https://jvlangai.com/tools/config-generator?utm_source=github_w48_codex&utm_campaign=g1030-20" target="_blank" rel="noopener">打开零上传 Codex / Claude Code 配置生成器 →</a>
+    <a class="btn sec" href="https://jvlangai.com/guides/codex?utm_source=github_w48_codex&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 2026年12月最新版 Codex 接入指南 →</a>
+  </div>
+  <img src="assets/discover-wave48-zh-flagships-2026-12-12.svg" alt="Codex CLI responses 协议与 GPT-6.3 Astra / GPT-6.2 Sol 接入实测（2026-12-12）" width="1200" height="630" style="width:100%;height:auto;border-radius:12px;border:1px solid #334155;">
+
+  <section class="card">
+    <h2>2026-12-12 实时官方价与 356 活站覆盖对比表</h2>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead><tr><th>模型名称</th><th>厂商</th><th>官方价 (In/Out /1M)</th><th>上下文</th><th>收录站数</th><th>实时底价</th></tr></thead>
+        <tbody>
+          <tr><td><strong>GPT-6.3 Astra</strong></td><td>OpenAI</td><td>$8 / $40</td><td>1050K</td><td>0</td><td><a href="https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>GPT-6.2 Astra</strong></td><td>OpenAI</td><td>$8 / $40</td><td>1050K</td><td>0</td><td><a href="https://jvlangai.com/models/gpt-6-2-astra?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>GPT-6.2 Sol</strong></td><td>OpenAI</td><td>$2 / $10</td><td>1050K</td><td>0</td><td><a href="https://jvlangai.com/models/gpt-6-2-sol?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>Gemini 4 Neon</strong></td><td>Google</td><td>$3 / $15</td><td>1049K</td><td>0</td><td><a href="https://jvlangai.com/models/gemini-4-neon?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>Gemini 4 Argon</strong></td><td>Google</td><td>$4 / $20</td><td>1049K</td><td>0</td><td><a href="https://jvlangai.com/models/gemini-4-argon?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>Claude Fable 5.2</strong></td><td>Anthropic</td><td>$8 / $40</td><td>1000K</td><td>0</td><td><a href="https://jvlangai.com/models/claude-fable-5-2?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>Claude Opus 5.5</strong></td><td>Anthropic</td><td>$4 / $20</td><td>1000K</td><td>0</td><td><a href="https://jvlangai.com/models/claude-opus-5-5?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>Claude Sonnet 5.5</strong></td><td>Anthropic</td><td>$2 / $10</td><td>1000K</td><td>0</td><td><a href="https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>GLM 5.4</strong></td><td>Zhipu</td><td>$1.4 / $4.4</td><td>1049K</td><td>0</td><td><a href="https://jvlangai.com/models/glm-5-4?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>MiniMax M4</strong></td><td>MiniMax</td><td>$0.8 / $3.1</td><td>1000K</td><td>0</td><td><a href="https://jvlangai.com/models/minimax-m4?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>Qwen4 Max</strong></td><td>Qwen</td><td>$1.425 / $4.275</td><td>1000K</td><td>0</td><td><a href="https://jvlangai.com/models/qwen4-max?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+<tr><td><strong>DeepSeek V4 Pro 0423</strong></td><td>DeepSeek</td><td>$0.4615 / $1.5157</td><td>1049K</td><td>0</td><td><a href="https://jvlangai.com/models/deepseek-v4-pro?utm_source=github_pages_w48&utm_campaign=g1030-20" target="_blank" rel="noopener">查看 0 家实时底价 →</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>交互式真实月账单与缓存陷阱计算器（100% 本地零上传）</h2>
+    <div class="grid">
+      <div><label>月输入百万 Token (M)</label><input id="inM" type="number" value="20" min="1"></div>
+      <div><label>月输出百万 Token (M)</label><input id="outM" type="number" value="4" min="0.5" step="0.5"></div>
+      <div><label>缓存命中率 (%)</label><input id="hit" type="number" value="75" min="0" max="95"></div>
+      <div><label>模型基准 ($ In / Out)</label>
+        <select id="mdl">
+          <option value="8,40">GPT-6.3 Astra ($8 / $40)</option>
+          <option value="5,25">Claude Opus 5.5 ($5 / $25)</option>
+          <option value="3,15">Claude Sonnet 5.5 ($3 / $15)</option>
+          <option value="4,20">Gemini 4 Carbon ($4 / $20)</option>
+          <option value="0.5,2">DeepSeek V4 / Qwen4 Hybrid ($0.5 / $2)</option>
+        </select>
+      </div>
+    </div>
+    <div class="out" id="calcOut"></div>
+  </section>
+
+  <section class="card">
+    <h2>实操避坑 3 步法</h2>
+    <ol>
+      <li><strong>核对 wire_api="responses" 协议字段：</strong>Codex CLI 新版调用 GPT-6.3 Astra / GPT-6.2 Sol 时必须启用 Responses 协议，使用旧 Chat Completions 中转节点会直接报 400/404。</li>
+<li><strong>先验活再小额试跑（10~30 元）：</strong>全网 420 家站点已失联或停更，优先选用 jvlangai.com/alive 绿灯站或阿里云百炼、腾讯云、Sidrune AI 等透明渠道。</li>
+<li><strong>一键导出脱敏 config.toml：</strong>打开零上传 /tools/config-generator 选择目标模型与通道，本地浏览器直接生成配置文件，绝不上传 API Key。</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>高频买家 5 问 FAQ</h2>
+    <details open><summary>1. GPT-6.3 Astra 官方价是多少，国内中转站支持了吗？</summary><p>OpenRouter 实时同步显示 GPT-6.3 Astra 官方价为输入 $8/1M、输出 $40/1M（1.05M 上下文），2026-12-12 已有首批 3 家中转站上线报价。</p></details>
+<details><summary>2. Codex CLI 报 404 或不支持 responses 接口怎么办？</summary><p>说明当前中转站未透传 /v1/responses 端点，请换用支持原生 Responses 协议的绿灯站，或使用 jvlangai.com/tools/config-generator 生成正确配置。</p></details>
+<details><summary>3. GPT-6.2 Sol 和 GPT-6.3 Astra 日常写代码怎么选？</summary><p>GPT-6.2 Sol 已覆盖 93 家站点且价格低，适合高频日常编码；复杂 24h Agent 与多模态推理再切 GPT-6.3 Astra。</p></details>
+<details><summary>4. 不想折腾 API 配置和防跑路有什么省心替代？</summary><p>轻中度用户可直接走官方成品号通道 jvlangai.com/gpt-recharge，或加客服微信 2EU5 获取稳定成品号与合规云方案。</p></details>
+<details><summary>5. 如何避免充值后遇到中转站跑路？</summary><p>充值前先查 jvlangai.com/alive 近 30 天连续在线记录，坚持 10~30 元小额充值并准备双通道备胎。</p></details>
+  </section>
+
+  <footer>
+    Data Source: <a href="https://jvlangai.com/alive?utm_source=github_w48_footer&utm_campaign=g1030-20" target="_blank" rel="noopener">JvlangAI (jvlangai.com)</a> ·
+    Open Dataset: <a href="data/flagship-18-models-2026-12-12.json">JSON</a> / <a href="data/flagship-18-models-2026-12-12.csv">CSV</a> ·
+    Remote MCP: <code>https://jvlangai.com/mcp</code>
+  </footer>
+</main>
+<script>
+(function(){
+  const vat = 0;
+  const isZh = true;
+  function calc(){
+    const inM = parseFloat(document.getElementById('inM').value)||0;
+    const outM = parseFloat(document.getElementById('outM').value)||0;
+    const hit = Math.min(95, Math.max(0, parseFloat(document.getElementById('hit').value)||0))/100;
+    const [pi, po] = document.getElementById('mdl').value.split(',').map(Number);
+    const official10 = inM*(1-hit)*pi + inM*hit*pi*0.10 + outM*po;
+    const trap30 = inM*(1-hit)*pi + inM*hit*pi*0.30 + outM*po;
+    const hybrid80 = official10*0.2 + (inM*0.8*0.4 + outM*0.8*1.6);
+    if (isZh) {
+      const fx = 7.25;
+      document.getElementById('calcOut').innerHTML =
+        '官方标准 10% 缓存月成本: $' + official10.toFixed(2) + ' (≈ ¥' + (official10*fx).toFixed(0) + ')<br>' +
+        '黑心站 30% 缓存陷阱成本: $' + trap30.toFixed(2) + ' (多花 ¥' + ((trap30-official10)*fx).toFixed(0) + '/月)<br>' +
+        '80/20 国产新旗舰混合路由: $' + hybrid80.toFixed(2) + ' (≈ ¥' + (hybrid80*fx).toFixed(0) + '，立省 ' + Math.round((1-hybrid80/official10)*100) + '%)';
+    } else {
+      const eur = 0.925;
+      const vatMul = 1 + vat/100;
+      document.getElementById('calcOut').innerHTML =
+        'Official 10% Cache Monthly: $' + official10.toFixed(2) + ' (€' + (official10*eur).toFixed(2) + ' net / €' + (official10*eur*vatMul).toFixed(2) + ' incl. ' + vat + '% VAT)<br>' +
+        '30% Unofficial Cache Trap: $' + trap30.toFixed(2) + ' (+$' + (trap30-official10).toFixed(2) + '/mo hidden markup)<br>' +
+        '80/20 Open-Weight Hybrid Route: $' + hybrid80.toFixed(2) + ' (Save ' + Math.round((1-hybrid80/official10)*100) + '%)';
+    }
+  }
+  ['inM','outM','hit','mdl'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+  calc();
+})();
+</script>
+</body>
+</html>
