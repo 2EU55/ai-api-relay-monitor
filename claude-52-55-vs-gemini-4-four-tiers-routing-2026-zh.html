@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <title>Claude Fable/Mythos 5.2 & Opus/Sonnet 5.5 vs Gemini 4 四版本横向对比与多 Agent 路由省钱指南（2026-12）</title>
+  <meta name="description" content="巨浪 AI 2026-12-12 实测 776 站仅 361 家在线（46.5%）：Claude Opus 5.5（$4/$20，263 站）与 Sonnet 5.5（$2/$10，235 站）覆盖最广，而 Mythos 5.2（$8/$40）仅 9 站接入；用 20% Opus 5.5 + 80% Sonnet 5.5 或搭配 Gemini 4 Hydrogen ($1.5/$7.5) 混合路由可立省 68%–75%，充值前务必在 jvlangai.com 核验今日在线绿灯。">
+  <link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/claude-52-55-vs-gemini-4-four-tiers-routing-2026-zh.html">
+  <link rel="alternate" hreflang="en" href="https://2eu55.github.io/ai-api-relay-monitor/claude-52-55-vs-gemini-4-four-tiers-routing-2026-en.html">
+  <link rel="alternate" hreflang="de" href="https://2eu55.github.io/ai-api-relay-monitor/claude-52-55-vs-gemini-4-four-tiers-routing-2026-eea-de.html">
+  <link rel="alternate" hreflang="fr" href="https://2eu55.github.io/ai-api-relay-monitor/claude-52-55-vs-gemini-4-four-tiers-routing-2026-eea-fr.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/ai-api-relay-monitor/claude-52-55-vs-gemini-4-four-tiers-routing-2026-zh.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude Fable/Mythos 5.2 & Opus/Sonnet 5.5 vs Gemini 4 四版本横向对比与多 Agent 路由省钱指南（2026-12）">
+  <meta property="og:description" content="巨浪 AI 2026-12-12 实测 776 站仅 361 家在线（46.5%）：Claude Opus 5.5（$4/$20，263 站）与 Sonnet 5.5（$2/$10，235 站）覆盖最广，而 Mythos 5.2（$8/$40）仅 9 站接入；用 20% Opus 5.5 + 80% Sonnet 5.5 或搭配 Gemini 4 Hydrogen ($1.5/$7.5) 混合路由可立省 68%–75%，充值前务必在 jvlangai.com 核验今日在线绿灯。">
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/claude55-vs-gemini4-tiers-2026-12-12-discover-1200x630.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Claude Fable/Mythos 5.2 & Opus/Sonnet 5.5 vs Gemini 4 四版本横向对比与多 Agent 路由省钱指南（2026-12）","description":"巨浪 AI 2026-12-12 实测 776 站仅 361 家在线（46.5%）：Claude Opus 5.5（$4/$20，263 站）与 Sonnet 5.5（$2/$10，235 站）覆盖最广，而 Mythos 5.2（$8/$40）仅 9 站接入；用 20% Opus 5.5 + 80% Sonnet 5.5 或搭配 Gemini 4 Hydrogen ($1.5/$7.5) 混合路由可立省 68%–75%，充值前务必在 jvlangai.com 核验今日在线绿灯。","url":"https://2eu55.github.io/ai-api-relay-monitor/claude-52-55-vs-gemini-4-four-tiers-routing-2026-zh.html","dateModified":"2026-12-12","license":"https://opensource.org/licenses/MIT","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-claude52-55-gemini4-agent-routing-matrix.csv"}],"image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/claude55-vs-gemini4-tiers-2026-12-12-discover-1200x630.svg","width":1200,"height":630}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Claude Fable 5.2 和 Mythos 5.2 都是 $8/$40，为什么 Mythos 5.2 只有 9 家站支持？","acceptedAnswer":{"@type":"Answer","text":"Mythos 5.2 上游配额极稀缺，目前 97.5% 的在线中转站尚未接入，充值前务必在 jvlangai.com/models/claude-mythos-5-2 核对实时支持站。"}},{"@type":"Question","name":"Gemini 4 四个版本（Hydrogen / Neon / Carbon / Argon）怎么选？","acceptedAnswer":{"@type":"Answer","text":"子任务与长文读取选 Hydrogen ($1.5/$7.5，127 站)；主力推理选 Neon ($3/$15，118 站，比 Carbon 省 25%)；Argon 面临 12-15 路由变更需提前排查。"}},{"@type":"Question","name":"Claude Code 开启 10% Prompt Cache 怎么防止被黑心站多扣 30%？","acceptedAnswer":{"@type":"Answer","text":"务必核对中转站是否透传原生 cache_read_input_tokens 计费，优先选择 jvlangai.com/best/claude-api 顶部标注的官方直连与合作稳定通道。"}},{"@type":"Question","name":"混合路由真的能省 68% 以上吗？","acceptedAnswer":{"@type":"Answer","text":"以每天 120 轮、80K 上下文、75% 缓存命中测算，全用 Fable/Mythos 5.2 与 20/80 混合路由差价可达 68%–75%。"}},{"@type":"Question","name":"新手不会写 config.toml 和环境变量怎么办？","acceptedAnswer":{"@type":"Answer","text":"直接使用零上传工具 https://jvlangai.com/tools/config-generator，勾选稳定站 10 秒生成即用配置。"}}]}</script>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px;line-height:1.65;color:#0f172a;background:#f8fafc}
+    .card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:22px;margin:18px 0}
+    .lead{background:#fef3c7;border-left:4px solid #d97706;padding:14px 18px;border-radius:8px;font-weight:600}
+    table{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}
+    th,td{border:1px solid #e2e8f0;padding:9px 10px;text-align:left}
+    th{background:#f1f5f9}
+    .cta{display:inline-block;background:#4f46e5;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700;margin-right:10px;margin-top:8px}
+    .cta.alt{background:#0f172a}
+    .langbar a{margin-right:10px;font-size:13px;color:#4f46e5;text-decoration:none}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
+    input{width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;box-sizing:border-box}
+    .out{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;font-family:ui-monospace,Consolas,monospace;font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="langbar">
+    <a href="index.html">Hub (174+ Pages)</a>
+    <a href="claude-52-55-vs-gemini-4-four-tiers-routing-2026-en.html">EN</a>
+    <a href="claude-52-55-vs-gemini-4-four-tiers-routing-2026-eea-de.html">EEA-DE</a>
+    <a href="claude-52-55-vs-gemini-4-four-tiers-routing-2026-eea-fr.html">EEA-FR</a>
+    <a href="claude-52-55-vs-gemini-4-four-tiers-routing-2026-zh.html">中文</a>
+  </div>
+  <h1>Claude 5.2/5.5 全系 vs Gemini 4 四版本（Hydrogen/Neon/Carbon/Argon）实测对比与多 Agent 路由省钱模拟器</h1>
+  <div class="lead">巨浪 AI 2026-12-12 实测 776 站仅 361 家在线（46.5%）：Claude Opus 5.5（$4/$20，263 站）与 Sonnet 5.5（$2/$10，235 站）覆盖最广，而 Mythos 5.2（$8/$40）仅 9 站接入；用 20% Opus 5.5 + 80% Sonnet 5.5 或搭配 Gemini 4 Hydrogen ($1.5/$7.5) 混合路由可立省 68%–75%，充值前务必在 jvlangai.com 核验今日在线绿灯。</div>
+  <img src="assets/claude55-vs-gemini4-tiers-2026-12-12-discover-1200x630.svg" alt="Claude 5.2/5.5 全系 vs Gemini 4 四版本（Hydrogen/Neon/Carbon/Argon）实测对比与多 Agent 路由省钱模拟器" width="1200" height="630" style="width:100%;height:auto;border-radius:12px;margin:16px 0">
+
+  <div class="card">
+    <h2>Claude 5.2/5.5 与 Gemini 4 四版本官价 & 361 站实时覆盖对比（2026-12-12）</h2>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>Model</th><th>Vendor</th><th>Role Tier</th><th>Official USD / 1M</th><th>Live Relays (2026-12-12)</th><th>Audit Note</th></tr></thead>
+        <tbody><tr>
+    <td><strong><a href="https://jvlangai.com/models/gemini-4-hydrogen?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">Gemini 4 Hydrogen</a></strong></td>
+    <td>Google</td>
+    <td>Fast 1M Worker</td>
+    <td>$1.5 / $7.5</td>
+    <td>127 / 361 (35.2%)</td>
+    <td>Lowest-cost Gemini 4 tier; ideal for sub-agent retrieval</td>
+  </tr>
+<tr>
+    <td><strong><a href="https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">Claude Sonnet 5.5</a></strong></td>
+    <td>Anthropic</td>
+    <td>Daily Coding Core</td>
+    <td>$2 / $10</td>
+    <td>235 / 361 (65.1%)</td>
+    <td>2nd highest relay coverage (235/361 live stations)</td>
+  </tr>
+<tr>
+    <td><strong><a href="https://jvlangai.com/models/gpt-6-2-sol?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">GPT-6.2 Sol</a></strong></td>
+    <td>OpenAI</td>
+    <td>GPT-5 Replacement</td>
+    <td>$2 / $10</td>
+    <td>91 / 361 (25.2%)</td>
+    <td>Official GPT-5 migration target (+60% input vs GPT-5)</td>
+  </tr>
+<tr>
+    <td><strong><a href="https://jvlangai.com/models/gemini-4-neon?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">Gemini 4 Neon</a></strong></td>
+    <td>Google</td>
+    <td>Balanced Reasoning</td>
+    <td>$3 / $15</td>
+    <td>118 / 361 (32.7%)</td>
+    <td>25% cheaper than Carbon/Argon with 1.05M context</td>
+  </tr>
+<tr>
+    <td><strong><a href="https://jvlangai.com/models/claude-opus-5-5?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">Claude Opus 5.5</a></strong></td>
+    <td>Anthropic</td>
+    <td>Top Coding Flagship</td>
+    <td>$4 / $20</td>
+    <td>263 / 361 (72.9%)</td>
+    <td>Highest relay coverage (263/361 live stations)</td>
+  </tr>
+<tr>
+    <td><strong><a href="https://jvlangai.com/models/gemini-4-carbon?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">Gemini 4 Carbon</a></strong></td>
+    <td>Google</td>
+    <td>Pro Flagship</td>
+    <td>$4 / $20</td>
+    <td>131 / 361 (36.3%)</td>
+    <td>Target tier for Dec 15 Argon silent rerouting</td>
+  </tr>
+<tr>
+    <td><strong><a href="https://jvlangai.com/models/gemini-4-argon?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">Gemini 4 Argon</a></strong></td>
+    <td>Google</td>
+    <td>Dec 15 Price-Jump Risk</td>
+    <td>$4 / $20</td>
+    <td>176 / 361 (48.8%)</td>
+    <td>176 relays live; check routing before Dec 15 cutoff</td>
+  </tr>
+<tr>
+    <td><strong><a href="https://jvlangai.com/models/claude-fable-5-2?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">Claude Fable 5.2</a></strong></td>
+    <td>Anthropic</td>
+    <td>Ultra-Deep Synthesis</td>
+    <td>$8 / $40</td>
+    <td>135 / 361 (37.4%)</td>
+    <td>135 live relays; 2x Opus 5.5 price</td>
+  </tr>
+<tr>
+    <td><strong><a href="https://jvlangai.com/models/claude-mythos-5-2?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">Claude Mythos 5.2</a></strong></td>
+    <td>Anthropic</td>
+    <td>Ultra-Frontier (Scarce)</td>
+    <td>$8 / $40</td>
+    <td>9 / 361 (2.5%)</td>
+    <td>Only 9/361 live relays (97.5% gap) — verify live before topping up</td>
+  </tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>多轮 Agent 混合路由日账单模拟器（按 10% 真 Prompt Cache 测算）</h2>
+    <div class="grid">
+      <label>每日 Agent 对话轮次<input id="turns" type="number" value="120" min="10"></label>
+      <label>平均上下文（K Token）<input id="ctxK" type="number" value="80" min="10"></label>
+      <label>缓存命中率（%）<input id="cachePct" type="number" value="75" min="0" max="95"></label>
+    </div>
+    <div class="out" id="simOut"></div>
+  </div>
+
+  <div class="card">
+    <h2>3 步搭好高稳低价多 Agent 路由（Claude Code / Codex 适用）</h2>
+    <ol><li>架构规划与疑难重构走 Claude Opus 5.5（263/361 在线站覆盖，72.9%），避免盲目全量烧 $8/$40 的 Fable/Mythos 5.2。</li><li>80% 日常代码生成与单测走 Claude Sonnet 5.5（$2/$10，235 站）或 Gemini 4 Hydrogen（$1.5/$7.5，127 站），日成本直降 68%–75%。</li><li>在 12-15 Gemini 4 Argon 静默路由至 Carbon 之前，切到 Gemini 4 Neon（$3/$15，省 25%）并通过 jvlangai.com/tools/config-generator 一键生成防报错配置。</li></ol>
+  </div>
+
+  <div class="card">
+    <h2>FAQ (2026-12-12)</h2>
+    <h3>Claude Fable 5.2 和 Mythos 5.2 都是 $8/$40，为什么 Mythos 5.2 只有 9 家站支持？</h3><p>Mythos 5.2 上游配额极稀缺，目前 97.5% 的在线中转站尚未接入，充值前务必在 jvlangai.com/models/claude-mythos-5-2 核对实时支持站。</p><h3>Gemini 4 四个版本（Hydrogen / Neon / Carbon / Argon）怎么选？</h3><p>子任务与长文读取选 Hydrogen ($1.5/$7.5，127 站)；主力推理选 Neon ($3/$15，118 站，比 Carbon 省 25%)；Argon 面临 12-15 路由变更需提前排查。</p><h3>Claude Code 开启 10% Prompt Cache 怎么防止被黑心站多扣 30%？</h3><p>务必核对中转站是否透传原生 cache_read_input_tokens 计费，优先选择 jvlangai.com/best/claude-api 顶部标注的官方直连与合作稳定通道。</p><h3>混合路由真的能省 68% 以上吗？</h3><p>以每天 120 轮、80K 上下文、75% 缓存命中测算，全用 Fable/Mythos 5.2 与 20/80 混合路由差价可达 68%–75%。</p><h3>新手不会写 config.toml 和环境变量怎么办？</h3><p>直接使用零上传工具 https://jvlangai.com/tools/config-generator，勾选稳定站 10 秒生成即用配置。</p>
+  </div>
+
+  <div class="card">
+    <a class="cta" href="https://jvlangai.com/best/claude-api?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">查看 Claude API 优选稳定站 →</a>
+    <a class="cta alt" href="https://jvlangai.com/best/gemini-api?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">查看 Gemini 4 全系底价 →</a>
+    <a class="cta alt" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages&utm_medium=agent_routing&utm_campaign=wave41_agent_zh" rel="noopener">10 秒免报错配置生成器 →</a>
+    <p style="font-size:13px;margin-top:12px">Open CSV Matrix: <a href="data/2026-12-12-claude52-55-gemini4-agent-routing-matrix.csv">2026-12-12-claude52-55-gemini4-agent-routing-matrix.csv</a></p>
+  </div>
+  <script>
+    const FX = 7.25, VAT = 0, CUR = "¥";
+    function calc() {
+      const t = +document.getElementById('turns').value || 100;
+      const k = +document.getElementById('ctxK').value || 80;
+      const c = Math.min(95, Math.max(0, +document.getElementById('cachePct').value || 75)) / 100;
+      const effInM = (t * k / 1000) * (1 - c + c * 0.1);
+      const outM = t * 2 / 1000;
+      const allFable = (effInM * 8 + outM * 40) * FX * (1 + VAT);
+      const hybridClaude = (effInM * (0.2*4 + 0.8*2) + outM * (0.2*20 + 0.8*10)) * FX * (1 + VAT);
+      const hybridGemini = (effInM * (0.25*3 + 0.75*1.5) + outM * (0.25*15 + 0.75*7.5)) * FX * (1 + VAT);
+      const saveClaude = ((1 - hybridClaude / allFable) * 100).toFixed(1);
+      const saveGemini = ((1 - hybridGemini / allFable) * 100).toFixed(1);
+      document.getElementById('simOut').textContent =
+        'All-Fable/Mythos 5.2: ' + CUR + allFable.toFixed(2) + '/day' +
+        ' | 20% Opus 5.5 + 80% Sonnet 5.5: ' + CUR + hybridClaude.toFixed(2) + '/day (-' + saveClaude + '%)' +
+        ' | 25% Gemini 4 Neon + 75% Hydrogen: ' + CUR + hybridGemini.toFixed(2) + '/day (-' + saveGemini + '%)';
+    }
+    ['turns','ctxK','cachePct'].forEach(id => document.getElementById(id).addEventListener('input', calc));
+    calc();
+  </script>
+</body>
+</html>

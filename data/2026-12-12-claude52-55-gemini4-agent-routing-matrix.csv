@@ -1,0 +1,10 @@
+model,slug,vendor,tier,official_input_usd_1m,official_output_usd_1m,live_relay_stations_of_361,relay_coverage_pct,live_verify_url
+"Gemini 4 Hydrogen",gemini-4-hydrogen,Google,"Fast 1M Worker",1.5,7.5,127,35.2,https://jvlangai.com/models/gemini-4-hydrogen?utm_source=github_csv&utm_campaign=wave41_claude_gemini4
+"Claude Sonnet 5.5",claude-sonnet-5-5,Anthropic,"Daily Coding Core",2,10,235,65.1,https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github_csv&utm_campaign=wave41_claude_gemini4
+"GPT-6.2 Sol",gpt-6-2-sol,OpenAI,"GPT-5 Replacement",2,10,91,25.2,https://jvlangai.com/models/gpt-6-2-sol?utm_source=github_csv&utm_campaign=wave41_claude_gemini4
+"Gemini 4 Neon",gemini-4-neon,Google,"Balanced Reasoning",3,15,118,32.7,https://jvlangai.com/models/gemini-4-neon?utm_source=github_csv&utm_campaign=wave41_claude_gemini4
+"Claude Opus 5.5",claude-opus-5-5,Anthropic,"Top Coding Flagship",4,20,263,72.9,https://jvlangai.com/models/claude-opus-5-5?utm_source=github_csv&utm_campaign=wave41_claude_gemini4
+"Gemini 4 Carbon",gemini-4-carbon,Google,"Pro Flagship",4,20,131,36.3,https://jvlangai.com/models/gemini-4-carbon?utm_source=github_csv&utm_campaign=wave41_claude_gemini4
+"Gemini 4 Argon",gemini-4-argon,Google,"Dec 15 Price-Jump Risk",4,20,176,48.8,https://jvlangai.com/models/gemini-4-argon?utm_source=github_csv&utm_campaign=wave41_claude_gemini4
+"Claude Fable 5.2",claude-fable-5-2,Anthropic,"Ultra-Deep Synthesis",8,40,135,37.4,https://jvlangai.com/models/claude-fable-5-2?utm_source=github_csv&utm_campaign=wave41_claude_gemini4
+"Claude Mythos 5.2",claude-mythos-5-2,Anthropic,"Ultra-Frontier (Scarce)",8,40,9,2.5,https://jvlangai.com/models/claude-mythos-5-2?utm_source=github_csv&utm_campaign=wave41_claude_gemini4
