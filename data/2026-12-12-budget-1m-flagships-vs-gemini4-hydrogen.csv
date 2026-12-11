@@ -1,0 +1,8 @@
+model_id,model_name,vendor,official_input_usd_per_1m,official_output_usd_per_1m,context_window,est_50m_in_10m_out_usd,est_50m_in_10m_out_no_25pct_mva_nok,est_50m_in_10m_out_at_20pct_ust_eur,live_quote_url
+deepseek-v4.1-flash-1017,"DeepSeek V4.1 Flash",DeepSeek,0.045,0.25,1.05M,4.75,65,5.24,https://jvlangai.com/models/deepseek-v4-1-flash-1017
+qwen4-35b-a3b,"Qwen4 35B A3B",Qwen,0.024,0.144,1.05M,2.64,36,2.91,https://jvlangai.com/models/qwen4-max
+minimax-m4,"MiniMax M4",MiniMax,0.8,3.1,1.0M,71,967,78.38,https://jvlangai.com/models/minimax-m4
+glm-5.4,"GLM 5.4",Zhipu,1.4,4.4,1.05M,114,1553,125.86,https://jvlangai.com/models/glm-5-4
+qwen4-max,"Qwen4 Max",Qwen,1.425,4.275,1.0M,114,1553,125.86,https://jvlangai.com/models/qwen4-max
+kimi-k3.1-pro,"Kimi K3.1 Pro",Moonshot,0.253,8.1,1.05M,93.65,1276,103.39,https://jvlangai.com/models/kimi-k3-1-pro
+gemini-4-hydrogen,"Gemini 4 Hydrogen",Google,1.5,7.5,1.05M,150,2044,165.6,https://jvlangai.com/models/gemini-4-hydrogen

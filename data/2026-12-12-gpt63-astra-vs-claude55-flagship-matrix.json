@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "1.0",
+  "license": "CC-BY-4.0",
+  "generatedAt": "2026-12-12T05:50:00+08:00",
+  "source": "https://jvlangai.com/alive",
+  "liveRelayAudit": {
+    "day": "2026-12-12",
+    "totalTrackedRelays": 776,
+    "onlineRelays": 361,
+    "onlineRatePct": 46.5,
+    "warningOrOfflineRelays": 413,
+    "anomalousRelays": 2
+  },
+  "vatBenchmarksEEA": {
+    "DE": {
+      "rate": 0.19,
+      "label": "19% MwSt (DSGVO)",
+      "currency": "EUR",
+      "eurRate": 0.92
+    },
+    "FR": {
+      "rate": 0.2,
+      "label": "20% TVA (RGPD)",
+      "currency": "EUR",
+      "eurRate": 0.92
+    },
+    "IT": {
+      "rate": 0.22,
+      "label": "22% IVA (GDPR)",
+      "currency": "EUR",
+      "eurRate": 0.92
+    },
+    "ES": {
+      "rate": 0.21,
+      "label": "21% IVA (RGPD)",
+      "currency": "EUR",
+      "eurRate": 0.92
+    },
+    "NO": {
+      "rate": 0.25,
+      "label": "25% MVA (GDPR/EEA)",
+      "currency": "NOK",
+      "nokRate": 10.9
+    },
+    "AT": {
+      "rate": 0.2,
+      "label": "20% USt (DSGVO)",
+      "currency": "EUR",
+      "eurRate": 0.92
+    }
+  },
+  "models": [
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra (New 12/11)",
+      "vendor": "OpenAI",
+      "inUsd": 8,
+      "outUsd": 40,
+      "ctx": "1.05M",
+      "route": "/models/gpt-6-2-astra",
+      "note": "Released 2026-12-11, flagship reasoning & coding"
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "inUsd": 8,
+      "outUsd": 40,
+      "ctx": "1.05M",
+      "route": "/models/gpt-6-2-astra",
+      "note": "Wide relay coverage, 1.05M context"
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "inUsd": 2,
+      "outUsd": 10,
+      "ctx": "1.05M",
+      "route": "/models/gpt-6-2-sol",
+      "note": "75% cheaper than Astra, high-throughput coding"
+    },
+    {
+      "id": "claude-opus-5.5",
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "inUsd": 4,
+      "outUsd": 20,
+      "ctx": "1.0M",
+      "route": "/models/claude-opus-5-5",
+      "note": "Top coding reliability, 260+ relays"
+    },
+    {
+      "id": "claude-sonnet-5.5",
+      "name": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "inUsd": 2,
+      "outUsd": 10,
+      "ctx": "1.0M",
+      "route": "/models/claude-sonnet-5-5",
+      "note": "Daily driver for Claude Code & Cursor"
+    },
+    {
+      "id": "claude-fable-5.2",
+      "name": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "inUsd": 8,
+      "outUsd": 40,
+      "ctx": "1.0M",
+      "route": "/models/claude-fable-5-2",
+      "note": "Deep synthesis & long-horizon planning"
+    },
+    {
+      "id": "claude-mythos-5.2",
+      "name": "Claude Mythos 5.2",
+      "vendor": "Anthropic",
+      "inUsd": 8,
+      "outUsd": 40,
+      "ctx": "1.0M",
+      "route": "/models/claude-mythos-5-2",
+      "note": "Scarce relay supply; verify live uptime first"
+    }
+  ]
+}
