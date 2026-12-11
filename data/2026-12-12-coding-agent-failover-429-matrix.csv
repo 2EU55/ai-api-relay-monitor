@@ -1,0 +1,6 @@
+scenario,primary_model,fallback_route,fix_time,verify_url
+"Claude Code 403 / Region Block","Claude Sonnet 5.5 ($2/$10)","GPT-6.2 Sol ($2/$10) / Gemini 4 Neon ($3/$15)","< 10 sec via ANTHROPIC_BASE_URL","https://jvlangai.com/tools/config-generator?utm_source=github-pages&utm_medium=failover&utm_campaign=g1030-20"
+"OpenAI 429 TPM / Rate Limit Spike","GPT-6.2 Astra ($8/$40)","Claude Opus 5.5 ($4/$20) / Gemini 4 Carbon ($4/$20)","< 15 sec multi-relay failover","https://jvlangai.com/alive?utm_source=github-pages&utm_medium=failover&utm_campaign=g1030-20"
+"Virtual Card Declined / WildCard Halted","ChatGPT Plus / Claude Pro Direct","Verified Direct Recharge & Managed Accounts (¥88–¥295)","Same-day activation without foreign card","https://jvlangai.com/gpt-recharge?utm_source=github-pages&utm_medium=failover&utm_campaign=g1030-20"
+"Relay Sudden Outage (413/776 Offline)","Single Unverified Relay","Dual-Active Top Verified Relays (361/776 Live 46.5%)","Check green badge before top-up","https://jvlangai.com/stations?utm_source=github-pages&utm_medium=failover&utm_campaign=g1030-20"
+"Prompt Cache Miss / Bill Explosion","Uncached 1M Context Loop","Cache-Passthrough Verified Relay + ROI Audit","Saves 65%–85% monthly input spend","https://jvlangai.com/tools/cache-roi-calc?utm_source=github-pages&utm_medium=failover&utm_campaign=g1030-20"

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="44" width="380" height="38" rx="19" fill="#10b981" fill-opacity="0.18" stroke="#34d399"/>
+  <text x="70" y="69" fill="#6ee7b7" font-family="system-ui,Segoe UI,sans-serif" font-size="18" font-weight="700">2026-12-12 LIVE BENCHMARK · 361/776 LIVE</text>
+  <text x="48" y="148" fill="#ffffff" font-family="system-ui,Segoe UI,sans-serif" font-size="48" font-weight="800">Prompt Caching ROI Calculator</text>
+  <text x="48" y="202" fill="#93c5fd" font-family="system-ui,Segoe UI,sans-serif" font-size="28" font-weight="600">GPT-6.3 / 6.2 Astra · Claude Opus &amp; Sonnet 5.5 · Gemini 4</text>
+  <rect x="48" y="248" width="350" height="220" rx="16" fill="#0f172a" stroke="#334155"/>
+  <text x="72" y="294" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="20">85% Cache Hit Savings</text>
+  <text x="72" y="366" fill="#34d399" font-family="system-ui,sans-serif" font-size="60" font-weight="800">-76.5%</text>
+  <text x="72" y="416" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="18">Claude Opus/Sonnet 5.5 input cost</text>
+  <rect x="424" y="248" width="350" height="220" rx="16" fill="#0f172a" stroke="#334155"/>
+  <text x="448" y="294" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="20">Relay Survival Telemetry</text>
+  <text x="448" y="366" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="60" font-weight="800">46.5%</text>
+  <text x="448" y="416" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="18">361 online / 413 offline warning</text>
+  <rect x="800" y="248" width="352" height="220" rx="16" fill="#0f172a" stroke="#334155"/>
+  <text x="824" y="294" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="20">1M Context Floor</text>
+  <text x="824" y="366" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="56" font-weight="800">$0.05/M</text>
+  <text x="824" y="416" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="18">DeepSeek V4.1 vs $8 GPT-6.3 Astra</text>
+  <text x="48" y="558" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="22" font-weight="600">Verify live cache-passthrough relays &amp; rates: jvlangai.com/tools/cache-roi-calc</text>
+</svg>
