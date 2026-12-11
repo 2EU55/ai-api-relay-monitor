@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Copilot 12月14日停服 6 模型 + AI Credits 限流倒计时 3 天：360 家在线绿灯站 BYOK 省钱实测表</title>
+  <meta name="description" content="GitHub Copilot 2026-12-14 批量停服 Claude Fable 5、Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6 与 Kimi K3（无继任断供），叠加 AI Credits 按量计费与 Token Guardrails 限流。巨浪 AI 12-11 实测 775 站仅 360 在线（46.5%），附 BYOK 与合规云替代实测表。" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="GitHub Copilot 12月14日停服 6 模型 + AI Credits 限流倒计时 3 天：360 家绿灯站 BYOK 实测表" />
+  <meta property="og:description" content="775 站仅 360 在线（46.5%），Kimi K3 断供、Fable 5.2 企业不自动开。切 BYOK + 合规云白轨最高省 60%，充前必查绿灯。" />
+  <meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-copilot-dec14-6models-sunset-2026-1200x630.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/hot-copilot-dec14-6models-sunset-2026-zh.html" />
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;max-width:980px;margin:0 auto;padding:24px 18px;line-height:1.7;color:#0f172a;background:#f8fafc}
+    .card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:24px;margin-bottom:20px;box-shadow:0 2px 10px rgba(15,23,42,.04)}
+    .badge{display:inline-block;background:#dc2626;color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+    h1{font-size:26px;line-height:1.35;margin:6px 0 12px}
+    h2{font-size:20px;margin:22px 0 12px;border-left:4px solid #2563eb;padding-left:10px}
+    .lead{background:#eff6ff;border-left:4px solid #2563eb;padding:14px 16px;font-weight:600;border-radius:8px;font-size:16px}
+    table{width:100%;border-collapse:collapse;font-size:14px;margin:14px 0}
+    th,td{border:1px solid #cbd5e1;padding:10px;text-align:left;vertical-align:top}
+    th{background:#0f172a;color:#fff}
+    tr:nth-child(even){background:#f8fafc}
+    .cta-box{background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;padding:22px;border-radius:14px;text-align:center}
+    .cta-btn{display:inline-block;background:#22c55e;color:#052e16;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;margin:8px 6px}
+    .cta-btn-sec{display:inline-block;background:#38bdf8;color:#082f49;font-weight:700;padding:10px 18px;border-radius:10px;text-decoration:none;margin:8px 6px}
+    .lang-nav{font-size:13px;margin-bottom:14px;color:#475569}
+    .lang-nav a{color:#2563eb;margin-right:12px;text-decoration:none;font-weight:600}
+    img.hero{width:100%;height:auto;border-radius:12px;border:1px solid #cbd5e1;margin:12px 0}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "GitHub Copilot 12月14日停服 6 模型 + AI Credits 限流倒计时 3 天：360 家在线绿灯站 BYOK 省钱实测表",
+        "datePublished": "2026-12-11T22:50:00+08:00",
+        "dateModified": "2026-12-11T22:50:00+08:00",
+        "author": {"@type": "Organization", "name": "巨浪 AI (jvlangai.com)", "url": "https://jvlangai.com"},
+        "image": {"@type": "ImageObject", "url": "https://2eu55.github.io/ai-api-relay-monitor/assets/discover-copilot-dec14-6models-sunset-2026-1200x630.svg", "width": 1200, "height": 630}
+      },
+      {
+        "@type": "Dataset",
+        "name": "2026-12-11 巨浪 AI 775 家 API 中转站存活率与 Copilot 12/14 停服替代报价",
+        "description": "775 家监控站仅 360 在线（46.5%），415 家失联；覆盖 Kimi K3、Claude Haiku/Sonnet 5.5、Gemini 3.8 Flash、Grok 4.6/4.7 与 GPT-6.1 Sol 真实绿灯报价。",
+        "url": "https://jvlangai.com/alive"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type":"Question","name":"Copilot 12月14日停服后还能用 Claude Haiku 4.5 吗？","acceptedAnswer":{"@type":"Answer","text":"仅个人年付套餐保留 Haiku 4.5，其余席位统一切至 Haiku 5.5；Kimi K3 暂无官方继任将直接断供。"}},
+          {"@type":"Question","name":"为什么账户里还有 AI Credits 余额仍被限流？","acceptedAnswer":{"@type":"Answer","text":"Copilot 叠加了动态 Token Guardrails 护栏，高并发 Agent 会先于余额耗尽触发限流，建议用 Cline/Roo Code BYOK 分流。"}},
+          {"@type":"Question","name":"企业版 Claude Fable 5 会自动切到 Fable 5.2 吗？","acceptedAnswer":{"@type":"Answer","text":"不会，必须由组织管理员手动开启并确认数据留存条款，否则 12 月 14 日工作流会中断。"}},
+          {"@type":"Question","name":"切 BYOK 接中转站怎么防跑路和假低价？","acceptedAnswer":{"@type":"Answer","text":"全网 775 站已有 415 家失联（53.5%），充前务必在 jvlangai.com/alive 查今日绿灯并先试充 10-30 元。"}},
+          {"@type":"Question","name":"个人不想折腾 API Key 怎么最省心？","acceptedAnswer":{"@type":"Answer","text":"可直接走 jvlangai.com/gpt-recharge 成品号通道（¥46 起 / Claude Pro ¥295 / Go ¥50），或国内合规云白轨。"}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="lang-nav">
+    版本切换：<strong>中文开发者精简版</strong> |
+    <a href="./hot-copilot-dec14-6models-sunset-2026-en.html">Global English</a> |
+    <a href="./hot-copilot-dec14-6models-sunset-2026-eea.html">EEA Europe (DE/FR/EN · VAT &amp; DSGVO)</a> |
+    <a href="./index.html">返回总枢纽</a>
+  </div>
+  <div class="card">
+    <span class="badge">倒计时 3 天 · 2026-12-11 巨浪 AI 实时探针</span>
+    <h1>GitHub Copilot 12月14日批量停服 6 模型 + AI Credits 按量限流：360 家绿灯站 BYOK 替代成本实测表</h1>
+    <div class="lead">结论速览：Copilot 12月14日停6模型且改按量限流；775站仅360在线，转BYOK省60%，充前查绿灯。</div>
+    <img class="hero" src="./assets/discover-copilot-dec14-6models-sunset-2026-1200x630.svg" width="1200" height="630" alt="GitHub Copilot 12月14日停服6模型与360家绿灯站BYOK报价对比" />
+
+    <h2>一、Copilot 12/14 停服 6 模型 vs 巨浪 AI 360 家在线绿灯站实测对比</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>12/14 停服模型与影响</th>
+          <th>官方继任与按量规则</th>
+          <th>12-11 独立在线站数</th>
+          <th>清洗后中位报价（/1M Token）</th>
+          <th>买单避坑建议</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Kimi K3</strong>（直接断供）</td><td>暂无继任（TBA），绑定 Agent 直接报错</td><td>161 站（389 报价）</td><td>中位 $11.00 / $55.00（官价 $3/$15）</td><td>野站人民币/倍率混标严重，优先阿里云百炼或直连</td></tr>
+        <tr><td><strong>Claude Haiku 4.5 / Fable 5</strong></td><td>仅年付保留 4.5；Fable 5.2 企业不自动开启</td><td>Haiku 5.5 68 站 · Sonnet 5.5 156 站</td><td>Haiku $0.15/$0.75 · Sonnet $2.80/$13.00</td><td>Cline/Roo Code BYOK 接 5.5 系列 + 缓存读 $0.01/M</td></tr>
+        <tr><td><strong>Gemini 3.8 Flash / 4 Argon</strong></td><td>切 Gemini 4 Hydrogen/Carbon；3.8 Flash 元旦翻倍</td><td>3.8 Flash 167 站 · 4 Argon 123 站</td><td>$0.75/$3.75 · $2.00/$10.00</td><td>批量扫描改 DeepSeek V4.1 Flash（108 站，$1/$4）</td></tr>
+        <tr><td><strong>Grok 4.6</strong>（停服）</td><td>自动切 Grok 4.7（>200K 上下文双倍计费）</td><td>4.6 106 站 · 4.7 79 站</td><td>4.6 $1.20/$5.29 · 4.7 $2.00/$6.00</td><td>大仓重构防翻倍扣 Credits，可配 GPT-6.1 Sol（107 站）</td></tr>
+        <tr><td><strong>合规云白轨 + 成品号</strong></td><td>Pro $10 / Business $19 / Ent $39 + 限流护栏</td><td>360 绿灯站 + 阿里/腾讯白轨</td><td>阿里/腾讯开票；成品号 ¥46 起 / Pro ¥295</td><td>企业走合规云主线 + 绿灯备线；个人直走 /gpt-recharge</td></tr>
+      </tbody>
+    </table>
+
+    <h2>二、4 步无缝迁移实操（每步首句可直接摘录）</h2>
+    <ol>
+      <li><strong>第一步：在 2026 年 12 月 14 日前全面排查 `.github/` 自定义 Agent 与 VS Code 固定模型配置，立即替换即将断供的 Kimi K3 与 Fable 5。</strong> 企业版 Fable 5.2 不会自动开启，需管理员后台手动签署数据留存协议。</li>
+      <li><strong>第二步：高频编码团队将重度 Agent 任务分流至 Cline / Roo Code 的 BYOK 链路，摆脱 Copilot AI Credits 超额与 Token Guardrails 限流。</strong> 保留 Copilot 做无限行内补全，重度多轮改造切 BYOK 接 Claude 5.5/GPT-6.1 Sol 可省 45%~60%。</li>
+      <li><strong>第三步：国内开发团队优先采用「阿里云百炼 / 腾讯云白轨主线 + 巨浪 AI 绿灯中转备线」双活架构，杜绝外币卡拒付与单点 429。</strong> 阿里云百炼 Coding Plan（<a href="https://jvlangai.com/go/aliyun-coding-plan" rel="noopener">直达白轨</a>）与腾讯云（<a href="https://jvlangai.com/go/tencent-cloud-cps" rel="noopener">直达白轨</a>）均支持公对公开票。</li>
+      <li><strong>第四步：个人轻量用户直接通过成品号通道零配置上车，避免在野站大额囤余额踩中 53.5% 失联雷区。</strong> 充值任何中转站前先查 <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=copilot_dec14" rel="noopener">jvlangai.com/alive</a> 当日绿灯，首次试充严控 10~30 元。</li>
+    </ol>
+
+    <h2>三、巨浪 AI 2026-12-11 独家探针 5 大实测细节</h2>
+    <ul>
+      <li><strong>全网存活率仅 46.5%（360/775）</strong>：415 家中转站当前失联，本周新增失联 2 家（清风阁API `api.996444.cn`、LinkAPI `linkapi.ai`）。</li>
+      <li><strong>Kimi K3 虽有 161 站在线但报价口径最乱</strong>：389 条报价中位 $11/$55 远高于官价 $3/$15，因野站混标人民币与高倍率。</li>
+      <li><strong>Claude Sonnet 5.5 铺货 156 站（43.3%）成最大承接池</strong>：搭配 Haiku 5.5（68 站，缓存读 $0.01/M）完美平替 Copilot Agent。</li>
+      <li><strong>Gemini 3.8 Flash 与 Grok 4.7 站间倍率差超万倍</strong>：最低 $0.015/M 到最高 $375/M，下单前必核分组倍率。</li>
+      <li><strong>欧洲 EEA 团队面临 19%~25% VAT + Fable 5.2 法务评审双重阻力</strong>：转向 EU ZDR BYOK 端点可同步降本合规。</li>
+    </ul>
+
+    <h2>四、高频买家 FAQ（5 问）</h2>
+    <p><strong>Q1：12 月 14 日后还能在 Copilot 里用 Claude Haiku 4.5 吗？</strong><br/>仅个人年付套餐保留，其余月付/Business/Enterprise 统一切至 Haiku 5.5，Kimi K3 无继任直接断供。</p>
+    <p><strong>Q2：账户里还有 AI Credits 余额，为什么仍报限流？</strong><br/>Copilot 叠加了 Token Guardrails 动态护栏，高并发 Agent 会先于余额耗尽触发限流，需用 BYOK 分流。</p>
+    <p><strong>Q3：企业版 Fable 5 会自动切到 Fable 5.2 吗？</strong><br/>不会，必须管理员手动开启并确认数据留存条款，否则 12 月 14 日起依赖工作流将报错。</p>
+    <p><strong>Q4：切 BYOK 接中转站如何避坑跑路站？</strong><br/>充前先在 <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=copilot_dec14">jvlangai.com/alive</a> 核验 360 家今日在线绿灯站，优先合作绿灯站（如 Sidrune AI）并小额试充 10~30 元。</p>
+    <p><strong>Q5：不想折腾 API Key 怎么最省心？</strong><br/>直接前往 <a href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=copilot_dec14">jvlangai.com/gpt-recharge</a> 选购成品号（¥46 起 / Claude Pro ¥295 / Go ¥50）。</p>
+  </div>
+
+  <div class="cta-box">
+    <h2 style="color:#fff;border:none;padding:0;margin:0 0 10px">充前先查今日绿灯 · 避开 415 家失联雷区</h2>
+    <p style="margin:0 0 14px;color:#cbd5e1">每日自动探测 775 家中转站在线状态与真实分组倍率（2026-12-11：360 在线 / 415 失联）</p>
+    <a class="cta-btn" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=copilot_dec14">立刻查 360 家今日在线绿灯榜 →</a>
+    <a class="cta-btn-sec" href="https://jvlangai.com/?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=copilot_dec14">全站模型实时比价首页</a>
+    <a class="cta-btn-sec" href="https://jvlangai.com/gpt-recharge?utm_source=github_pages&utm_medium=hot_zh&utm_campaign=copilot_dec14">成品号 ¥46 起免折腾</a>
+  </div>
+</body>
+</html>

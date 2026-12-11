@@ -1,0 +1,17 @@
+model_slug,provider,official_input_usd_1m,official_output_usd_1m,cache_read_usd_1m,offpeak_input_usd_1m,offpeak_output_usd_1m,online_relays_2026_12_11,pricing_alert,live_green_check_url
+gemini-3-8-flash,Google,0.75,3.75,0.075,,,209,"Doubles to $1.50/$7.50 + cache storage $1.00/M/h on 2027-01-01",https://jvlangai.com/models/gemini-3-8-flash?utm_source=gh_csv&utm_campaign=g1030-28
+gemini-4-argon,Google,4.00,20.00,0.40,,,157,"Doubled on 2026-12-01; auto-routing to Gemini 4 Carbon mid-Dec",https://jvlangai.com/models/gemini-4-argon?utm_source=gh_csv&utm_campaign=g1030-28
+gemini-3-1-pro,Google,2.00,12.00,0.20,,,175,"<=200K tier; >200K billed at $4.00/$18.00",https://jvlangai.com/models/gemini-3-1-pro?utm_source=gh_csv&utm_campaign=g1030-28
+claude-opus-5-5,Anthropic,5.00,25.00,0.50,,,235,"Verify official Bedrock/Vertex vs reverse-pool groups before deposit",https://jvlangai.com/models/claude-opus-5-5?utm_source=gh_csv&utm_campaign=g1030-28
+claude-sonnet-5-5,Anthropic,3.00,15.00,0.30,,,201,"Highest coding demand; check 30d green uptime on /alive",https://jvlangai.com/models/claude-sonnet-5-5?utm_source=gh_csv&utm_campaign=g1030-28
+gpt-6-2-astra,OpenAI,8.00,40.00,0.40,,,0,"New Dec 2026 flagship (-20% vs GPT-6 Astra $10/$50); watch relay onboarding",https://jvlangai.com/alive?utm_source=gh_csv&utm_campaign=g1030-28
+gpt-6-2-sol,OpenAI,2.00,10.00,0.20,,,0,"New Dec 2026 workhorse; compare vs GPT-6.1 Sol (131 live relays)",https://jvlangai.com/alive?utm_source=gh_csv&utm_campaign=g1030-28
+deepseek-v4-pro,DeepSeek,1.32,3.96,0.044,0.66,1.98,189,"50% off-peak window; audit relay cache-hit multiplier",https://jvlangai.com/models/deepseek-v4-pro?utm_source=gh_csv&utm_campaign=g1030-28
+deepseek-v4-1-flash,DeepSeek,0.30,1.20,0.006,0.15,0.60,137,"Top low-cost Gemini 3.8 Flash replacement; $0.006 cache read",https://jvlangai.com/models/deepseek-v4-1-flash?utm_source=gh_csv&utm_campaign=g1030-28
+glm-5-3,Zhipu,1.40,4.40,0.26,,,205,"1M context window; check Aliyun/Tencent compliant plans",https://jvlangai.com/models/glm-5-3?utm_source=gh_csv&utm_campaign=g1030-28
+glm-5-3-flash,Zhipu,0.15,0.50,0.03,,,179,"Budget coding & agent loop replacement",https://jvlangai.com/models/glm-5-3-flash?utm_source=gh_csv&utm_campaign=g1030-28
+kimi-k3,Moonshot,3.00,15.00,0.30,,,204,"1M flat pricing; successor Kimi K3.1 Pro at $2.00/$10.00",https://jvlangai.com/models/kimi-k3?utm_source=gh_csv&utm_campaign=g1030-28
+grok-4-7,xAI,2.00,6.00,0.50,,,104,"<=200K tier; >200K doubles to $4.00/$12.00",https://jvlangai.com/models/grok-4-7?utm_source=gh_csv&utm_campaign=g1030-28
+qwen3-8-max,Alibaba,2.00,6.00,0.20,,,138,"Intl $2/$6; Beijing $1.65/$4.95; compliant Bailian CPS available",https://jvlangai.com/models/qwen3-8-max?utm_source=gh_csv&utm_campaign=g1030-28
+qwen3-8-flash,Alibaba,0.15,0.47,0.015,,,101,"Top compliant China/APAC replacement for Gemini 3.8 Flash",https://jvlangai.com/models/qwen3-8-flash?utm_source=gh_csv&utm_campaign=g1030-28
+gpt-6-luna,OpenAI,0.10,0.50,0.01,,,97,"Ultra-low-cost batch/agent alternative to Gemini 3.8 Flash",https://jvlangai.com/models/gpt-6-luna?utm_source=gh_csv&utm_campaign=g1030-28

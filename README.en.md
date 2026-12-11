@@ -1,5 +1,7 @@
 # AI API Relay Uptime Monitor & Public Pricing Benchmark (2026-12-11)
 
+- **2026-12-11 Featured**: [Gemini 3.8 Flash Jan-1 Price Double Calculator (EN/DE/FR/ZH)](https://2eu55.github.io/ai-api-relay-monitor/gemini-jan1-price-double-2027-en.html) · [16 Flagship Models Dec 2026 Open CSV Benchmark](https://2eu55.github.io/ai-api-relay-monitor/flagship-16-models-2026-dec-en.html) (`data/2026-12-flagship-official-vs-relay-summary.csv`)
+
 [![Daily Monitor](https://img.shields.io/badge/Monitored-775%20Providers-blue?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![Alive](https://img.shields.io/badge/Online-360%20(46.5%25)-brightgreen?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![Down Alert](https://img.shields.io/badge/3%2B%20Days%20Down-413%20Providers-red?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)

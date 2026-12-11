@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#132347"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="redTag" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="greenCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="44" y="38" width="370" height="38" rx="19" fill="url(#redTag)"/>
+  <text x="229" y="63" fill="#ffffff" font-family="Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" text-anchor="middle">3-DAY ALERT · 2026-12-14 COPILOT SUNSET</text>
+  <text x="1156" y="63" fill="#94a3b8" font-family="Segoe UI,PingFang SC,sans-serif" font-size="18" font-weight="600" text-anchor="end">JVLANGAI.COM · DEC 11 LIVE PROBE</text>
+
+  <text x="44" y="132" fill="#ffffff" font-family="Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="40" font-weight="800">GitHub Copilot 12/14 Retires 6 Models</text>
+  <text x="44" y="180" fill="#38bdf8" font-family="Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="700">+ AI Credits Billing &amp; Token Guardrails vs. 360/775 Live BYOK Relays</text>
+
+  <!-- Left panel: 6 Retiring Models -->
+  <rect x="44" y="212" width="540" height="310" rx="16" fill="#111c33" stroke="#334155" stroke-width="2"/>
+  <text x="70" y="250" fill="#fca5a5" font-family="Segoe UI,PingFang SC,sans-serif" font-size="22" font-weight="700">6 Models Retiring Dec 14, 2026</text>
+  <line x1="70" y1="266" x2="558" y2="266" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="70" y="302" fill="#ffffff" font-family="Segoe UI,sans-serif" font-size="19" font-weight="700">1. Kimi K3</text>
+  <text x="558" y="302" fill="#f87171" font-family="Segoe UI,sans-serif" font-size="18" font-weight="700" text-anchor="end">NO SUCCESSOR (TBA) · 161 Live Relays</text>
+
+  <text x="70" y="344" fill="#ffffff" font-family="Segoe UI,sans-serif" font-size="19" font-weight="700">2. Claude Fable 5</text>
+  <text x="558" y="344" fill="#fbbf24" font-family="Segoe UI,sans-serif" font-size="18" font-weight="700" text-anchor="end">Fable 5.2 Manual Admin Opt-In (DSGVO)</text>
+
+  <text x="70" y="386" fill="#ffffff" font-family="Segoe UI,sans-serif" font-size="19" font-weight="700">3. Claude Haiku 4.5</text>
+  <text x="558" y="386" fill="#cbd5e1" font-family="Segoe UI,sans-serif" font-size="18" text-anchor="end">→ Haiku 5.5 (68 Live · $0.15/$0.75 med)</text>
+
+  <text x="70" y="428" fill="#ffffff" font-family="Segoe UI,sans-serif" font-size="19" font-weight="700">4. Gemini 3.8 Flash</text>
+  <text x="558" y="428" fill="#fbbf24" font-family="Segoe UI,sans-serif" font-size="18" text-anchor="end">167 Live · +100% Official Hike Jan 1</text>
+
+  <text x="70" y="470" fill="#ffffff" font-family="Segoe UI,sans-serif" font-size="19" font-weight="700">5. Gemini 4 Argon</text>
+  <text x="558" y="470" fill="#cbd5e1" font-family="Segoe UI,sans-serif" font-size="18" text-anchor="end">→ 4 Carbon (123 Live · $2/$10 med)</text>
+
+  <text x="70" y="510" fill="#ffffff" font-family="Segoe UI,sans-serif" font-size="19" font-weight="700">6. Grok 4.6</text>
+  <text x="558" y="510" fill="#cbd5e1" font-family="Segoe UI,sans-serif" font-size="18" text-anchor="end">→ Grok 4.7 (79 Live · &gt;200K 2x Risk)</text>
+
+  <!-- Right panel: Live Probe KPIs -->
+  <rect x="612" y="212" width="544" height="145" rx="16" fill="url(#greenCard)" stroke="#10b981" stroke-width="2"/>
+  <text x="640" y="250" fill="#a7f3d0" font-family="Segoe UI,PingFang SC,sans-serif" font-size="20" font-weight="700">DEC 11 LIVE GATEWAY UPTIME (775 PROBED)</text>
+  <text x="640" y="308" fill="#ffffff" font-family="Segoe UI,sans-serif" font-size="52" font-weight="800">360 / 775</text>
+  <text x="905" y="294" fill="#6ee7b7" font-family="Segoe UI,sans-serif" font-size="28" font-weight="800">46.5% LIVE</text>
+  <text x="905" y="324" fill="#fecaca" font-family="Segoe UI,sans-serif" font-size="18" font-weight="700">415 Offline (53.5%)</text>
+
+  <rect x="612" y="377" width="544" height="145" rx="16" fill="#172554" stroke="#3b82f6" stroke-width="2"/>
+  <text x="640" y="414" fill="#93c5fd" font-family="Segoe UI,PingFang SC,sans-serif" font-size="20" font-weight="700">BYOK + EU-ZDR MIGRATION SAVINGS</text>
+  <text x="640" y="458" fill="#ffffff" font-family="Segoe UI,sans-serif" font-size="24" font-weight="800">Claude Sonnet 5.5: 156 Live Relays (43.3%)</text>
+  <text x="640" y="492" fill="#e2e8f0" font-family="Segoe UI,sans-serif" font-size="19">Prompt Cache $0.01–$0.10/M · Save 45%–60% vs Overages</text>
+
+  <!-- Footer CTA bar -->
+  <rect x="44" y="544" width="1112" height="54" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="72" y="578" fill="#38bdf8" font-family="Segoe UI,PingFang SC,sans-serif" font-size="21" font-weight="800">Verify Today's 360 Green-Light Relays: https://jvlangai.com/alive</text>
+  <text x="1128" y="578" fill="#94a3b8" font-family="Segoe UI,sans-serif" font-size="18" font-weight="600" text-anchor="end">DE 19% · FR 20% · SE 25% VAT Audited</text>
+</svg>
