@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg2)"/>
+  <rect x="48" y="42" width="1104" height="546" rx="20" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="84" y="106" fill="#c084fc" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">JVLANG AI · 2026-12-12 1M-CONTEXT FLAGSHIP PRICING &amp; CACHE AUDIT</text>
+  <text x="84" y="166" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="40" font-weight="800">12 Flagships With 1M–1.05M Context Window</text>
+  <text x="84" y="214" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="24">GPT-6.2 · Gemini 4 (4 Editions) · Claude Fable 5.2 / Opus 5.5 · Qwen4 Max · GLM 5.4 · MiniMax M4</text>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="84" y="252" width="1032" height="222" rx="14" fill="#1e293b" stroke="#475569"/>
+    <text x="112" y="294" fill="#38bdf8" font-size="21" font-weight="700">MODEL (OFFICIAL OPENROUTER USD / 1M IN · OUT)</text>
+    <text x="720" y="294" fill="#4ade80" font-size="21" font-weight="700">CONTEXT</text>
+    <text x="890" y="294" fill="#fbbf24" font-size="21" font-weight="700">10-TURN 300K (10% CACHE)</text>
+    <line x1="112" y1="312" x2="1088" y2="312" stroke="#334155"/>
+    <text x="112" y="346" fill="#f8fafc" font-size="20">GPT-6.2 Astra / Claude Fable 5.2  ($8.00 / $40.00)</text>
+    <text x="720" y="346" fill="#e2e8f0" font-size="20">1.05M / 1M</text>
+    <text x="890" y="346" fill="#f87171" font-size="20">$6.48 / session</text>
+
+    <text x="112" y="384" fill="#f8fafc" font-size="20">Gemini 4 Neon ($3/$15) · GPT-6.2 Sol ($2/$10)</text>
+    <text x="720" y="384" fill="#e2e8f0" font-size="20">1.00M / 1.05M</text>
+    <text x="890" y="384" fill="#fbbf24" font-size="20">$1.62–$2.43 / session</text>
+
+    <text x="112" y="422" fill="#f8fafc" font-size="20">Qwen4 Max ($1.425/$4.275) · GLM 5.4 ($1.4/$4.4)</text>
+    <text x="720" y="422" fill="#e2e8f0" font-size="20">1.00M / 1.05M</text>
+    <text x="890" y="422" fill="#4ade80" font-size="20">$1.02–$1.04 / session</text>
+
+    <text x="112" y="460" fill="#f8fafc" font-size="20">MiniMax M4 ($0.8/$3.1) · DeepSeek V4.1 Flash ($0.045/$0.25)</text>
+    <text x="720" y="460" fill="#e2e8f0" font-size="20">1.00M / 1.05M</text>
+    <text x="890" y="460" fill="#4ade80" font-size="20">$0.04–$0.61 / session</text>
+  </g>
+  <text x="84" y="534" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="22">Live Relay Prices &amp; 361/776 Online Audit: https://jvlangai.com/models  |  https://jvlangai.com/alive</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg1)"/>
+  <rect x="48" y="42" width="1104" height="546" rx="20" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="84" y="106" fill="#38bdf8" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">JVLANG AI · 2026-12-12 LIVE BENCHMARK (776 RELAYS AUDITED · 46.5% ONLINE)</text>
+  <text x="84" y="166" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="800">AI Subscription vs 2026-12 Flagship API</text>
+  <text x="84" y="214" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="26">ChatGPT Plus / Claude Pro / Codex vs GPT-6.2 Sol &amp; Gemini 4 · EEA VAT (DE 19% / FR 20%)</text>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="84" y="255" width="320" height="205" rx="14" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+    <text x="108" y="295" fill="#4ade80" font-size="20" font-weight="700">TRACK 1 · FIXED PLAN</text>
+    <text x="108" y="340" fill="#ffffff" font-size="34" font-weight="800">¥88–¥295 / mo</text>
+    <text x="108" y="378" fill="#cbd5e1" font-size="18">ChatGPT Plus ¥163 · Claude Pro ¥295</text>
+    <text x="108" y="406" fill="#cbd5e1" font-size="18">Codex $500 Credit Pack ¥88</text>
+    <text x="108" y="438" fill="#94a3b8" font-size="16">Best for &lt;45 req/day · Zero billing spikes</text>
+
+    <rect x="440" y="255" width="320" height="205" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+    <text x="464" y="295" fill="#38bdf8" font-size="20" font-weight="700">TRACK 2 · PAY-AS-YOU-GO API</text>
+    <text x="464" y="340" fill="#ffffff" font-size="34" font-weight="800">$1.4–$8 / 1M</text>
+    <text x="464" y="378" fill="#cbd5e1" font-size="18">GPT-6.2 Sol $2/$10 · Gemini 4 H2 $1.5/$7.5</text>
+    <text x="464" y="406" fill="#cbd5e1" font-size="18">Qwen4 Max $1.425/$4.275 · Opus 5.5 $4/$20</text>
+    <text x="464" y="438" fill="#94a3b8" font-size="16">1M+ Context · No 5h rolling cap</text>
+
+    <rect x="796" y="255" width="320" height="205" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+    <text x="820" y="295" fill="#fbbf24" font-size="20" font-weight="700">RELAY SURVIVAL ALERT</text>
+    <text x="820" y="340" fill="#ffffff" font-size="34" font-weight="800">361 / 776 (46.5%)</text>
+    <text x="820" y="378" fill="#cbd5e1" font-size="18">413 Relays Offline ≥3 Days</text>
+    <text x="820" y="406" fill="#cbd5e1" font-size="18">30% Cache Markup = +140% Hidden Tax</text>
+    <text x="820" y="438" fill="#94a3b8" font-size="16">Verify live green light before top-up</text>
+  </g>
+  <text x="84" y="530" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="22">Live Audit &amp; 40+ Instant Plans: https://jvlangai.com/gpt-recharge  |  https://jvlangai.com/alive</text>
+</svg>
