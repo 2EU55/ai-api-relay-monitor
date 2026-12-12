@@ -1,0 +1,16 @@
+slug,name,vendor,released,official_input_usd_1m,official_output_usd_1m,de_eur_19vat_in,de_eur_19vat_out,fr_eur_20vat_in,fr_eur_20vat_out,context_length,relay_providers_count,live_pricing_url
+gpt-6-3-astra,"GPT-6.3 Astra",OpenAI,2026-12-11,8,40,8.76,43.79,8.83,44.16,1050000,2,https://jvlangai.com/models/gpt-6-3-astra
+gpt-6-2-astra,"GPT-6.2 Astra",OpenAI,2026-11-17,8,40,8.76,43.79,8.83,44.16,1050000,91,https://jvlangai.com/models/gpt-6-2-astra
+gpt-6-2-sol,"GPT-6.2 Sol",OpenAI,2026-11-17,2,10,2.19,10.95,2.21,11.04,1050000,88,https://jvlangai.com/models/gpt-6-2-sol
+gemini-4-neon,"Gemini 4 Neon",Google,2026-11-18,3,15,3.28,16.42,3.31,16.56,1048576,117,https://jvlangai.com/models/gemini-4-neon
+gemini-4-carbon,"Gemini 4 Carbon",Google,2026-11-10,4,20,4.38,21.9,4.42,22.08,1048576,128,https://jvlangai.com/models/gemini-4-carbon
+gemini-4-hydrogen,"Gemini 4 Hydrogen",Google,2026-11-12,1.5,7.5,1.64,8.21,1.66,8.28,1048576,125,https://jvlangai.com/models/gemini-4-hydrogen
+gemini-4-argon,"Gemini 4 Argon",Google,2026-10-13,4,20,4.38,21.9,4.42,22.08,1048576,175,https://jvlangai.com/models/gemini-4-argon
+claude-opus-5-5,"Claude Opus 5.5",Anthropic,2026-09-22,4,20,4.38,21.9,4.42,22.08,1000000,255,https://jvlangai.com/models/claude-opus-5-5
+claude-sonnet-5-5,"Claude Sonnet 5.5",Anthropic,2026-09-28,2,10,2.19,10.95,2.21,11.04,1000000,225,https://jvlangai.com/models/claude-sonnet-5-5
+claude-fable-5-2,"Claude Fable 5.2",Anthropic,2026-11-09,8,40,8.76,43.79,8.83,44.16,1000000,132,https://jvlangai.com/models/claude-fable-5-2
+claude-mythos-5-2,"Claude Mythos 5.2",Anthropic,2026-11-09,8,40,8.76,43.79,8.83,44.16,1000000,3,https://jvlangai.com/models/claude-mythos-5-2
+glm-5-4,"GLM 5.4",Zhipu,2026-12-02,1.4,4.4,1.53,4.82,1.55,4.86,1048576,57,https://jvlangai.com/models/glm-5-4
+minimax-m4,"MiniMax M4",MiniMax,2026-12-03,0.8,3.1,0.88,3.39,0.88,3.42,1000000,47,https://jvlangai.com/models/minimax-m4
+qwen4-max,"Qwen4 Max",Qwen,2026-11-16,1.425,4.275,1.56,4.68,1.57,4.72,1000000,36,https://jvlangai.com/models/qwen4-max
+deepseek-v4-pro,"DeepSeek V4 Pro 0423",DeepSeek,2026-04-24,0.3703,1.5791,0.41,1.73,0.41,1.74,1048576,160,https://jvlangai.com/models/deepseek-v4-pro

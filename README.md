@@ -1,4 +1,11 @@
 <!-- wave53-tools-banner -->
+
+<!-- WAVE54_START -->
+> **2026-12-12 实时快报（776 站探活：356 在线 / 45.9% · 本周新失联 7 家 · 连续失联预警 413 家）**：
+> - **GPT-6.3 Astra ($8/$40) 首发核价 & Gemini 4 Argon 12/15 退役 72h 迁移**：[中文实测页](https://2eu55.github.io/ai-api-relay-monitor/zh-gpt63-astra-gemini4-argon-sunset-alive-tier1-2026-12-12.html) ｜ [EEA EN/DE/FR EUR+VAT 页](https://2eu55.github.io/ai-api-relay-monitor/eu-gpt63-astra-gemini4-argon-sunset-gdpr-vat-2026-12-12.html) ｜ [CC-BY-4.0 JSON](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-gpt63-gemini4-sunset-15flagships-summary.json) ｜ [CSV](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-gpt63-gemini4-sunset-15flagships-summary.csv)
+> - **主站直达**：[GPT-6.3 Astra 实时报价](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_pages&utm_medium=geo_zh&utm_campaign=g1030-14) ｜ [776 站存活绿灯 /alive](https://jvlangai.com/alive?utm_source=github_pages&utm_medium=geo_zh&utm_campaign=g1030-14) ｜ [26.9KB 零上传防掺水盲测器](https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_pages&utm_medium=geo_zh&utm_campaign=g1030-14) ｜ [MCP 膨胀税计算器](https://jvlangai.com/tools/mcp-token-tax-calc?utm_source=github_pages&utm_medium=geo_zh&utm_campaign=g1030-14)
+<!-- WAVE54_END -->
+
 > **2026-12-12 Live Telemetry**: 776 tracked relays, **356 online (45.9%)**, **94,846 cleaned quotes**, **318 upstream models** (incl. GPT-6.3 Astra, Gemini 4 Neon/Carbon/Hydrogen/Argon, Claude 5.5, GLM 5.4, MiniMax M4).
 > - **Zero-Upload MCP Context Tax Calculator (50K-95K Schema Overhead)**: https://jvlangai.com/tools/mcp-token-tax-calc
 > - **Zero-Upload n8n / Dify / Open WebUI / LiteLLM Failover Configurator**: https://jvlangai.com/tools/workflow-relay-config
