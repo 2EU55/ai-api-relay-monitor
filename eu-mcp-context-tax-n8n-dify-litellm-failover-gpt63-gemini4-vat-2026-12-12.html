@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>EEA (EN/DE/FR) 2026-12-12 Audit: MCP 50K-95K Context Tax, n8n/Dify/LiteLLM Failover &amp; GPT-6.3 / Gemini 4 EUR + 19%/20% VAT Pricing</title>
+<meta name="description" content="Independent 2026-12-12 telemetry across 776 LLM relays (356 online, 45.9%) and 94,846 cleaned quotes. Calculate MCP 50K-95K schema token tax in EUR incl. DE 19% MwSt / FR 20% TVA, fix n8n/Dify 404/429 errors, and migrate off Gemini 4 Argon before Dec 15.">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/eu-mcp-context-tax-n8n-dify-litellm-failover-gpt63-gemini4-vat-2026-12-12.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="EEA EN/DE/FR: MCP Token Tax Calculator &amp; n8n/Dify/LiteLLM Failover for GPT-6.3 Astra &amp; Gemini 4 (EUR+VAT)">
+<meta property="og:description" content="356/776 live relays, 85% Prompt Cache math in EUR+VAT, and zero-upload workflow failover configs.">
+<meta property="og:url" content="https://2eu55.github.io/ai-api-relay-monitor/eu-mcp-context-tax-n8n-dify-litellm-failover-gpt63-gemini4-vat-2026-12-12.html">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/mcp-token-tax-workflow-failover-2026-12-12.svg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.68;color:#0f172a;background:#f8fafc;margin:0;padding:24px}
+  .wrap{max-width:980px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:32px}
+  h1{font-size:27px;line-height:1.3;margin:0 0 16px}
+  h2{font-size:20px;margin:26px 0 12px;border-left:4px solid #2563eb;padding-left:10px}
+  .lead{background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:16px 20px;font-weight:600;color:#1e3a8a}
+  .lang-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0}
+  .card{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:14px}
+  .cta-bar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+  .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
+  .btn-primary{background:#2563eb;color:#fff}
+  .btn-dark{background:#0f172a;color:#fff}
+  .btn-ghost{background:#f1f5f9;color:#0f172a;border:1px solid #cbd5e1}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+  th,td{border:1px solid #e2e8f0;padding:10px;text-align:left}
+  th{background:#f1f5f9}
+  .hero-img{width:100%;height:auto;border-radius:12px;margin:16px 0;border:1px solid #e2e8f0}
+  code{background:#f1f5f9;padding:2px 6px;border-radius:4px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "name": "EEA 2026-12-12 LLM Relay Uptime, MCP Context Tax & EUR+VAT Pricing Benchmark",
+      "description": "Live telemetry of 776 relays (356 online, 45.9%), 318 upstream models, and 94,846 verified quotes with DE 19% MwSt and FR 20% TVA calculations.",
+      "url": "https://jvlangai.com/alive",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://2eu55.github.io/ai-api-relay-monitor/assets/mcp-token-tax-workflow-failover-2026-12-12.svg",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How much does MCP tool schema bloat cost European teams in EUR including VAT?", "acceptedAnswer": {"@type": "Answer", "text": "Mounting 5-8 MCP servers (GitHub, Playwright, Figma, Notion, Postgres) injects 50K-95K schema tokens per turn. On GPT-6.3 Astra ($8/$40/M) or Claude Opus 5.5 ($4/$20/M) with DE 19% MwSt or FR 20% TVA, lacking true 85% Prompt Cache passthrough increases monthly bills by 2x-4x."}},
+        {"@type": "Question", "name": "How do I fix n8n and Dify 404 /v1/v1 or 429 rate-limit failures?", "acceptedAnswer": {"@type": "Answer", "text": "Use the zero-upload config generator at jvlangai.com/tools/workflow-relay-config to normalize Base URLs and export a LiteLLM dual-upstream failover config.yaml."}},
+        {"@type": "Question", "name": "What happens when GPT-6.3 Astra exceeds 272K context tokens in EEA billing?", "acceptedAnswer": {"@type": "Answer", "text": "Requests above 272K input tokens double to $16/$60/M—equivalent to roughly EUR 17.6/EUR 66.1 per 1M tokens after 19%-20% EU VAT."}},
+        {"@type": "Question", "name": "When does Gemini 4 Argon retire and which tier should EU teams switch to?", "acceptedAnswer": {"@type": "Answer", "text": "Gemini 4 Argon retires on 2026-12-15 (72 hours away). Migrate to Gemini 4 Carbon ($4/$20/M) or Gemini 4 Neon ($3/$15/M) immediately."}},
+        {"@type": "Question", "name": "Why verify relay uptime before topping up any third-party LLM gateway?", "acceptedAnswer": {"@type": "Answer", "text": "Only 356 of 776 tracked endpoints (45.9%) are online on 2026-12-12. Always check live green-light status at jvlangai.com/alive before funding."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <h1>EEA (EN / DE / FR) 2026-12-12 Benchmark: MCP 50K–95K Token Tax, n8n/Dify/LiteLLM Failover &amp; GPT-6.3 / Gemini 4 EUR+VAT Pricing</h1>
+  <p class="lead">Live 2026-12-12 audit: only 356 of 776 tracked LLM relays (45.9%) are online across 94,846 verified quotes. Mounting 5–8 MCP servers burns 50K–95K schema tokens per turn—without true 85% Prompt Cache passthrough, EU teams pay 2×–4× more after 19%–20% VAT. Always verify live green-light status at <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=eea&utm_campaign=g1030-19">jvlangai.com/alive</a> before funding.</p>
+
+  <div class="cta-bar">
+    <a class="btn btn-primary" href="https://jvlangai.com/tools/mcp-token-tax-calc?utm_source=github_pages&utm_medium=eea&utm_campaign=g1030-19">MCP Context Tax Calculator</a>
+    <a class="btn btn-dark" href="https://jvlangai.com/tools/workflow-relay-config?utm_source=github_pages&utm_medium=eea&utm_campaign=g1030-19">n8n / Dify / LiteLLM Failover Kit</a>
+    <a class="btn btn-ghost" href="https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_pages&utm_medium=eea&utm_campaign=g1030-19">GPT-6.3 Astra Live Quotes</a>
+    <a class="btn btn-ghost" href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=eea&utm_campaign=g1030-19">Live 356/776 Uptime Board</a>
+  </div>
+
+  <div class="lang-grid">
+    <div class="card"><strong>🇬🇧 English Summary:</strong> 5–8 active MCP servers add 50K–95K tokens per turn. Pair true 85% Prompt Cache gateways with LiteLLM failover before Gemini 4 Argon retires on Dec 15.</div>
+    <div class="card"><strong>🇩🇪 Deutsch (inkl. 19% MwSt.):</strong> 5–8 MCP-Server verbrauchen 50K–95K Schema-Tokens pro Turn. Bei GPT-6.3 Astra (&gt;272K = $16/$60 ≈ €17,6/€66,0 inkl. MwSt.) sparen geprüfte Cache-Gateways 60–78%.</div>
+    <div class="card"><strong>🇫🇷 Français (incl. 20% TVA) :</strong> 5 à 8 serveurs MCP injectent 50K–95K tokens par tour. Vérifiez les 356 relais en ligne (45,9%) et générez votre <code>config.yaml</code> LiteLLM sans téléversement de clé API.</div>
+  </div>
+
+  <img class="hero-img" src="https://2eu55.github.io/ai-api-relay-monitor/assets/mcp-token-tax-workflow-failover-2026-12-12.svg" width="1200" height="630" alt="EEA 2026-12-12 MCP Context Tax and Workflow Failover Benchmark">
+
+  <h2>1. Official USD vs Estimated EUR (incl. DE 19% MwSt / FR 20% TVA, 1 USD ≈ 0.925 EUR)</h2>
+  <table>
+    <thead>
+      <tr><th>Model (Upstream 318 Catalog)</th><th>Official USD (In/Out per 1M)</th><th>DE 19% MwSt Est. (€/M)</th><th>FR 20% TVA Est. (€/M)</th><th>2026-12-12 Operational Note</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>GPT-6.3 Astra</strong> (&le;272K)</td><td>$8.00 / $40.00</td><td>€8.81 / €44.03</td><td>€8.88 / €44.40</td><td>&gt;272K doubles to $16/$60 (€17.76/€66.60 FR TVA); only 2 live relays</td></tr>
+      <tr><td><strong>GPT-6.2 Sol</strong></td><td>$2.00 / $10.00</td><td>€2.20 / €11.01</td><td>€2.22 / €11.10</td><td>High-throughput n8n/Dify agent workhorse</td></tr>
+      <tr><td><strong>Gemini 4 Neon</strong></td><td>$3.00 / $15.00</td><td>€3.30 / €16.51</td><td>€3.33 / €16.65</td><td>Recommended replacement before Argon EOL on 2026-12-15</td></tr>
+      <tr><td><strong>Gemini 4 Carbon / Argon</strong></td><td>$4.00 / $20.00</td><td>€4.40 / €22.02</td><td>€4.44 / €22.20</td><td>Argon retires in 72h; switch routing to Carbon or Neon</td></tr>
+      <tr><td><strong>Claude Opus 5.5 / Sonnet 5.5</strong></td><td>$4/$20 · $2/$10</td><td>€4.40/€22.02 · €2.20/€11.01</td><td>€4.44/€22.20 · €2.22/€11.10</td><td>248 live relays; verify 85% Prompt Cache passthrough</td></tr>
+      <tr><td><strong>GLM 5.4 / MiniMax M4</strong></td><td>$1.4/$4.4 · $0.8/$3.1</td><td>€1.54/€4.84 · €0.88/€3.41</td><td>€1.55/€4.88 · €0.89/€3.44</td><td>Dec 2026 budget 1M-class alternatives</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. 4-Step Zero-Upload Action Plan for EU Engineering Teams</h2>
+  <ol>
+    <li><strong>Quantify MCP schema overhead first:</strong> Model your exact GitHub/Playwright/Figma/Postgres MCP stack at <a href="https://jvlangai.com/tools/mcp-token-tax-calc?utm_source=github_pages&utm_medium=eea&utm_campaign=g1030-19">/tools/mcp-token-tax-calc</a> to compare uncached vs 85% cached monthly spend.</li>
+    <li><strong>Eliminate n8n/Dify 404 &amp; 429 outages:</strong> Export a clean LiteLLM primary+fallback <code>config.yaml</code> from <a href="https://jvlangai.com/tools/workflow-relay-config?utm_source=github_pages&utm_medium=eea&utm_campaign=g1030-19">/tools/workflow-relay-config</a> with zero API key upload.</li>
+    <li><strong>Audit cheap relays for silent model downgrade:</strong> Run the 30-second client-side blind prompt test at <a href="https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_pages&utm_medium=eea&utm_campaign=g1030-19">/tools/fake-model-detector-prompts</a>.</li>
+    <li><strong>Check live uptime before every top-up:</strong> Verify green-light endpoints and real latency badges at <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=eea&utm_campaign=g1030-19">jvlangai.com/alive</a>.</li>
+  </ol>
+
+  <h2>3. Frequently Asked Questions (5-Q FAQ)</h2>
+  <p><strong>Q1: Does jvlangai.com upload my API keys in these tools?</strong> No—all calculators and config exporters run 100% locally in your browser with zero network calls.</p>
+  <p><strong>Q2: Why do "0.1x discount" relays often cost more with MCP agents?</strong> Many strip Anthropic/OpenAI Prompt Cache headers, forcing you to pay full input price on 50K–95K schema tokens every turn.</p>
+  <p><strong>Q3: How do I prevent GPT-6.3 Astra's 272K 2× price jump?</strong> Route long-context indexing to Gemini 4 Neon ($3/$15/M) and cap agent history below 250K tokens.</p>
+  <p><strong>Q4: When is Gemini 4 Argon shut down?</strong> 2026-12-15—update your n8n/Dify/LiteLLM model aliases to <code>gemini-4-carbon</code> or <code>gemini-4-neon</code> now.</p>
+  <p><strong>Q5: Where can I inspect the live 356/776 uptime dataset?</strong> View real-time status and verified quotes at <a href="https://jvlangai.com/alive?utm_source=github_pages&utm_medium=eea&utm_campaign=g1030-19">https://jvlangai.com/alive</a>.</p>
+</div>
+</body>
+</html>
