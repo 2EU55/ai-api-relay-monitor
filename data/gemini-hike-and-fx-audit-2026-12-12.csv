@@ -1,0 +1,19 @@
+slug,name,vendor,official_input_usd_per_m,official_output_usd_per_m,context,released,verify_url
+gpt-6-3-astra,"GPT-6.3 Astra",OpenAI,8,40,1.05M,2026-12-11,https://jvlangai.com/models/gpt-6-3-astra
+gpt-6-2-astra,"GPT-6.2 Astra",OpenAI,8,40,1.05M,2026-11-17,https://jvlangai.com/models/gpt-6-2-astra
+gpt-6-2-sol,"GPT-6.2 Sol",OpenAI,2,10,1.05M,2026-11-17,https://jvlangai.com/models/gpt-6-2-sol
+gemini-4-neon,"Gemini 4 Neon",Google,3,15,1.05M,2026-11-18,https://jvlangai.com/models/gemini-4-neon
+gemini-4-carbon,"Gemini 4 Carbon",Google,4,20,1.05M,2026-11-10,https://jvlangai.com/models/gemini-4-carbon
+gemini-4-hydrogen,"Gemini 4 Hydrogen",Google,1.5,7.5,1.05M,2026-11-12,https://jvlangai.com/models/gemini-4-hydrogen
+gemini-4-argon,"Gemini 4 Argon (12/15退)",Google,4,20,1.05M,2026-10-13,https://jvlangai.com/models/gemini-4-argon
+gemini-3-8-flash,"Gemini 3.8 Flash (元旦翻倍)",Google,0.825,4.125,1.05M,2026-09-02,https://jvlangai.com/models/gemini-3-8-flash
+claude-opus-5-5,"Claude Opus 5.5",Anthropic,4,20,1.00M,2026-09-22,https://jvlangai.com/models/claude-opus-5-5
+claude-sonnet-5-5,"Claude Sonnet 5.5",Anthropic,2,10,1.00M,2026-09-28,https://jvlangai.com/models/claude-sonnet-5-5
+claude-fable-5-2,"Claude Fable 5.2",Anthropic,8,40,1.00M,2026-11-09,https://jvlangai.com/models/claude-fable-5-2
+claude-mythos-5-2,"Claude Mythos 5.2",Anthropic,8,40,1.00M,2026-11-09,https://jvlangai.com/models/claude-mythos-5-2
+glm-5-4,"GLM 5.4",Zhipu,1.4,4.4,1.05M,2026-12-02,https://jvlangai.com/models/glm-5-4
+minimax-m4,"MiniMax M4",MiniMax,0.8,3.1,1.00M,2026-12-03,https://jvlangai.com/models/minimax-m4
+qwen4-max,"Qwen4 Max",Qwen,1.425,4.275,1.00M,2026-11-16,https://jvlangai.com/models/qwen4-max
+kimi-k3-1-pro,"Kimi K3.1 Pro",Moonshot,0.253,8.1,1.05M,2026-10-23,https://jvlangai.com/models/kimi-k3-1-pro
+deepseek-v4-pro-0813,"DeepSeek V4 Pro",DeepSeek,0.55,2,1.05M,2026-08-12,https://jvlangai.com/models/deepseek-v4-pro-0813
+grok-4-7,"Grok 4.7",xAI,2,6,500K,2026-09-21,https://jvlangai.com/models/grok-4-7

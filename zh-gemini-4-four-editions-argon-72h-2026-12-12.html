@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Gemini 4 四版本（Neon/Carbon/Hydrogen/Argon）官方价横评与 Argon 12/15 退役 72h 应急切换（2026-12-12）</title>
+<meta name="description" content="2026-12-12 实测：Gemini 4 Argon 将于 2026-12-15（仅剩 72 小时）正式退役并自动路由至高价 Carbon（$4/$20）；全网 776 站仅 356 家在线（45.9%），切换至 Hydrogen（$1.5/$7.5）或 Neon（$3/$15）前须在 jvlangai.com 核验实时绿灯底价。">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/zh-gemini-4-four-editions-argon-72h-2026-12-12.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gemini 4 四版本（Neon/Carbon/Hydrogen/Argon）官方价横评与 Argon 12/15 退役 72h 应急切换（2026-12-12）">
+<meta property="og:description" content="2026-12-12 实测：Gemini 4 Argon 将于 2026-12-15（仅剩 72 小时）正式退役并自动路由至高价 Carbon（$4/$20）；全网 776 站仅 356 家在线（45.9%），切换至 Hydrogen（$1.5/$7.5）或 Neon（$3/$15）前须在 jvlangai.com 核验实时绿灯底价。">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-w49-gemini-hike-2026-12-12.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Gemini 4 四版本（Neon/Carbon/Hydrogen/Argon）官方价横评与 Argon 12/15 退役 72h 应急切换（2026-12-12）","datePublished":"2026-12-12","dateModified":"2026-12-12","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Jvlang AI Relay Monitor","url":"https://jvlangai.com"},"image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-w49-gemini-hike-2026-12-12.svg","width":1200,"height":630}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Gemini 4 四个版本怎么快速区分？","acceptedAnswer":{"@type":"Answer","text":"按价格从低到高依次为 Hydrogen ($1.5/$7.5)、Neon ($3/$15)、Carbon ($4/$20) 与即将于 12/15 退役的 Argon。"}},{"@type":"Question","name":"不改代码继续调用 gemini-4-argon 会怎样？","acceptedAnswer":{"@type":"Answer","text":"12/15 退役后上游可能报错或自动回落到 $4/$20 的 Carbon，导致线上中断或费用翻倍。"}},{"@type":"Question","name":"Gemini 4 Neon 和 Claude Sonnet 5.5 怎么选？","acceptedAnswer":{"@type":"Answer","text":"长文本多模态选 Gemini 4 Neon ($3/$15)，重度代码工程与 Claude Code 工具链选 Sonnet 5.5 ($2/$10)。"}},{"@type":"Question","name":"国内直连怎么稳定调用 Gemini 4？","acceptedAnswer":{"@type":"Answer","text":"可通过 jvlangai.com 每日巡检的 356 家在线绿灯中转站接入，避开 420 家异常站。"}},{"@type":"Question","name":"在哪里看 Gemini 4 全系最新比价？","acceptedAnswer":{"@type":"Answer","text":"直达 https://jvlangai.com/models/gemini-4-neon 与 /guides/gpt-6-2-vs-gemini-4-api-price-comparison。"}}]}]}</script>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:960px;margin:0 auto;padding:24px;background:#0f172a;color:#e2e8f0;line-height:1.65}
+  h1{font-size:1.85rem;color:#f8fafc;margin-bottom:12px}
+  h2{font-size:1.3rem;color:#38bdf8;margin-top:28px;border-bottom:1px solid #334155;padding-bottom:6px}
+  .lead{background:#1e293b;border-left:4px solid #22c55e;padding:14px 16px;border-radius:8px;font-size:1.03rem}
+  table{width:100%;border-collapse:collapse;margin:16px 0;background:#111827;border-radius:8px;overflow:hidden}
+  th,td{border:1px solid #334155;padding:10px 12px;text-align:left;font-size:0.94rem}
+  th{background:#1e293b;color:#38bdf8}
+  .calc{background:#1e293b;padding:18px;border-radius:12px;border:1px solid #334155;margin:18px 0}
+  .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:12px}
+  label{display:block;font-size:0.86rem;color:#94a3b8;margin-bottom:4px}
+  input,select{width:100%;padding:8px 10px;border-radius:6px;border:1px solid #475569;background:#0f172a;color:#f8fafc;box-sizing:border-box}
+  .out{background:#0b1220;padding:12px;border-radius:8px;border:1px solid #22c55e;color:#f8fafc;font-weight:600}
+  .cta{display:inline-block;margin-top:14px;padding:12px 22px;background:#22c55e;color:#052e16;font-weight:800;border-radius:8px;text-decoration:none}
+  .cta:hover{background:#4ade80}
+  details{background:#1e293b;padding:10px 14px;border-radius:8px;margin-bottom:8px}
+  summary{cursor:pointer;font-weight:700;color:#f8fafc}
+  .meta{font-size:0.86rem;color:#94a3b8;margin-bottom:16px}
+  a{color:#38bdf8}
+</style>
+</head>
+<body>
+<div class="meta">Updated 2026-12-12 · 776 Relays Monitored (356 Online / 45.9%) · <a href="./index.html">Hub Index</a> · <a href="./data/gemini-hike-and-fx-audit-2026-12-12.json">CC-BY-4.0 JSON</a></div>
+<h1>Gemini 4 四版本全景对比 & Argon 12/15 退役最后 72 小时应急迁移</h1>
+<div class="lead">2026-12-12 实测：Gemini 4 Argon 将于 2026-12-15（仅剩 72 小时）正式退役并自动路由至高价 Carbon（$4/$20）；全网 776 站仅 356 家在线（45.9%），切换至 Hydrogen（$1.5/$7.5）或 Neon（$3/$15）前须在 jvlangai.com 核验实时绿灯底价。</div>
+
+<h2>Gemini 4 四版本迁移月成本试算器</h2>
+<div class="calc">
+  <div class="calc-grid">
+    <div><label>月实付预算（¥）</label><input id="c_pay" type="number" value="300" step="10"></div>
+    <div><label>目标美元用量（$）</label><input id="c_usd" type="number" value="60" step="1"></div>
+    <div><label>目标版本倍率系数</label><input id="c_mul" type="number" value="1" step="0.1"></div>
+    <div><label>缓存未命中溢价（%）</label><input id="c_vat" type="number" value="0" step="1"></div>
+  </div>
+  <div id="c_out" class="out"></div>
+</div>
+<script>
+(function(){
+  function run(){
+    var pay = Math.max(1, parseFloat(document.getElementById('c_pay').value)||100);
+    var usd = Math.max(0.1, parseFloat(document.getElementById('c_usd').value)||100);
+    var mul = Math.max(0.1, parseFloat(document.getElementById('c_mul').value)||1);
+    var vat = Math.max(0, parseFloat(document.getElementById('c_vat').value)||0);
+    var effFx = (pay / usd) * mul * (1 + vat/100);
+    var officialFx = 7.25;
+    var ratio = effFx / officialFx;
+    var warn = ratio > 1.10 ? '⚠️ 成本偏高，建议改用 Hydrogen ($1.5/$7.5) 或查主站低价绿灯站' : '✅ 性价比优秀，建议 12/15 前完成模型 ID 显式锁定';
+    document.getElementById('c_out').textContent = '折合综合汇率 ¥/USD = ' + effFx.toFixed(2) + ' (对比官方直连: ' + (ratio*100).toFixed(0) + '%) — ' + warn;
+  }
+  ['c_pay','c_usd','c_mul','c_vat'].forEach(function(id){ document.getElementById(id).addEventListener('input', run); });
+  run();
+})();
+</script>
+
+<h2>Gemini 4 全系 4 版本官方定价与定位横评（2026-12-12）</h2>
+<table>
+<thead><tr><th>版本</th><th>发布日期</th><th>官方输入 ($/1M)</th><th>官方输出 ($/1M)</th><th>上下文</th><th>选型建议</th></tr></thead>
+<tbody>
+<tr><td>Gemini 4 Hydrogen</td><td>2026-11-12</td><td>$1.50</td><td>$7.50</td><td>1.05M</td><td>性价比主力，替代 Argon 与涨价后的 3.8 Flash</td></tr>
+<tr><td>Gemini 4 Neon</td><td>2026-11-18</td><td>$3.00</td><td>$15.00</td><td>1.05M</td><td>均衡旗舰，推理与代码综合最优</td></tr>
+<tr><td>Gemini 4 Carbon</td><td>2026-11-10</td><td>$4.00</td><td>$20.00</td><td>1.05M</td><td>重度复杂推理专用，注意防 Argon 自动回落多扣费</td></tr>
+<tr><td>Gemini 4 Argon (将退役)</td><td>2026-10-13</td><td>$4.00</td><td>$20.00</td><td>1.05M</td><td>⚠️ 2026-12-15 退役，务必显式切换避免意外账单</td></tr>
+</tbody>
+</table>
+
+<h2>Argon 退役前 72 小时零断流切换 3 步</h2>
+<ol><li><strong>第一步：全局检索代码库中的 gemini-4-argon 模型名。</strong> 防止 12 月 15 日被自动重定向至 Carbon 或报错 404 影响线上服务。</li>
+<li><strong>第二步：按场景精准分流至 Hydrogen ($1.5/$7.5) 与 Neon ($3/$15)。</strong> 常规抽取与对话切 Hydrogen 立省 62.5%，复杂推理切 Neon 仍比 Carbon 省 25%。</li>
+<li><strong>第三步：核对中转站模型映射表是否同步更新。</strong> 在 jvlangai.com/models/gemini-4-neon 与 /alive 查验今日 356 家在线绿灯站实测报价。</li></ol>
+
+<h2>FAQ</h2>
+<details open><summary>Gemini 4 四个版本怎么快速区分？</summary><p>按价格从低到高依次为 Hydrogen ($1.5/$7.5)、Neon ($3/$15)、Carbon ($4/$20) 与即将于 12/15 退役的 Argon。</p></details>
+<details open><summary>不改代码继续调用 gemini-4-argon 会怎样？</summary><p>12/15 退役后上游可能报错或自动回落到 $4/$20 的 Carbon，导致线上中断或费用翻倍。</p></details>
+<details open><summary>Gemini 4 Neon 和 Claude Sonnet 5.5 怎么选？</summary><p>长文本多模态选 Gemini 4 Neon ($3/$15)，重度代码工程与 Claude Code 工具链选 Sonnet 5.5 ($2/$10)。</p></details>
+<details open><summary>国内直连怎么稳定调用 Gemini 4？</summary><p>可通过 jvlangai.com 每日巡检的 356 家在线绿灯中转站接入，避开 420 家异常站。</p></details>
+<details open><summary>在哪里看 Gemini 4 全系最新比价？</summary><p>直达 https://jvlangai.com/models/gemini-4-neon 与 /guides/gpt-6-2-vs-gemini-4-api-price-comparison。</p></details>
+
+<p><a class="cta" href="https://jvlangai.com/models/gemini-4-neon?utm_source=github_pages&utm_campaign=w49_gemini4_neon">前往 jvlangai.com 查看 Gemini 4 全系实时底价与 Argon 迁移指南 ↗</a></p>
+</body>
+</html>

@@ -1,0 +1,197 @@
+{
+  "license": "CC-BY-4.0",
+  "generatedAt": "2026-12-12T08:16:00+08:00",
+  "source": "https://jvlangai.com/alive",
+  "relaySurvivalSnapshot": {
+    "totalMonitored": 776,
+    "online": 356,
+    "offlineOrAbnormal": 420,
+    "survivalRatePct": 45.9
+  },
+  "alerts": [
+    {
+      "event": "Gemini 3.8 Flash Price Hike",
+      "effectiveDate": "2027-01-01",
+      "daysRemaining": 20,
+      "oldPriceUsdPerM": "0.75/3.75",
+      "newPriceUsdPerM": "1.50/7.50",
+      "note": "Thinking tokens billed at output rate ($7.50/M)"
+    },
+    {
+      "event": "Gemini 4 Argon Retirement",
+      "effectiveDate": "2026-12-15",
+      "daysRemaining": 3,
+      "fallbackModel": "gemini-4-carbon",
+      "fallbackPriceUsdPerM": "4.00/20.00"
+    },
+    {
+      "event": "Relay FX 1RMB=1USD Markup Audit",
+      "warningThresholdRatio": 1.1,
+      "toolUrl": "https://jvlangai.com/tools/relay-rate-auditor"
+    }
+  ],
+  "flagshipModels": [
+    {
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "in": 8,
+      "out": 40,
+      "ctx": "1.05M",
+      "rel": "2026-12-11"
+    },
+    {
+      "slug": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "in": 8,
+      "out": 40,
+      "ctx": "1.05M",
+      "rel": "2026-11-17"
+    },
+    {
+      "slug": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "in": 2,
+      "out": 10,
+      "ctx": "1.05M",
+      "rel": "2026-11-17"
+    },
+    {
+      "slug": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "vendor": "Google",
+      "in": 3,
+      "out": 15,
+      "ctx": "1.05M",
+      "rel": "2026-11-18"
+    },
+    {
+      "slug": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "in": 4,
+      "out": 20,
+      "ctx": "1.05M",
+      "rel": "2026-11-10"
+    },
+    {
+      "slug": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "in": 1.5,
+      "out": 7.5,
+      "ctx": "1.05M",
+      "rel": "2026-11-12"
+    },
+    {
+      "slug": "gemini-4-argon",
+      "name": "Gemini 4 Argon (12/15退)",
+      "vendor": "Google",
+      "in": 4,
+      "out": 20,
+      "ctx": "1.05M",
+      "rel": "2026-10-13"
+    },
+    {
+      "slug": "gemini-3-8-flash",
+      "name": "Gemini 3.8 Flash (元旦翻倍)",
+      "vendor": "Google",
+      "in": 0.825,
+      "out": 4.125,
+      "ctx": "1.05M",
+      "rel": "2026-09-02"
+    },
+    {
+      "slug": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "in": 4,
+      "out": 20,
+      "ctx": "1.00M",
+      "rel": "2026-09-22"
+    },
+    {
+      "slug": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "in": 2,
+      "out": 10,
+      "ctx": "1.00M",
+      "rel": "2026-09-28"
+    },
+    {
+      "slug": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "in": 8,
+      "out": 40,
+      "ctx": "1.00M",
+      "rel": "2026-11-09"
+    },
+    {
+      "slug": "claude-mythos-5-2",
+      "name": "Claude Mythos 5.2",
+      "vendor": "Anthropic",
+      "in": 8,
+      "out": 40,
+      "ctx": "1.00M",
+      "rel": "2026-11-09"
+    },
+    {
+      "slug": "glm-5-4",
+      "name": "GLM 5.4",
+      "vendor": "Zhipu",
+      "in": 1.4,
+      "out": 4.4,
+      "ctx": "1.05M",
+      "rel": "2026-12-02"
+    },
+    {
+      "slug": "minimax-m4",
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "in": 0.8,
+      "out": 3.1,
+      "ctx": "1.00M",
+      "rel": "2026-12-03"
+    },
+    {
+      "slug": "qwen4-max",
+      "name": "Qwen4 Max",
+      "vendor": "Qwen",
+      "in": 1.425,
+      "out": 4.275,
+      "ctx": "1.00M",
+      "rel": "2026-11-16"
+    },
+    {
+      "slug": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "vendor": "Moonshot",
+      "in": 0.253,
+      "out": 8.1,
+      "ctx": "1.05M",
+      "rel": "2026-10-23"
+    },
+    {
+      "slug": "deepseek-v4-pro-0813",
+      "name": "DeepSeek V4 Pro",
+      "vendor": "DeepSeek",
+      "in": 0.55,
+      "out": 2,
+      "ctx": "1.05M",
+      "rel": "2026-08-12"
+    },
+    {
+      "slug": "grok-4-7",
+      "name": "Grok 4.7",
+      "vendor": "xAI",
+      "in": 2,
+      "out": 6,
+      "ctx": "500K",
+      "rel": "2026-09-21"
+    }
+  ]
+}

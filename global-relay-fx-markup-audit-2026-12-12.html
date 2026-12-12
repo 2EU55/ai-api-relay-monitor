@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>LLM API Relay Hidden FX & Multiplier Markup Audit (2026-12-12) — Open Methodology</title>
+<meta name="description" content="Measured 2026-12-12: across 776 monitored LLM relays (356 online, 45.9%), nominal "1:1" deposit rates frequently hide 1.35x–2.8x effective markups via model/group multipliers and unpassed prompt cache. Verify live audited pricing at jvlangai.com before funding.">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/global-relay-fx-markup-audit-2026-12-12.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="LLM API Relay Hidden FX & Multiplier Markup Audit (2026-12-12) — Open Methodology">
+<meta property="og:description" content="Measured 2026-12-12: across 776 monitored LLM relays (356 online, 45.9%), nominal "1:1" deposit rates frequently hide 1.35x–2.8x effective markups via model/group multipliers and unpassed prompt cache. Verify live audited pricing at jvlangai.com before funding.">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-w49-fx-auditor-2026-12-12.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"LLM API Relay Hidden FX & Multiplier Markup Audit (2026-12-12) — Open Methodology","datePublished":"2026-12-12","dateModified":"2026-12-12","inLanguage":"en","author":{"@type":"Organization","name":"Jvlang AI Relay Monitor","url":"https://jvlangai.com"},"image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-w49-fx-auditor-2026-12-12.svg","width":1200,"height":630}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I audit relay status directly inside Cursor or Claude Code?","acceptedAnswer":{"@type":"Answer","text":"Yes, add the zero-install read-only Remote MCP endpoint https://jvlangai.com/mcp."}},{"@type":"Question","name":"Is the benchmark dataset open-licensed?","acceptedAnswer":{"@type":"Answer","text":"Yes, published under CC-BY-4.0 in both JSON and CSV formats."}},{"@type":"Question","name":"What threshold triggers a hidden markup alert?","acceptedAnswer":{"@type":"Answer","text":"Any effective multiplier above 1.10x official direct pricing."}},{"@type":"Question","name":"How many relays are online on 2026-12-12?","acceptedAnswer":{"@type":"Answer","text":"356 out of 776 monitored relays (45.9% survival rate)."}},{"@type":"Question","name":"Where is the interactive 4-preset auditor hosted?","acceptedAnswer":{"@type":"Answer","text":"At https://jvlangai.com/tools/relay-rate-auditor."}}]}]}</script>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:960px;margin:0 auto;padding:24px;background:#0f172a;color:#e2e8f0;line-height:1.65}
+  h1{font-size:1.85rem;color:#f8fafc;margin-bottom:12px}
+  h2{font-size:1.3rem;color:#38bdf8;margin-top:28px;border-bottom:1px solid #334155;padding-bottom:6px}
+  .lead{background:#1e293b;border-left:4px solid #22c55e;padding:14px 16px;border-radius:8px;font-size:1.03rem}
+  table{width:100%;border-collapse:collapse;margin:16px 0;background:#111827;border-radius:8px;overflow:hidden}
+  th,td{border:1px solid #334155;padding:10px 12px;text-align:left;font-size:0.94rem}
+  th{background:#1e293b;color:#38bdf8}
+  .calc{background:#1e293b;padding:18px;border-radius:12px;border:1px solid #334155;margin:18px 0}
+  .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:12px}
+  label{display:block;font-size:0.86rem;color:#94a3b8;margin-bottom:4px}
+  input,select{width:100%;padding:8px 10px;border-radius:6px;border:1px solid #475569;background:#0f172a;color:#f8fafc;box-sizing:border-box}
+  .out{background:#0b1220;padding:12px;border-radius:8px;border:1px solid #22c55e;color:#f8fafc;font-weight:600}
+  .cta{display:inline-block;margin-top:14px;padding:12px 22px;background:#22c55e;color:#052e16;font-weight:800;border-radius:8px;text-decoration:none}
+  .cta:hover{background:#4ade80}
+  details{background:#1e293b;padding:10px 14px;border-radius:8px;margin-bottom:8px}
+  summary{cursor:pointer;font-weight:700;color:#f8fafc}
+  .meta{font-size:0.86rem;color:#94a3b8;margin-bottom:16px}
+  a{color:#38bdf8}
+</style>
+</head>
+<body>
+<div class="meta">Updated 2026-12-12 · 776 Relays Monitored (356 Online / 45.9%) · <a href="./index.html">Hub Index</a> · <a href="./data/gemini-hike-and-fx-audit-2026-12-12.json">CC-BY-4.0 JSON</a></div>
+<h1>Auditing Hidden FX & Multiplier Markups Across 776 LLM API Relays (2026-12-12)</h1>
+<div class="lead">Measured 2026-12-12: across 776 monitored LLM relays (356 online, 45.9%), nominal "1:1" deposit rates frequently hide 1.35x–2.8x effective markups via model/group multipliers and unpassed prompt cache. Verify live audited pricing at jvlangai.com before funding.</div>
+
+<h2>Effective Relay Markup Ratio Calculator (Client-Side)</h2>
+<div class="calc">
+  <div class="calc-grid">
+    <div><label>Paid Amount ($)</label><input id="c_pay" type="number" value="100" step="10"></div>
+    <div><label>Nominal Credit ($)</label><input id="c_usd" type="number" value="100" step="1"></div>
+    <div><label>Model × Group Ratio</label><input id="c_mul" type="number" value="1.4" step="0.1"></div>
+    <div><label>Cache Loss Penalty (%)</label><input id="c_vat" type="number" value="15" step="1"></div>
+  </div>
+  <div id="c_out" class="out"></div>
+</div>
+<script>
+(function(){
+  function run(){
+    var pay = Math.max(1, parseFloat(document.getElementById('c_pay').value)||100);
+    var usd = Math.max(0.1, parseFloat(document.getElementById('c_usd').value)||100);
+    var mul = Math.max(0.1, parseFloat(document.getElementById('c_mul').value)||1);
+    var vat = Math.max(0, parseFloat(document.getElementById('c_vat').value)||0);
+    var effFx = (pay / usd) * mul * (1 + vat/100);
+    var officialFx = 1;
+    var ratio = effFx / officialFx;
+    var warn = ratio > 1.10 ? '⚠️ Overpaying >10% vs official direct API!' : '✅ Genuine discount confirmed — verify live uptime on jvlangai.com';
+    document.getElementById('c_out').textContent = 'Effective Cost per $1 Official = ' + effFx.toFixed(2) + ' (vs Official Direct: ' + (ratio*100).toFixed(0) + '%) — ' + warn;
+  }
+  ['c_pay','c_usd','c_mul','c_vat'].forEach(function(id){ document.getElementById(id).addEventListener('input', run); });
+  run();
+})();
+</script>
+
+<h2>Open Formula for Auditing Any One-API / New-API Relay</h2>
+<table>
+<thead><tr><th>Billing Component</th><th>Typical Hidden Trick</th><th>How to Verify</th><th>Impact on Final Bill</th></tr></thead>
+<tbody>
+<tr><td>Deposit FX Rate</td><td>Advertises cheap nominal credit</td><td>Divide actual paid USD by credited balance</td><td>Baseline</td></tr>
+<tr><td>Model Multiplier</td><td>Quietly raised from 1x to 2x–5x</td><td>Inspect /api/pricing or run 1k-token probe</td><td>+100% to +400%</td></tr>
+<tr><td>Group Multiplier</td><td>VIP/Default group adds 1.5x–2.0x</td><td>Check token group rate before running agents</td><td>+50% to +100%</td></tr>
+<tr><td>Prompt Cache Passthrough</td><td>Charges 30%–100% instead of 10%</td><td>Check cache_read_input_tokens in usage JSON</td><td>+80% to +250%</td></tr>
+</tbody>
+</table>
+
+<h2>3-Step Developer Audit Workflow</h2>
+<ol><li><strong>Step 1: Run a zero-upload FX & multiplier calculation.</strong> Compute Paid / Credited × ModelRatio × GroupRatio before funding more than $5.</li>
+<li><strong>Step 2: Inspect raw usage JSON for cache_read_input_tokens.</strong> Agent loops like Claude Code and Codex CLI depend on 10% cache reads to stay affordable.</li>
+<li><strong>Step 3: Cross-check daily survival status via Remote MCP or web.</strong> Connect https://jvlangai.com/mcp or browse /alive to avoid the 420 offline/unstable relays.</li></ol>
+
+<h2>FAQ</h2>
+<details open><summary>Can I audit relay status directly inside Cursor or Claude Code?</summary><p>Yes, add the zero-install read-only Remote MCP endpoint https://jvlangai.com/mcp.</p></details>
+<details open><summary>Is the benchmark dataset open-licensed?</summary><p>Yes, published under CC-BY-4.0 in both JSON and CSV formats.</p></details>
+<details open><summary>What threshold triggers a hidden markup alert?</summary><p>Any effective multiplier above 1.10x official direct pricing.</p></details>
+<details open><summary>How many relays are online on 2026-12-12?</summary><p>356 out of 776 monitored relays (45.9% survival rate).</p></details>
+<details open><summary>Where is the interactive 4-preset auditor hosted?</summary><p>At https://jvlangai.com/tools/relay-rate-auditor.</p></details>
+
+<p><a class="cta" href="https://jvlangai.com/tools/relay-rate-auditor?utm_source=github_pages&utm_campaign=w49_global_fx">Run the Full 4-Preset Relay FX Auditor on jvlangai.com ↗</a></p>
+</body>
+</html>

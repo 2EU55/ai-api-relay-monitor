@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>「1元=1美元」中转站真实汇率倍率照妖镜：1秒识破暗加价杀猪盘（2026-12-12）</title>
+<meta name="description" content="2026-12-12 实测：众多标榜「1元=1美元」的 API 中转站通过 2x~5x 模型倍率、分组倍率与假缓存暗中提价至官方 1.35x~2.8x；且今日 776 站仅 356 家在线（45.9%），充值前须在 jvlangai.com 核验真实综合汇率与在线绿灯。">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/zh-relay-rate-auditor-1rmb-1usd-trap-2026-12-12.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="「1元=1美元」中转站真实汇率倍率照妖镜：1秒识破暗加价杀猪盘（2026-12-12）">
+<meta property="og:description" content="2026-12-12 实测：众多标榜「1元=1美元」的 API 中转站通过 2x~5x 模型倍率、分组倍率与假缓存暗中提价至官方 1.35x~2.8x；且今日 776 站仅 356 家在线（45.9%），充值前须在 jvlangai.com 核验真实综合汇率与在线绿灯。">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-w49-fx-auditor-2026-12-12.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"「1元=1美元」中转站真实汇率倍率照妖镜：1秒识破暗加价杀猪盘（2026-12-12）","datePublished":"2026-12-12","dateModified":"2026-12-12","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Jvlang AI Relay Monitor","url":"https://jvlangai.com"},"image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-w49-fx-auditor-2026-12-12.svg","width":1200,"height":630}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么 1 元 = 1 美元反而比官方直连更贵？","acceptedAnswer":{"@type":"Answer","text":"因为 New-API/One-API 后台可自由调高模型倍率与分组倍率，1.0 × 9.0x 就等于 9 元买 1 美元官方额度，比 7.25 汇率贵 24%。"}},{"@type":"Question","name":"这个计算器会上传我的 API Key 或账单吗？","acceptedAnswer":{"@type":"Answer","text":"不会，100% 在本地浏览器计算，零网络请求、绝不收集任何 Key。"}},{"@type":"Question","name":"溢价超过多少就必须换站？","acceptedAnswer":{"@type":"Answer","text":"真实综合汇率高于官方 1.10x（约 ¥7.98/USD）即触发暗加价预警，建议直接切换至合规模板或绿灯优选站。"}},{"@type":"Question","name":"如何确认一个中转站今天有没有跑路？","acceptedAnswer":{"@type":"Answer","text":"在 jvlangai.com/alive 查看 776 家中转站每日自动巡检结果，避开 420 家失联/异常站。"}},{"@type":"Question","name":"不想研究复杂倍率怎么选最省心？","acceptedAnswer":{"@type":"Answer","text":"直接看 jvlangai.com 首页第 1 梯队合作站或 /gpt-recharge 成品号，明码标价无隐藏倍率。"}}]}]}</script>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:960px;margin:0 auto;padding:24px;background:#0f172a;color:#e2e8f0;line-height:1.65}
+  h1{font-size:1.85rem;color:#f8fafc;margin-bottom:12px}
+  h2{font-size:1.3rem;color:#38bdf8;margin-top:28px;border-bottom:1px solid #334155;padding-bottom:6px}
+  .lead{background:#1e293b;border-left:4px solid #22c55e;padding:14px 16px;border-radius:8px;font-size:1.03rem}
+  table{width:100%;border-collapse:collapse;margin:16px 0;background:#111827;border-radius:8px;overflow:hidden}
+  th,td{border:1px solid #334155;padding:10px 12px;text-align:left;font-size:0.94rem}
+  th{background:#1e293b;color:#38bdf8}
+  .calc{background:#1e293b;padding:18px;border-radius:12px;border:1px solid #334155;margin:18px 0}
+  .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:12px}
+  label{display:block;font-size:0.86rem;color:#94a3b8;margin-bottom:4px}
+  input,select{width:100%;padding:8px 10px;border-radius:6px;border:1px solid #475569;background:#0f172a;color:#f8fafc;box-sizing:border-box}
+  .out{background:#0b1220;padding:12px;border-radius:8px;border:1px solid #22c55e;color:#f8fafc;font-weight:600}
+  .cta{display:inline-block;margin-top:14px;padding:12px 22px;background:#22c55e;color:#052e16;font-weight:800;border-radius:8px;text-decoration:none}
+  .cta:hover{background:#4ade80}
+  details{background:#1e293b;padding:10px 14px;border-radius:8px;margin-bottom:8px}
+  summary{cursor:pointer;font-weight:700;color:#f8fafc}
+  .meta{font-size:0.86rem;color:#94a3b8;margin-bottom:16px}
+  a{color:#38bdf8}
+</style>
+</head>
+<body>
+<div class="meta">Updated 2026-12-12 · 776 Relays Monitored (356 Online / 45.9%) · <a href="./index.html">Hub Index</a> · <a href="./data/gemini-hike-and-fx-audit-2026-12-12.json">CC-BY-4.0 JSON</a></div>
+<h1>「1元=1美元」中转站真实汇率照妖镜：1 秒反算暗加价倍率</h1>
+<div class="lead">2026-12-12 实测：众多标榜「1元=1美元」的 API 中转站通过 2x~5x 模型倍率、分组倍率与假缓存暗中提价至官方 1.35x~2.8x；且今日 776 站仅 356 家在线（45.9%），充值前须在 jvlangai.com 核验真实综合汇率与在线绿灯。</div>
+
+<h2>「1元=1美元」真实综合汇率反算器（零上传纯前端）</h2>
+<div class="calc">
+  <div class="calc-grid">
+    <div><label>实付人民币（¥）</label><input id="c_pay" type="number" value="100" step="10"></div>
+    <div><label>站内到账虚拟美元（$）</label><input id="c_usd" type="number" value="100" step="1"></div>
+    <div><label>模型倍率 × 分组倍率</label><input id="c_mul" type="number" value="9.5" step="0.1"></div>
+    <div><label>假缓存额外损耗（%）</label><input id="c_vat" type="number" value="15" step="1"></div>
+  </div>
+  <div id="c_out" class="out"></div>
+</div>
+<script>
+(function(){
+  function run(){
+    var pay = Math.max(1, parseFloat(document.getElementById('c_pay').value)||100);
+    var usd = Math.max(0.1, parseFloat(document.getElementById('c_usd').value)||100);
+    var mul = Math.max(0.1, parseFloat(document.getElementById('c_mul').value)||1);
+    var vat = Math.max(0, parseFloat(document.getElementById('c_vat').value)||0);
+    var effFx = (pay / usd) * mul * (1 + vat/100);
+    var officialFx = 7.25;
+    var ratio = effFx / officialFx;
+    var warn = ratio > 1.10 ? '⚠️ 暗加价杀猪预警！实际比官方直连更贵，立即换站' : '✅ 真实折扣有效，建议再核验今日在线绿灯';
+    document.getElementById('c_out').textContent = '真实综合汇率 ¥/官方1美元 = ' + effFx.toFixed(2) + ' (相对官方直连汇率 7.25: ' + (ratio*100).toFixed(0) + '%) — ' + warn;
+  }
+  ['c_pay','c_usd','c_mul','c_vat'].forEach(function(id){ document.getElementById(id).addEventListener('input', run); });
+  run();
+})();
+</script>
+
+<h2>常见中转站「1元=1美元」套路 vs 真实折合官方倍率对比</h2>
+<table>
+<thead><tr><th>宣传口号</th><th>充值汇率</th><th>隐藏模型/分组倍率</th><th>真实折合 ¥/USD</th><th>相对官方直连 (7.25)</th></tr></thead>
+<tbody>
+<tr><td>1元=1美元（良心真折）</td><td>1.0 ¥/$</td><td>3.5x × 1.0x</td><td>¥3.50 / USD</td><td>0.48x（真实 4.8 折）</td></tr>
+<tr><td>1元=1美元（常见暗加价）</td><td>1.0 ¥/$</td><td>5.0x × 1.8x</td><td>¥9.00 / USD</td><td>1.24x（比官方贵 24%）</td></tr>
+<tr><td>0.8元=1美元（双倍率杀猪）</td><td>0.8 ¥/$</td><td>6.0x × 2.0x + 假缓存</td><td>¥11.04 / USD</td><td>1.52x（比官方贵 52%）</td></tr>
+<tr><td>官方直连基准（OpenAI/Anthropic）</td><td>7.25 ¥/$</td><td>1.0x × 1.0x</td><td>¥7.25 / USD</td><td>1.00x（官方基准）</td></tr>
+</tbody>
+</table>
+
+<h2>3 步拆穿中转站暗加价倍率</h2>
+<ol><li><strong>第一步：查「模型倍率 × 分组倍率」乘积。</strong> 单看充值 1 元换 1 美元毫无意义，必须乘以该站点后台对 Claude/GPT 的模型与分组倍率。</li>
+<li><strong>第二步：对比 Prompt Cache 扣费是否透传 10%。</strong> 若 cache_read_input_tokens 按 30%~100% 扣费，Claude Code 多轮编程真实花费会直接翻 2~3 倍。</li>
+<li><strong>第三步：打开 jvlangai.com 照妖镜生成诊断卡。</strong> 主站内置 4 套一键预设与今日 356 家在线绿灯站横向比价，杜绝被杀猪或踩中跑路站。</li></ol>
+
+<h2>FAQ</h2>
+<details open><summary>为什么 1 元 = 1 美元反而比官方直连更贵？</summary><p>因为 New-API/One-API 后台可自由调高模型倍率与分组倍率，1.0 × 9.0x 就等于 9 元买 1 美元官方额度，比 7.25 汇率贵 24%。</p></details>
+<details open><summary>这个计算器会上传我的 API Key 或账单吗？</summary><p>不会，100% 在本地浏览器计算，零网络请求、绝不收集任何 Key。</p></details>
+<details open><summary>溢价超过多少就必须换站？</summary><p>真实综合汇率高于官方 1.10x（约 ¥7.98/USD）即触发暗加价预警，建议直接切换至合规模板或绿灯优选站。</p></details>
+<details open><summary>如何确认一个中转站今天有没有跑路？</summary><p>在 jvlangai.com/alive 查看 776 家中转站每日自动巡检结果，避开 420 家失联/异常站。</p></details>
+<details open><summary>不想研究复杂倍率怎么选最省心？</summary><p>直接看 jvlangai.com 首页第 1 梯队合作站或 /gpt-recharge 成品号，明码标价无隐藏倍率。</p></details>
+
+<p><a class="cta" href="https://jvlangai.com/tools/relay-rate-auditor?utm_source=github_pages&utm_campaign=w49_fx_auditor">打开 jvlangai.com 完整版「汇率倍率照妖镜」与防杀猪诊断卡 ↗</a></p>
+</body>
+</html>

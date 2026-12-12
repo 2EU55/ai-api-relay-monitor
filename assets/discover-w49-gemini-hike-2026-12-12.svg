@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e293b"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg1)"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <text x="88" y="128" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="24" font-weight="700">JVLANG AI LIVE BENCHMARK · 2026-12-12 (776 RELAYS · 356 ONLINE / 45.9%)</text>
+  <text x="88" y="206" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="48" font-weight="800">Gemini 3.8 Flash 20-Day Price Hike</text>
+  <text x="88" y="264" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="36" font-weight="700">Jan 1, 2027: $0.75/$3.75 → $1.50/$7.50 (+100%) &amp; Claude 403 Decouple</text>
+  <rect x="88" y="316" width="320" height="156" rx="16" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="112" y="362" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="20">Thinking Token Trap</text>
+  <text x="112" y="418" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="42" font-weight="800">$7.50 / 1M</text>
+  <text x="112" y="452" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="18">Billed at output rate</text>
+  <rect x="440" y="316" width="320" height="156" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="464" y="362" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="20">Argon Retirement</text>
+  <text x="464" y="418" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="42" font-weight="800">72 Hours Left</text>
+  <text x="464" y="452" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="18">2026-12-15 → Carbon $4/$20</text>
+  <rect x="792" y="316" width="320" height="156" rx="16" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+  <text x="816" y="362" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="20">Live Relay Survival</text>
+  <text x="816" y="418" fill="#22c55e" font-family="system-ui,sans-serif" font-size="42" font-weight="800">356 / 776</text>
+  <text x="816" y="452" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="18">45.9% Online · 420 Offline</text>
+  <text x="88" y="542" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="22">Verify live green status &amp; full migration calculator at jvlangai.com/guides/gemini-3-8-flash-price-hike-claude-403-decouple</text>
+</svg>

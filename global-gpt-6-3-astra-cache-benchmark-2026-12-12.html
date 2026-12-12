@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>GPT-6.3 Astra ($8/$40) Cache Read ($0.40/M) & Responses API Cost Benchmark (2026-12-12)</title>
+<meta name="description" content="Measured 2026-12-12: GPT-6.3 Astra launched Dec 11 at $8/$40 (1.05M ctx, $0.40/M cache read). Pairing 80% GPT-6.2 Sol ($2/$10) with 20% Astra cuts monthly agent spend by 60%; verify live relay prices across 356/776 online stations at jvlangai.com.">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/global-gpt-6-3-astra-cache-benchmark-2026-12-12.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GPT-6.3 Astra ($8/$40) Cache Read ($0.40/M) & Responses API Cost Benchmark (2026-12-12)">
+<meta property="og:description" content="Measured 2026-12-12: GPT-6.3 Astra launched Dec 11 at $8/$40 (1.05M ctx, $0.40/M cache read). Pairing 80% GPT-6.2 Sol ($2/$10) with 20% Astra cuts monthly agent spend by 60%; verify live relay prices across 356/776 online stations at jvlangai.com.">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-w49-fx-auditor-2026-12-12.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"GPT-6.3 Astra ($8/$40) Cache Read ($0.40/M) & Responses API Cost Benchmark (2026-12-12)","datePublished":"2026-12-12","dateModified":"2026-12-12","inLanguage":"en","author":{"@type":"Organization","name":"Jvlang AI Relay Monitor","url":"https://jvlangai.com"},"image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-w49-fx-auditor-2026-12-12.svg","width":1200,"height":630}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When was GPT-6.3 Astra released?","acceptedAnswer":{"@type":"Answer","text":"December 11, 2026, priced at $8/1M input and $40/1M output with a 1.05M context window."}},{"@type":"Question","name":"How much does GPT-6.3 Astra Cache Read cost?","acceptedAnswer":{"@type":"Answer","text":"$0.40 per 1M tokens (95% discount vs uncached input)."}},{"@type":"Question","name":"How does 80/20 hybrid routing save money?","acceptedAnswer":{"@type":"Answer","text":"Sending 80% of requests to GPT-6.2 Sol ($2/$10) and 20% to GPT-6.3 Astra ($8/$40) reduces blended cost by 60%."}},{"@type":"Question","name":"Where can I compare live GPT-6.3 Astra relay quotes?","acceptedAnswer":{"@type":"Answer","text":"At https://jvlangai.com/models/gpt-6-3-astra (cleaned of abnormal spam quotes)."}},{"@type":"Question","name":"Is there an open CLI to check relay status?","acceptedAnswer":{"@type":"Answer","text":"Yes, MIT-licensed 2EU55/jvlang-relay-cli and Remote MCP https://jvlangai.com/mcp."}}]}]}</script>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:960px;margin:0 auto;padding:24px;background:#0f172a;color:#e2e8f0;line-height:1.65}
+  h1{font-size:1.85rem;color:#f8fafc;margin-bottom:12px}
+  h2{font-size:1.3rem;color:#38bdf8;margin-top:28px;border-bottom:1px solid #334155;padding-bottom:6px}
+  .lead{background:#1e293b;border-left:4px solid #22c55e;padding:14px 16px;border-radius:8px;font-size:1.03rem}
+  table{width:100%;border-collapse:collapse;margin:16px 0;background:#111827;border-radius:8px;overflow:hidden}
+  th,td{border:1px solid #334155;padding:10px 12px;text-align:left;font-size:0.94rem}
+  th{background:#1e293b;color:#38bdf8}
+  .calc{background:#1e293b;padding:18px;border-radius:12px;border:1px solid #334155;margin:18px 0}
+  .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:12px}
+  label{display:block;font-size:0.86rem;color:#94a3b8;margin-bottom:4px}
+  input,select{width:100%;padding:8px 10px;border-radius:6px;border:1px solid #475569;background:#0f172a;color:#f8fafc;box-sizing:border-box}
+  .out{background:#0b1220;padding:12px;border-radius:8px;border:1px solid #22c55e;color:#f8fafc;font-weight:600}
+  .cta{display:inline-block;margin-top:14px;padding:12px 22px;background:#22c55e;color:#052e16;font-weight:800;border-radius:8px;text-decoration:none}
+  .cta:hover{background:#4ade80}
+  details{background:#1e293b;padding:10px 14px;border-radius:8px;margin-bottom:8px}
+  summary{cursor:pointer;font-weight:700;color:#f8fafc}
+  .meta{font-size:0.86rem;color:#94a3b8;margin-bottom:16px}
+  a{color:#38bdf8}
+</style>
+</head>
+<body>
+<div class="meta">Updated 2026-12-12 · 776 Relays Monitored (356 Online / 45.9%) · <a href="./index.html">Hub Index</a> · <a href="./data/gemini-hike-and-fx-audit-2026-12-12.json">CC-BY-4.0 JSON</a></div>
+<h1>GPT-6.3 Astra ($8/$40) Prompt Cache ($0.40/M) & 80/20 Hybrid Routing Benchmark</h1>
+<div class="lead">Measured 2026-12-12: GPT-6.3 Astra launched Dec 11 at $8/$40 (1.05M ctx, $0.40/M cache read). Pairing 80% GPT-6.2 Sol ($2/$10) with 20% Astra cuts monthly agent spend by 60%; verify live relay prices across 356/776 online stations at jvlangai.com.</div>
+
+<h2>GPT-6.3 Astra Cache & Hybrid Savings Calculator</h2>
+<div class="calc">
+  <div class="calc-grid">
+    <div><label>Actual Spend ($)</label><input id="c_pay" type="number" value="100" step="10"></div>
+    <div><label>Official Equivalent ($)</label><input id="c_usd" type="number" value="100" step="1"></div>
+    <div><label>Relay Multiplier</label><input id="c_mul" type="number" value="1" step="0.1"></div>
+    <div><label>Unpassed Cache Penalty (%)</label><input id="c_vat" type="number" value="0" step="1"></div>
+  </div>
+  <div id="c_out" class="out"></div>
+</div>
+<script>
+(function(){
+  function run(){
+    var pay = Math.max(1, parseFloat(document.getElementById('c_pay').value)||100);
+    var usd = Math.max(0.1, parseFloat(document.getElementById('c_usd').value)||100);
+    var mul = Math.max(0.1, parseFloat(document.getElementById('c_mul').value)||1);
+    var vat = Math.max(0, parseFloat(document.getElementById('c_vat').value)||0);
+    var effFx = (pay / usd) * mul * (1 + vat/100);
+    var officialFx = 1;
+    var ratio = effFx / officialFx;
+    var warn = ratio > 1.10 ? '⚠️ Effective rate >1.10x — switch to verified green relay or hybrid routing' : '✅ Competitive cost profile — check live uptime on jvlangai.com';
+    document.getElementById('c_out').textContent = 'Effective Cost per $1 Official = ' + effFx.toFixed(2) + ' (vs Official Direct: ' + (ratio*100).toFixed(0) + '%) — ' + warn;
+  }
+  ['c_pay','c_usd','c_mul','c_vat'].forEach(function(id){ document.getElementById(id).addEventListener('input', run); });
+  run();
+})();
+</script>
+
+<h2>GPT-6.3 Astra vs Peer Flagships (2026-12-12 Official Pricing)</h2>
+<table>
+<thead><tr><th>Model</th><th>Official Input</th><th>Official Output</th><th>Context</th><th>Key Strength</th></tr></thead>
+<tbody>
+<tr><td>GPT-6.3 Astra</td><td>$8.00/M</td><td>$40.00/M</td><td>1.05M</td><td>24h Persistent Agent, +25% API speed, native AV</td></tr>
+<tr><td>GPT-6.2 Sol</td><td>$2.00/M</td><td>$10.00/M</td><td>1.05M</td><td>4x cheaper Responses API coding</td></tr>
+<tr><td>Claude Opus 5.5</td><td>$4.00/M</td><td>$20.00/M</td><td>1.00M</td><td>Half the price of Astra for deep coding</td></tr>
+<tr><td>Gemini 4 Neon</td><td>$3.00/M</td><td>$15.00/M</td><td>1.05M</td><td>Strong multimodal reasoning value</td></tr>
+<tr><td>Grok 4.7</td><td>$2.00/M</td><td>$6.00/M</td><td>500K</td><td>Fast output pricing at $6/M</td></tr>
+</tbody>
+</table>
+
+<h2>3-Step Astra Production Optimization</h2>
+<ol><li><strong>Step 1: Enable wire_api = "responses" in Codex CLI.</strong> Required for stateful 24h agent runs and maximum cache hit rates.</li>
+<li><strong>Step 2: Route routine edits to GPT-6.2 Sol ($2/$10).</strong> Reserve GPT-6.3 Astra for architectural reviews and complex debugging.</li>
+<li><strong>Step 3: Audit relay cache_read_input_tokens before scaling.</strong> Missing $0.40/M cache passthrough can inflate agent loops by 5x–10x; check jvlangai.com/models/gpt-6-3-astra.</li></ol>
+
+<h2>FAQ</h2>
+<details open><summary>When was GPT-6.3 Astra released?</summary><p>December 11, 2026, priced at $8/1M input and $40/1M output with a 1.05M context window.</p></details>
+<details open><summary>How much does GPT-6.3 Astra Cache Read cost?</summary><p>$0.40 per 1M tokens (95% discount vs uncached input).</p></details>
+<details open><summary>How does 80/20 hybrid routing save money?</summary><p>Sending 80% of requests to GPT-6.2 Sol ($2/$10) and 20% to GPT-6.3 Astra ($8/$40) reduces blended cost by 60%.</p></details>
+<details open><summary>Where can I compare live GPT-6.3 Astra relay quotes?</summary><p>At https://jvlangai.com/models/gpt-6-3-astra (cleaned of abnormal spam quotes).</p></details>
+<details open><summary>Is there an open CLI to check relay status?</summary><p>Yes, MIT-licensed 2EU55/jvlang-relay-cli and Remote MCP https://jvlangai.com/mcp.</p></details>
+
+<p><a class="cta" href="https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_pages&utm_campaign=w49_global_astra">Compare Live GPT-6.3 Astra Pricing Across 356 Online Relays on jvlangai.com ↗</a></p>
+</body>
+</html>

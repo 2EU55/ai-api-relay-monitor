@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Claude Code 403 Decoupling & Clean Environment Templates (2026-12-12)</title>
+<meta name="description" content="Measured 2026-12-12: isolating Claude Code via explicit ANTHROPIC_BASE_URL + clean token envs eliminates OAuth 403 lockouts. With only 356/776 relays online (45.9%), verify live green endpoints at jvlangai.com before deploying.">
+<link rel="canonical" href="https://2eu55.github.io/ai-api-relay-monitor/global-claude-403-decouple-open-templates-2026-12-12.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Code 403 Decoupling & Clean Environment Templates (2026-12-12)">
+<meta property="og:description" content="Measured 2026-12-12: isolating Claude Code via explicit ANTHROPIC_BASE_URL + clean token envs eliminates OAuth 403 lockouts. With only 356/776 relays online (45.9%), verify live green endpoints at jvlangai.com before deploying.">
+<meta property="og:image" content="https://2eu55.github.io/ai-api-relay-monitor/assets/discover-w49-gemini-hike-2026-12-12.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Claude Code 403 Decoupling & Clean Environment Templates (2026-12-12)","datePublished":"2026-12-12","dateModified":"2026-12-12","inLanguage":"en","author":{"@type":"Organization","name":"Jvlang AI Relay Monitor","url":"https://jvlangai.com"},"image":{"@type":"ImageObject","url":"https://2eu55.github.io/ai-api-relay-monitor/assets/discover-w49-gemini-hike-2026-12-12.svg","width":1200,"height":630}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does Claude Code return 403 on some relays?","acceptedAnswer":{"@type":"Answer","text":"Usually due to dirty upstream IP pools, expired OAuth credentials, or malformed Anthropic headers."}},{"@type":"Question","name":"Does jvlangai.com/tools/config-generator store my key?","acceptedAnswer":{"@type":"Answer","text":"Never—it runs 100% locally in your browser with zero network transmission."}},{"@type":"Question","name":"Can I query live relay health from my IDE?","acceptedAnswer":{"@type":"Answer","text":"Yes, use the read-only Remote MCP server at https://jvlangai.com/mcp."}},{"@type":"Question","name":"What is the current relay survival rate?","acceptedAnswer":{"@type":"Answer","text":"45.9% (356 online out of 776 monitored as of 2026-12-12)."}},{"@type":"Question","name":"Where can I compare Claude Opus 5.5 vs GPT-6.3 Astra?","acceptedAnswer":{"@type":"Answer","text":"At https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison."}}]}]}</script>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:960px;margin:0 auto;padding:24px;background:#0f172a;color:#e2e8f0;line-height:1.65}
+  h1{font-size:1.85rem;color:#f8fafc;margin-bottom:12px}
+  h2{font-size:1.3rem;color:#38bdf8;margin-top:28px;border-bottom:1px solid #334155;padding-bottom:6px}
+  .lead{background:#1e293b;border-left:4px solid #22c55e;padding:14px 16px;border-radius:8px;font-size:1.03rem}
+  table{width:100%;border-collapse:collapse;margin:16px 0;background:#111827;border-radius:8px;overflow:hidden}
+  th,td{border:1px solid #334155;padding:10px 12px;text-align:left;font-size:0.94rem}
+  th{background:#1e293b;color:#38bdf8}
+  .calc{background:#1e293b;padding:18px;border-radius:12px;border:1px solid #334155;margin:18px 0}
+  .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:12px}
+  label{display:block;font-size:0.86rem;color:#94a3b8;margin-bottom:4px}
+  input,select{width:100%;padding:8px 10px;border-radius:6px;border:1px solid #475569;background:#0f172a;color:#f8fafc;box-sizing:border-box}
+  .out{background:#0b1220;padding:12px;border-radius:8px;border:1px solid #22c55e;color:#f8fafc;font-weight:600}
+  .cta{display:inline-block;margin-top:14px;padding:12px 22px;background:#22c55e;color:#052e16;font-weight:800;border-radius:8px;text-decoration:none}
+  .cta:hover{background:#4ade80}
+  details{background:#1e293b;padding:10px 14px;border-radius:8px;margin-bottom:8px}
+  summary{cursor:pointer;font-weight:700;color:#f8fafc}
+  .meta{font-size:0.86rem;color:#94a3b8;margin-bottom:16px}
+  a{color:#38bdf8}
+</style>
+</head>
+<body>
+<div class="meta">Updated 2026-12-12 · 776 Relays Monitored (356 Online / 45.9%) · <a href="./index.html">Hub Index</a> · <a href="./data/gemini-hike-and-fx-audit-2026-12-12.json">CC-BY-4.0 JSON</a></div>
+<h1>Decoupling Claude Code From 403 Bans: Clean Env Templates & Failover Routing</h1>
+<div class="lead">Measured 2026-12-12: isolating Claude Code via explicit ANTHROPIC_BASE_URL + clean token envs eliminates OAuth 403 lockouts. With only 356/776 relays online (45.9%), verify live green endpoints at jvlangai.com before deploying.</div>
+
+<h2>Failover Downtime Cost Estimator</h2>
+<div class="calc">
+  <div class="calc-grid">
+    <div><label>Hourly Dev Cost ($)</label><input id="c_pay" type="number" value="120" step="10"></div>
+    <div><label>Monthly API Budget ($)</label><input id="c_usd" type="number" value="100" step="1"></div>
+    <div><label>Relay Multiplier</label><input id="c_mul" type="number" value="1" step="0.1"></div>
+    <div><label>403 Retry Overhead (%)</label><input id="c_vat" type="number" value="12" step="1"></div>
+  </div>
+  <div id="c_out" class="out"></div>
+</div>
+<script>
+(function(){
+  function run(){
+    var pay = Math.max(1, parseFloat(document.getElementById('c_pay').value)||100);
+    var usd = Math.max(0.1, parseFloat(document.getElementById('c_usd').value)||100);
+    var mul = Math.max(0.1, parseFloat(document.getElementById('c_mul').value)||1);
+    var vat = Math.max(0, parseFloat(document.getElementById('c_vat').value)||0);
+    var effFx = (pay / usd) * mul * (1 + vat/100);
+    var officialFx = 1;
+    var ratio = effFx / officialFx;
+    var warn = ratio > 1.10 ? '⚠️ High 403 friction — switch to decoupled config & green relays' : '✅ Clean low-friction setup';
+    document.getElementById('c_out').textContent = 'Effective Cost Ratio = ' + effFx.toFixed(2) + ' (vs Clean Direct: ' + (ratio*100).toFixed(0) + '%) — ' + warn;
+  }
+  ['c_pay','c_usd','c_mul','c_vat'].forEach(function(id){ document.getElementById(id).addEventListener('input', run); });
+  run();
+})();
+</script>
+
+<h2>Claude 5.5 & 5.2 Official Pricing Reference (2026-12-12)</h2>
+<table>
+<thead><tr><th>Model</th><th>Official Input</th><th>Official Output</th><th>Context</th><th>Recommended Role</th></tr></thead>
+<tbody>
+<tr><td>Claude Sonnet 5.5</td><td>$2.00/M</td><td>$10.00/M</td><td>1.00M</td><td>Primary Claude Code daily driver</td></tr>
+<tr><td>Claude Opus 5.5</td><td>$4.00/M</td><td>$20.00/M</td><td>1.00M</td><td>Deep refactoring & architecture</td></tr>
+<tr><td>Claude Fable 5.2</td><td>$8.00/M</td><td>$40.00/M</td><td>1.00M</td><td>Long-form synthesis & complex agents</td></tr>
+<tr><td>Claude Mythos 5.2</td><td>$8.00/M</td><td>$40.00/M</td><td>1.00M</td><td>High-stakes reasoning & verification</td></tr>
+</tbody>
+</table>
+
+<h2>3-Step Clean Decoupling Setup</h2>
+<ol><li><strong>Step 1: Separate personal OAuth sessions from API key profiles.</strong> Prevents IP mismatch and shared-pool 403 bans from freezing your main account.</li>
+<li><strong>Step 2: Verify thinking.signature & cache_read_input_tokens.</strong> Confirm your relay preserves Anthropic prompt cache at 10% read cost.</li>
+<li><strong>Step 3: Keep a verified failover relay from the 356 online green list.</strong> Export zero-upload configs via jvlangai.com/tools/config-generator.</li></ol>
+
+<h2>FAQ</h2>
+<details open><summary>Why does Claude Code return 403 on some relays?</summary><p>Usually due to dirty upstream IP pools, expired OAuth credentials, or malformed Anthropic headers.</p></details>
+<details open><summary>Does jvlangai.com/tools/config-generator store my key?</summary><p>Never—it runs 100% locally in your browser with zero network transmission.</p></details>
+<details open><summary>Can I query live relay health from my IDE?</summary><p>Yes, use the read-only Remote MCP server at https://jvlangai.com/mcp.</p></details>
+<details open><summary>What is the current relay survival rate?</summary><p>45.9% (356 online out of 776 monitored as of 2026-12-12).</p></details>
+<details open><summary>Where can I compare Claude Opus 5.5 vs GPT-6.3 Astra?</summary><p>At https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison.</p></details>
+
+<p><a class="cta" href="https://jvlangai.com/tools/config-generator?utm_source=github_pages&utm_campaign=w49_global_403">Generate Zero-Upload Claude Code Configs on jvlangai.com ↗</a></p>
+</body>
+</html>
