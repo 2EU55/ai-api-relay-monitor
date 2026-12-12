@@ -1,0 +1,19 @@
+slug,model,vendor,released,official_input_usd_1m,official_output_usd_1m,cleaned_quotes,floor_note,live_url
+gpt-6-3-astra,"GPT-6.3 Astra","OpenAI",2026-12-11,8,40,2,"$4/$20 (50% off after outlier purge)",https://jvlangai.com/models/gpt-6-3-astra
+gpt-6-2-astra,"GPT-6.2 Astra","OpenAI",2026-11-17,8,40,422,"422 verified quotes",https://jvlangai.com/models/gpt-6-2-astra
+gpt-6-2-sol,"GPT-6.2 Sol","OpenAI",2026-11-17,2,10,419,"419 verified quotes",https://jvlangai.com/models/gpt-6-2-sol
+gemini-4-neon,"Gemini 4 Neon","Google",2026-11-18,3,15,366,"Recommended Argon replacement",https://jvlangai.com/models/gemini-4-neon
+gemini-4-carbon,"Gemini 4 Carbon","Google",2026-11-10,4,20,393,"Heavy reasoning tier",https://jvlangai.com/models/gemini-4-carbon
+gemini-4-hydrogen,"Gemini 4 Hydrogen","Google",2026-11-12,1.5,7.5,440,"High-volume budget tier",https://jvlangai.com/models/gemini-4-hydrogen
+gemini-4-argon,"Gemini 4 Argon","Google",2026-10-13,4,20,577,"SUNSET 2026-12-15 (72h left)",https://jvlangai.com/models/gemini-4-argon
+gemini-3-8-flash,"Gemini 3.8 Flash","Google",2026-09-02,0.825,4.125,690,"2x price hike on 2027-01-01 (20d left)",https://jvlangai.com/models/gemini-3-8-flash
+claude-opus-5-5,"Claude Opus 5.5","Anthropic",2026-09-22,4,20,1463,"1,463 verified quotes",https://jvlangai.com/models/claude-opus-5-5
+claude-sonnet-5-5,"Claude Sonnet 5.5","Anthropic",2026-09-28,2,10,1210,"1,210 verified quotes",https://jvlangai.com/models/claude-sonnet-5-5
+claude-fable-5-2,"Claude Fable 5.2","Anthropic",2026-11-09,8,40,493,"493 verified quotes",https://jvlangai.com/models/claude-fable-5-2
+claude-mythos-5-2,"Claude Mythos 5.2","Anthropic",2026-11-09,8,40,7,"7 verified quotes",https://jvlangai.com/models/claude-mythos-5-2
+glm-5-4,"GLM 5.4","Zhipu AI",2026-12-02,1.4,4.4,103,"103 verified quotes",https://jvlangai.com/models/glm-5-4
+minimax-m4,"MiniMax M4","MiniMax",2026-12-03,0.8,3.1,66,"66 verified quotes",https://jvlangai.com/models/minimax-m4
+qwen4-max,"Qwen4 Max","Alibaba",2026-11-16,1.425,4.275,104,"104 verified quotes",https://jvlangai.com/models/qwen4-max
+kimi-k3-1-pro,"Kimi K3.1 Pro","Moonshot",2026-10-23,0.253,8.1,158,"158 verified quotes",https://jvlangai.com/models/kimi-k3-1-pro
+deepseek-v4-pro,"DeepSeek V4 Pro","DeepSeek",2026-04-24,0.4311,1.5368,384,"384 verified quotes",https://jvlangai.com/models/deepseek-v4-pro
+grok-4-7,"Grok 4.7","xAI",2026-09-21,2,6,217,"217 verified quotes",https://jvlangai.com/models/grok-4-7

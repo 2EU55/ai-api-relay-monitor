@@ -1,0 +1,213 @@
+{
+  "generatedAt": "2026-12-12T08:50:00+08:00",
+  "license": "CC-BY-4.0",
+  "source": "https://jvlangai.com/alive",
+  "relayAudit": {
+    "totalTracked": 776,
+    "online": 356,
+    "uptimePct": 45.9,
+    "cleanedQuotes": 95881,
+    "outliersPurged": 3487,
+    "zeroDirtyPurged": 146
+  },
+  "models": [
+    {
+      "slug": "gpt-6-3-astra",
+      "model": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "released": "2026-12-11",
+      "official_input_usd_1m": 8,
+      "official_output_usd_1m": 40,
+      "cleaned_quotes": 2,
+      "floor_note": "$4/$20 (50% off after outlier purge)",
+      "live_url": "https://jvlangai.com/models/gpt-6-3-astra"
+    },
+    {
+      "slug": "gpt-6-2-astra",
+      "model": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "released": "2026-11-17",
+      "official_input_usd_1m": 8,
+      "official_output_usd_1m": 40,
+      "cleaned_quotes": 422,
+      "floor_note": "422 verified quotes",
+      "live_url": "https://jvlangai.com/models/gpt-6-2-astra"
+    },
+    {
+      "slug": "gpt-6-2-sol",
+      "model": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "released": "2026-11-17",
+      "official_input_usd_1m": 2,
+      "official_output_usd_1m": 10,
+      "cleaned_quotes": 419,
+      "floor_note": "419 verified quotes",
+      "live_url": "https://jvlangai.com/models/gpt-6-2-sol"
+    },
+    {
+      "slug": "gemini-4-neon",
+      "model": "Gemini 4 Neon",
+      "vendor": "Google",
+      "released": "2026-11-18",
+      "official_input_usd_1m": 3,
+      "official_output_usd_1m": 15,
+      "cleaned_quotes": 366,
+      "floor_note": "Recommended Argon replacement",
+      "live_url": "https://jvlangai.com/models/gemini-4-neon"
+    },
+    {
+      "slug": "gemini-4-carbon",
+      "model": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "released": "2026-11-10",
+      "official_input_usd_1m": 4,
+      "official_output_usd_1m": 20,
+      "cleaned_quotes": 393,
+      "floor_note": "Heavy reasoning tier",
+      "live_url": "https://jvlangai.com/models/gemini-4-carbon"
+    },
+    {
+      "slug": "gemini-4-hydrogen",
+      "model": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "released": "2026-11-12",
+      "official_input_usd_1m": 1.5,
+      "official_output_usd_1m": 7.5,
+      "cleaned_quotes": 440,
+      "floor_note": "High-volume budget tier",
+      "live_url": "https://jvlangai.com/models/gemini-4-hydrogen"
+    },
+    {
+      "slug": "gemini-4-argon",
+      "model": "Gemini 4 Argon",
+      "vendor": "Google",
+      "released": "2026-10-13",
+      "official_input_usd_1m": 4,
+      "official_output_usd_1m": 20,
+      "cleaned_quotes": 577,
+      "floor_note": "SUNSET 2026-12-15 (72h left)",
+      "live_url": "https://jvlangai.com/models/gemini-4-argon"
+    },
+    {
+      "slug": "gemini-3-8-flash",
+      "model": "Gemini 3.8 Flash",
+      "vendor": "Google",
+      "released": "2026-09-02",
+      "official_input_usd_1m": 0.825,
+      "official_output_usd_1m": 4.125,
+      "cleaned_quotes": 690,
+      "floor_note": "2x price hike on 2027-01-01 (20d left)",
+      "live_url": "https://jvlangai.com/models/gemini-3-8-flash"
+    },
+    {
+      "slug": "claude-opus-5-5",
+      "model": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "released": "2026-09-22",
+      "official_input_usd_1m": 4,
+      "official_output_usd_1m": 20,
+      "cleaned_quotes": 1463,
+      "floor_note": "1,463 verified quotes",
+      "live_url": "https://jvlangai.com/models/claude-opus-5-5"
+    },
+    {
+      "slug": "claude-sonnet-5-5",
+      "model": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "released": "2026-09-28",
+      "official_input_usd_1m": 2,
+      "official_output_usd_1m": 10,
+      "cleaned_quotes": 1210,
+      "floor_note": "1,210 verified quotes",
+      "live_url": "https://jvlangai.com/models/claude-sonnet-5-5"
+    },
+    {
+      "slug": "claude-fable-5-2",
+      "model": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "released": "2026-11-09",
+      "official_input_usd_1m": 8,
+      "official_output_usd_1m": 40,
+      "cleaned_quotes": 493,
+      "floor_note": "493 verified quotes",
+      "live_url": "https://jvlangai.com/models/claude-fable-5-2"
+    },
+    {
+      "slug": "claude-mythos-5-2",
+      "model": "Claude Mythos 5.2",
+      "vendor": "Anthropic",
+      "released": "2026-11-09",
+      "official_input_usd_1m": 8,
+      "official_output_usd_1m": 40,
+      "cleaned_quotes": 7,
+      "floor_note": "7 verified quotes",
+      "live_url": "https://jvlangai.com/models/claude-mythos-5-2"
+    },
+    {
+      "slug": "glm-5-4",
+      "model": "GLM 5.4",
+      "vendor": "Zhipu AI",
+      "released": "2026-12-02",
+      "official_input_usd_1m": 1.4,
+      "official_output_usd_1m": 4.4,
+      "cleaned_quotes": 103,
+      "floor_note": "103 verified quotes",
+      "live_url": "https://jvlangai.com/models/glm-5-4"
+    },
+    {
+      "slug": "minimax-m4",
+      "model": "MiniMax M4",
+      "vendor": "MiniMax",
+      "released": "2026-12-03",
+      "official_input_usd_1m": 0.8,
+      "official_output_usd_1m": 3.1,
+      "cleaned_quotes": 66,
+      "floor_note": "66 verified quotes",
+      "live_url": "https://jvlangai.com/models/minimax-m4"
+    },
+    {
+      "slug": "qwen4-max",
+      "model": "Qwen4 Max",
+      "vendor": "Alibaba",
+      "released": "2026-11-16",
+      "official_input_usd_1m": 1.425,
+      "official_output_usd_1m": 4.275,
+      "cleaned_quotes": 104,
+      "floor_note": "104 verified quotes",
+      "live_url": "https://jvlangai.com/models/qwen4-max"
+    },
+    {
+      "slug": "kimi-k3-1-pro",
+      "model": "Kimi K3.1 Pro",
+      "vendor": "Moonshot",
+      "released": "2026-10-23",
+      "official_input_usd_1m": 0.253,
+      "official_output_usd_1m": 8.1,
+      "cleaned_quotes": 158,
+      "floor_note": "158 verified quotes",
+      "live_url": "https://jvlangai.com/models/kimi-k3-1-pro"
+    },
+    {
+      "slug": "deepseek-v4-pro",
+      "model": "DeepSeek V4 Pro",
+      "vendor": "DeepSeek",
+      "released": "2026-04-24",
+      "official_input_usd_1m": 0.4311,
+      "official_output_usd_1m": 1.5368,
+      "cleaned_quotes": 384,
+      "floor_note": "384 verified quotes",
+      "live_url": "https://jvlangai.com/models/deepseek-v4-pro"
+    },
+    {
+      "slug": "grok-4-7",
+      "model": "Grok 4.7",
+      "vendor": "xAI",
+      "released": "2026-09-21",
+      "official_input_usd_1m": 2,
+      "official_output_usd_1m": 6,
+      "cleaned_quotes": 217,
+      "floor_note": "217 verified quotes",
+      "live_url": "https://jvlangai.com/models/grok-4-7"
+    }
+  ]
+}
