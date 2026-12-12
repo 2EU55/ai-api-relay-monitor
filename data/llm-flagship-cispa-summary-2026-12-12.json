@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "2026-12-12.1",
+  "license": "CC-BY-4.0",
+  "generatedAt": "2026-12-12T09:55:00+08:00",
+  "source": "https://jvlangai.com/alive",
+  "tamperingDetector": "https://jvlangai.com/tools/fake-model-detector-prompts",
+  "directTopUp": "https://jvlangai.com/gpt-recharge",
+  "telemetry": {
+    "totalMonitoredRelays": 776,
+    "onlineRelays": 356,
+    "survivalRatePct": 45.9,
+    "cleanedQuoteRows": 94846,
+    "note": "Macro official benchmark & survival summary only. Live per-station quotes require checking jvlangai.com."
+  },
+  "flagshipModels": [
+    {
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "released": "2026-12-11",
+      "officialInputUsd": 8,
+      "officialOutputUsd": 40,
+      "contextLength": 1050000,
+      "riskNote": "Only 2 live relays (0.26%); >272K doubles to $16/$60",
+      "liveUrl": "https://jvlangai.com/models/gpt-6-3-astra"
+    },
+    {
+      "slug": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "released": "2026-11-17",
+      "officialInputUsd": 8,
+      "officialOutputUsd": 40,
+      "contextLength": 1050000,
+      "riskNote": "Verify L2 fingerprint against silent downgrade to Sol",
+      "liveUrl": "https://jvlangai.com/models/gpt-6-2-astra"
+    },
+    {
+      "slug": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "released": "2026-11-17",
+      "officialInputUsd": 2,
+      "officialOutputUsd": 10,
+      "contextLength": 1050000,
+      "riskNote": "High-efficiency coding tier",
+      "liveUrl": "https://jvlangai.com/models/gpt-6-2-sol"
+    },
+    {
+      "slug": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "vendor": "Google",
+      "released": "2026-11-18",
+      "officialInputUsd": 3,
+      "officialOutputUsd": 15,
+      "contextLength": 1048576,
+      "riskNote": "Recommended migration target for retiring Argon",
+      "liveUrl": "https://jvlangai.com/models/gemini-4-neon"
+    },
+    {
+      "slug": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "released": "2026-11-10",
+      "officialInputUsd": 4,
+      "officialOutputUsd": 20,
+      "contextLength": 1048576,
+      "riskNote": "Heavy reasoning & coding flagship",
+      "liveUrl": "https://jvlangai.com/models/gemini-4-carbon"
+    },
+    {
+      "slug": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "released": "2026-11-12",
+      "officialInputUsd": 1.5,
+      "officialOutputUsd": 7.5,
+      "contextLength": 1048576,
+      "riskNote": "Low-cost high-throughput alternative",
+      "liveUrl": "https://jvlangai.com/models/gemini-4-hydrogen"
+    },
+    {
+      "slug": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "vendor": "Google",
+      "released": "2026-10-13",
+      "officialInputUsd": 4,
+      "officialOutputUsd": 20,
+      "contextLength": 1048576,
+      "riskNote": "Retiring 2026-12-15; migrate to Neon/Carbon",
+      "liveUrl": "https://jvlangai.com/models/gemini-4-argon"
+    },
+    {
+      "slug": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "released": "2026-09-22",
+      "officialInputUsd": 4,
+      "officialOutputUsd": 20,
+      "contextLength": 1000000,
+      "riskNote": "High CISPA tampering risk; verify Prompt Cache headers",
+      "liveUrl": "https://jvlangai.com/models/claude-opus-5-5"
+    },
+    {
+      "slug": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "released": "2026-09-28",
+      "officialInputUsd": 2,
+      "officialOutputUsd": 10,
+      "contextLength": 1000000,
+      "riskNote": "Primary coding baseline; check 5h/weekly caps",
+      "liveUrl": "https://jvlangai.com/models/claude-sonnet-5-5"
+    },
+    {
+      "slug": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "released": "2026-11-09",
+      "officialInputUsd": 8,
+      "officialOutputUsd": 40,
+      "contextLength": 1000000,
+      "riskNote": "Anomalous per-request quotes cleaned (0 outliers)",
+      "liveUrl": "https://jvlangai.com/models/claude-fable-5-2"
+    },
+    {
+      "slug": "glm-5-4",
+      "name": "GLM 5.4",
+      "vendor": "Zhipu",
+      "released": "2026-12-02",
+      "officialInputUsd": 1.4,
+      "officialOutputUsd": 4.4,
+      "contextLength": 1048576,
+      "riskNote": "Dec-2026 release; compliant CN invoice options available",
+      "liveUrl": "https://jvlangai.com/models/glm-5-4"
+    },
+    {
+      "slug": "minimax-m4",
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "released": "2026-12-03",
+      "officialInputUsd": 0.8,
+      "officialOutputUsd": 3.1,
+      "contextLength": 1000000,
+      "riskNote": "Dec-2026 release; high cost-efficiency",
+      "liveUrl": "https://jvlangai.com/models/minimax-m4"
+    },
+    {
+      "slug": "qwen4-max",
+      "name": "Qwen4 Max",
+      "vendor": "Qwen",
+      "released": "2026-11-16",
+      "officialInputUsd": 1.425,
+      "officialOutputUsd": 4.275,
+      "contextLength": 1000000,
+      "riskNote": "Aliyun Bailian official Coding Plan supported",
+      "liveUrl": "https://jvlangai.com/models/qwen4-max"
+    },
+    {
+      "slug": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "vendor": "DeepSeek",
+      "released": "2026-04-24",
+      "officialInputUsd": 0.4007,
+      "officialOutputUsd": 1.558,
+      "contextLength": 1048576,
+      "riskNote": "Aliyun/Tencent official enterprise endpoints",
+      "liveUrl": "https://jvlangai.com/models/deepseek-v4-pro"
+    },
+    {
+      "slug": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "vendor": "Moonshot",
+      "released": "2026-10-23",
+      "officialInputUsd": 0.253,
+      "officialOutputUsd": 8.1,
+      "contextLength": 1048576,
+      "riskNote": "1M context long-document processing",
+      "liveUrl": "https://jvlangai.com/models/kimi-k3-1-pro"
+    }
+  ]
+}
