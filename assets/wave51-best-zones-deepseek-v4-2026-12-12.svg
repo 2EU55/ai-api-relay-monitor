@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="44" y="40" width="1112" height="550" rx="20" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="80" y="108" fill="#38bdf8" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700">JVLANG AI · 2026-12-12 实时净洗实测（776 家中转站 / 356 在线 45.9% / 95,881 条净洗报价）</text>
+  <text x="80" y="168" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="42" font-weight="800">三大主力 API 专区与 DeepSeek V4 Pro / GPT-6.3 真实底价表</text>
+  <text x="80" y="216" fill="#94a3b8" font-family="system-ui,-apple-system,sans-serif" font-size="24">Claude Opus 5.5 · GPT-6.3 Astra · Gemini 4 四版本 · 阿里云百炼 / 腾讯云企旗 / 成品号 2EU5</text>
+  <g transform="translate(80,256)">
+    <rect width="320" height="220" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="24" y="44" fill="#38bdf8" font-size="20" font-weight="700" font-family="system-ui,sans-serif">Claude / Codex / Gemini 专区</text>
+    <text x="24" y="92" fill="#f8fafc" font-size="34" font-weight="800" font-family="system-ui,sans-serif">$2 ~ $8 / 1M</text>
+    <text x="24" y="132" fill="#cbd5e1" font-size="18" font-family="system-ui,sans-serif">Opus 5.5: $4/$20 · Sonnet 5.5: $2/$10</text>
+    <text x="24" y="162" fill="#cbd5e1" font-size="18" font-family="system-ui,sans-serif">GPT-6.3 Astra: $8/$40 · Sol: $2/$10</text>
+    <text x="24" y="194" fill="#4ade80" font-size="17" font-weight="700" font-family="system-ui,sans-serif">jvlangai.com/best/claude-api</text>
+  </g>
+  <g transform="translate(440,256)">
+    <rect width="320" height="220" rx="14" fill="#1e293b" stroke="#4ade80" stroke-width="1.5"/>
+    <text x="24" y="44" fill="#4ade80" font-size="20" font-weight="700" font-family="system-ui,sans-serif">国产 1M 旗舰 · 合规专票直连</text>
+    <text x="24" y="92" fill="#f8fafc" font-size="34" font-weight="800" font-family="system-ui,sans-serif">$0.25 ~ $1.43</text>
+    <text x="24" y="132" fill="#cbd5e1" font-size="18" font-family="system-ui,sans-serif">DeepSeek V4 Pro: $0.41 / $1.56</text>
+    <text x="24" y="162" fill="#cbd5e1" font-size="18" font-family="system-ui,sans-serif">GLM 5.4 / MiniMax M4 / Qwen4 Max</text>
+    <text x="24" y="194" fill="#4ade80" font-size="17" font-weight="700" font-family="system-ui,sans-serif">jvlangai.com/models/deepseek-v4-pro</text>
+  </g>
+  <g transform="translate(800,256)">
+    <rect width="320" height="220" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="24" y="44" fill="#f59e0b" font-size="20" font-weight="700" font-family="system-ui,sans-serif">防跑路核验 &amp; 官方成品号</text>
+    <text x="24" y="92" fill="#f8fafc" font-size="34" font-weight="800" font-family="system-ui,sans-serif">356 / 776 在线</text>
+    <text x="24" y="132" fill="#cbd5e1" font-size="18" font-family="system-ui,sans-serif">420 家失联/异常实时红灯预警</text>
+    <text x="24" y="162" fill="#cbd5e1" font-size="18" font-family="system-ui,sans-serif">成品号包月免折腾 · 客服微信 2EU5</text>
+    <text x="24" y="194" fill="#fbbf24" font-size="17" font-weight="700" font-family="system-ui,sans-serif">jvlangai.com/alive · /gpt-recharge</text>
+  </g>
+  <text x="80" y="544" fill="#64748b" font-family="system-ui,sans-serif" font-size="20">数据来源：jvlangai.com 每日自动探针 + OpenRouter 318 模型官方实时同步（CC-BY-4.0） · 充值前必查今日在线绿灯</text>
+</svg>
