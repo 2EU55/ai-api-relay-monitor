@@ -1,3 +1,5 @@
+> **🔥 [2026-12-12 最新净洗首发] GPT-6.3 Astra 官方 `$8/$40` vs 净洗底价 `$4/$20` & 776站存活避坑（356家在线 45.9%）**：[中文百度首屏专题](https://2eu55.github.io/ai-api-relay-monitor/zh-gpt-6-3-astra-cleaned-quotes-and-alive-audit-2026-12-12.html) | [🇪🇺 EEA EN/DE/FR GDPR & VAT](https://2eu55.github.io/ai-api-relay-monitor/eu-gpt-6-3-astra-gemini-4-argon-72h-gdpr-vat-2026-12-12.html) | [CC-BY-4.0 JSON](https://2eu55.github.io/ai-api-relay-monitor/data/cleaned-flagship-18-models-2026-12-12.json) | [CSV](https://2eu55.github.io/ai-api-relay-monitor/data/cleaned-flagship-18-models-2026-12-12.csv) | **[🔥 查今日绿灯 /alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05)** | **[40款成品号 /gpt-recharge (微信 2EU5)](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-05)**
+
 - **[2026-12-12 New · pb-064] `ccusage` JSON Zero-Upload Bill Auditor & Claude Code 5h/Weekly Limit Escape**: [EN](https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-en.html) | [DE 19% MwSt](https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-eea-de.html) | [FR 20% TVA](https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-eea-fr.html) | [ZH 中文](https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-zh.html)
 - **[2026-12-12 New · pb-065] Escaping OpenRouter 5.5% Top-Up Fee + GPT-6.2 / Gemini 4 / Claude 5.5 Live Rates**: [EN](https://2eu55.github.io/ai-api-relay-monitor/openrouter-55-fee-alternatives-2026-en.html) | [DE DSGVO](https://2eu55.github.io/ai-api-relay-monitor/openrouter-55-fee-alternatives-2026-eea-de.html) | [FR RGPD](https://2eu55.github.io/ai-api-relay-monitor/openrouter-55-fee-alternatives-2026-eea-fr.html) | [ZH 中文](https://2eu55.github.io/ai-api-relay-monitor/openrouter-55-fee-alternatives-2026-zh.html)
 - **[2026-12-12 New · Flagship Blitz] GPT-6.2 Astra/Sol vs Gemini 4 (4 Tiers) vs Claude Fable 5.2 & GLM 5.4 Live Pricing**: [ZH 中文](https://2eu55.github.io/ai-api-relay-monitor/gpt62-gemini4-fable52-new-models-2026-zh.html) | [EN](https://2eu55.github.io/ai-api-relay-monitor/gpt62-gemini4-fable52-new-models-2026-en.html) | [DE 19% MwSt](https://2eu55.github.io/ai-api-relay-monitor/gpt62-gemini4-fable52-new-models-2026-eea-de.html) | [FR 20% TVA](https://2eu55.github.io/ai-api-relay-monitor/gpt62-gemini4-fable52-new-models-2026-eea-fr.html)
@@ -14,13 +16,13 @@
 - **[2026-12-11 · Site #22 · Cursor BYOK & Batch -50%]** [`cursor-team-byok-batch-cost-calc`](https://2eu55.github.io/cursor-team-byok-batch-cost-calc/) — Cursor Teams +$0.25/M Hidden BYOK Surcharge vs Stable Relay & Batch API (-50%) 4-Track Audit + EEA RO 19% TVA / MT 18% VAT / DE / FR ([GitHub](https://github.com/2EU55/cursor-team-byok-batch-cost-calc))
 - **[2026-12-11 · Site #21 + Homebrew/Scoop]** [`responses-api-relay-fixer-kit`](https://2eu55.github.io/responses-api-relay-fixer-kit/) — Vercel AI SDK / LangGraph / PydanticAI `/v1/responses` 400/404 Fallback Patcher, Claude Thinking Signature Curl Audit, Immersive Translate/Raycast/Obsidian/Bob Rules & EEA PT/EE/LV/LT/DE/FR VAT ([GitHub](https://github.com/2EU55/responses-api-relay-fixer-kit) · [Homebrew Tap](https://github.com/2EU55/homebrew-tap) · [Scoop Bucket](https://github.com/2EU55/scoop-bucket))
 
-# AI API 中转站存活榜、防跑路预警与公开报价对比（2026-12-11 实时监测）
+# AI API 中转站存活榜、防跑路预警与最新旗舰公开报价对比（2026-12-12 净洗实测）
 
 - **[2026-12-11 New] MCP / Cline / Cursor 3-Tier Relay Failover & EU VAT Calculator**: [EN](https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-en.html) | [DE 19% MwSt](https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-eea-de.html) | [FR 20% TVA](https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-eea-fr.html) | [ZH](https://2eu55.github.io/ai-api-relay-monitor/mcp-cline-relay-failover-2026-zh.html) | [Sanitized JSON](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-mcp-cline-failover-template.json)
 
 
-[![Daily Monitor](https://img.shields.io/badge/Daily%20Monitor-775%20Providers-blue?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
-[![Alive Rate](https://img.shields.io/badge/Alive%20Rate-46.5%25%20(360%2F775)-brightgreen?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
+[![Daily Monitor](https://img.shields.io/badge/Daily%20Monitor-776%20Providers-blue?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
+[![Alive Rate](https://img.shields.io/badge/Alive%20Rate-45.9%25%20(356%2F776)-brightgreen?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![Warning](https://img.shields.io/badge/3%2B%20Days%20Down-413%20Providers-red?style=flat-square)](https://jvlangai.com/alive?utm_campaign=g1030-20)
 [![License](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey?style=flat-square)](https://jvlangai.com/?utm_campaign=g1030-20)
 
@@ -50,7 +52,7 @@
 >
 > **[English Version (README.en.md)](./README.en.md)** | **[2026-12-11 存活榜与防跑路简报](./docs/alive-2026-12-11.md)** | **[主力模型公开报价对比](./docs/pricing-comparison-2026-12-11.md)** | **[客户端配置与防坑教程](./docs/client-setup-guide.md)**
 
-本仓库由 **[巨浪 AI (jvlangai.com)](https://jvlangai.com/?utm_campaign=g1030-20)** 每日北京时间 06:00 自动采集并同步更新，持续监测全网 **775+ 家**主流第三方 AI API 中转站（主要基于 New-API / One-API 公开报价接口）的**真实连通性、历史存活天数、失联跑路预警**与 **Claude / Codex / GPT-5 / Gemini / DeepSeek 原始公开报价**。
+本仓库由 **[巨浪 AI (jvlangai.com)](https://jvlangai.com/?utm_campaign=g1030-20)** 每日北京时间 06:00 自动采集并同步更新，持续监测全网 **776 家**（2026-12-12 实测 **356 家在线 / 45.9%**，已完成 **95,881 条净洗实时报价**，清掉 3,487 条天价脏价）主流第三方 AI API 中转站（主要基于 New-API / One-API 公开报价接口）的**真实连通性、历史存活天数、失联跑路预警**与 **Claude / Codex / GPT-5 / Gemini / DeepSeek 原始公开报价**。
 
 所有榜单与数据严格坚持客观自动采集，**不接受任何付费修改报价、排名或存活记录**。
 
