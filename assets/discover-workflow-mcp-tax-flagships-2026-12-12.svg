@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="44" width="330" height="38" rx="19" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="213" y="69" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">JVLANGAI.COM · 2026-12-12 LIVE AUDIT</text>
+  <text x="48" y="148" fill="#f8fafc" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="44" font-weight="800">Workflow &amp; MCP Token Tax + 16 Flagships</text>
+  <text x="48" y="200" fill="#cbd5e1" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="26">Claude Opus 5.5 · GPT-6.3 Astra · Gemini 4 (Argon 72h EOL) · 356/776 Live Relays</text>
+  <rect x="48" y="240" width="340" height="150" rx="16" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="72" y="286" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="20">LIVE RELAY SURVIVAL</text>
+  <text x="72" y="346" fill="#22c55e" font-family="Segoe UI, sans-serif" font-size="48" font-weight="800">356 / 776</text>
+  <text x="72" y="376" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="18">45.9% Online · 94,846 Clean Quotes</text>
+  <rect x="424" y="240" width="352" height="150" rx="16" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="448" y="286" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="20">GPT-6.3 ASTRA &gt;272K CLIFF</text>
+  <text x="448" y="346" fill="#f59e0b" font-family="Segoe UI, sans-serif" font-size="44" font-weight="800">$8/$40 -&gt; $16/$60</text>
+  <text x="448" y="376" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="18">EU 19% MwSt: $19.04 / $71.40 per 1M</text>
+  <rect x="812" y="240" width="340" height="150" rx="16" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="836" y="286" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="20">MCP 12-TOOL HIDDEN TAX</text>
+  <text x="836" y="346" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="48" font-weight="800">+2.4x Cost</text>
+  <text x="836" y="376" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="18">Zero-Upload Calc: jvlangai.com/tools/</text>
+  <rect x="48" y="430" width="1104" height="130" rx="16" fill="#1e293b" stroke="url(#accent)" stroke-width="2"/>
+  <text x="76" y="480" fill="#f8fafc" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">16 Flagships Official USD vs Real-Time Relay Floor (318 OpenRouter Synced Models)</text>
+  <text x="76" y="522" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="20">Verify live green status &amp; export Coze/Dify/n8n/FastGPT failover config before top-up: https://jvlangai.com</text>
+</svg>

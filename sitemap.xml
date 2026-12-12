@@ -337,4 +337,16 @@
   <url><loc>https://2eu55.github.io/ai-api-relay-monitor/eu-coding-agent-context-cache-tax-gpt63-claude55-gemini4-vat-2026-12-12.html</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://2eu55.github.io/ai-api-relay-monitor/zh-fake-model-detector-gpt63-astra-gemini4-argon-audit-2026-12-12.html</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://2eu55.github.io/ai-api-relay-monitor/eu-llm-relay-anti-nerf-audit-gpt63-claude55-gemini4-vat-2026-12-12.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url>
+    <loc>https://2eu55.github.io/ai-api-relay-monitor/zh-workflow-mcp-tax-claude-opus55-gpt63-astra-2026-12-12.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://2eu55.github.io/ai-api-relay-monitor/eu-workflow-mcp-token-tax-claude55-gpt63-gemini4-vat-2026-12-12.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
