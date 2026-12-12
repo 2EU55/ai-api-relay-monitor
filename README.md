@@ -1,3 +1,10 @@
+<!-- wave53-tools-banner -->
+> **2026-12-12 Live Telemetry**: 776 tracked relays, **356 online (45.9%)**, **94,846 cleaned quotes**, **318 upstream models** (incl. GPT-6.3 Astra, Gemini 4 Neon/Carbon/Hydrogen/Argon, Claude 5.5, GLM 5.4, MiniMax M4).
+> - **Zero-Upload MCP Context Tax Calculator (50K-95K Schema Overhead)**: https://jvlangai.com/tools/mcp-token-tax-calc
+> - **Zero-Upload n8n / Dify / Open WebUI / LiteLLM Failover Configurator**: https://jvlangai.com/tools/workflow-relay-config
+> - **30s Anti-Downgrade Blind Model Detector**: https://jvlangai.com/tools/fake-model-detector-prompts
+> - **Live 356/776 Green-Light Uptime Board**: https://jvlangai.com/alive
+
 > **🔥 [2026-12-12 最新净洗首发] GPT-6.3 Astra 官方 `$8/$40` vs 净洗底价 `$4/$20` & 776站存活避坑（356家在线 45.9%）**：[中文百度首屏专题](https://2eu55.github.io/ai-api-relay-monitor/zh-gpt-6-3-astra-cleaned-quotes-and-alive-audit-2026-12-12.html) | [🇪🇺 EEA EN/DE/FR GDPR & VAT](https://2eu55.github.io/ai-api-relay-monitor/eu-gpt-6-3-astra-gemini-4-argon-72h-gdpr-vat-2026-12-12.html) | [CC-BY-4.0 JSON](https://2eu55.github.io/ai-api-relay-monitor/data/cleaned-flagship-18-models-2026-12-12.json) | [CSV](https://2eu55.github.io/ai-api-relay-monitor/data/cleaned-flagship-18-models-2026-12-12.csv) | **[🔥 查今日绿灯 /alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05)** | **[40款成品号 /gpt-recharge (微信 2EU5)](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-05)**
 
 - **[2026-12-12 New · pb-064] `ccusage` JSON Zero-Upload Bill Auditor & Claude Code 5h/Weekly Limit Escape**: [EN](https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-en.html) | [DE 19% MwSt](https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-eea-de.html) | [FR 20% TVA](https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-eea-fr.html) | [ZH 中文](https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-zh.html)
