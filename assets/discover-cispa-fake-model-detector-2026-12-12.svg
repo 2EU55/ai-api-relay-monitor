@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="42" width="1104" height="546" rx="20" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="84" y="80" width="350" height="38" rx="19" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="259" y="105" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="18" font-weight="700" fill="#38bdf8" text-anchor="middle">JVLANG AI · 2026-12-12 LIVE AUDIT</text>
+  <text x="84" y="176" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="44" font-weight="800" fill="#f8fafc">CISPA 2026 模型掉包 30 秒盲测 + 防黑卡指南</text>
+  <text x="84" y="226" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="25" fill="#94a3b8">GPT-6.3 Astra · Gemini 4 (4 Variants) · Claude Opus 5.5 · WildCard 替代直充</text>
+
+  <rect x="84" y="268" width="320" height="165" rx="14" fill="#111827" stroke="#22c55e" stroke-width="2"/>
+  <text x="110" y="312" font-family="system-ui,sans-serif" font-size="20" fill="#94a3b8">今日存活探测 (776 站)</text>
+  <text x="110" y="372" font-family="system-ui,sans-serif" font-size="48" font-weight="800" fill="#22c55e">356 / 776</text>
+  <text x="110" y="408" font-family="system-ui,sans-serif" font-size="19" fill="#cbd5e1">在线率 45.9% · 94,846 净洗报价</text>
+
+  <rect x="436" y="268" width="320" height="165" rx="14" fill="#111827" stroke="#f59e0b" stroke-width="2"/>
+  <text x="462" y="312" font-family="system-ui,sans-serif" font-size="20" fill="#94a3b8">GPT-6.3 Astra 真在售率</text>
+  <text x="462" y="372" font-family="system-ui,sans-serif" font-size="48" font-weight="800" fill="#f59e0b">2 站 (0.26%)</text>
+  <text x="462" y="408" font-family="system-ui,sans-serif" font-size="19" fill="#cbd5e1">官方 $8/$40/M · &gt;272K 翻倍</text>
+
+  <rect x="788" y="268" width="328" height="165" rx="14" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+  <text x="814" y="312" font-family="system-ui,sans-serif" font-size="20" fill="#94a3b8">零上传防掺水盲测器</text>
+  <text x="814" y="372" font-family="system-ui,sans-serif" font-size="44" font-weight="800" fill="#38bdf8">L1 / L2 / L3</text>
+  <text x="814" y="408" font-family="system-ui,sans-serif" font-size="19" fill="#cbd5e1">0 上传 Key · 30 秒识破套壳</text>
+
+  <rect x="84" y="468" width="1032" height="76" rx="12" fill="url(#accent)"/>
+  <text x="600" y="516" font-family="system-ui,sans-serif" font-size="27" font-weight="800" fill="#0b1220" text-anchor="middle">实时核验绿灯与盲测：jvlangai.com/tools/fake-model-detector-prompts · 微信 2EU5</text>
+</svg>
