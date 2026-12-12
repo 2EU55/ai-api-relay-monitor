@@ -31,3 +31,9 @@
 - **CC-BY-4.0 Cleaned 18-Flagship Dataset (2026-12-12)**: [JSON](./data/cleaned-flagship-18-models-2026-12-12.json) | [CSV](./data/cleaned-flagship-18-models-2026-12-12.csv)
 - **Zero-Backend FX & Multiplier Auditor**: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_campaign=g1030-06)
 - **Turnkey Accounts (40 Plans, Zero Billing Friction)**: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-06) (WeChat: `2EU5`)
+
+
+<!-- wave52-detector-zh -->
+### 2026-12-12 Update: Zero-Upload CISPA Model Tampering Detector & EEA EUR+VAT Audit
+- Zero-upload model tampering prompt suite (no API key required): [https://jvlangai.com/tools/fake-model-detector-prompts](https://jvlangai.com/tools/fake-model-detector-prompts)
+- EEA (EN/DE/FR) EUR+VAT Benchmark (GPT-6.3 Astra, Gemini 4, Claude Opus 5.5): [eu-cispa-llm-proxy-verification-gemini-4-gpt-6-3-gdpr-vat-2026-12-12.html](https://2eu55.github.io/ai-api-relay-monitor/eu-cispa-llm-proxy-verification-gemini-4-gpt-6-3-gdpr-vat-2026-12-12.html)

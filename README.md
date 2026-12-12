@@ -149,3 +149,10 @@
 - **72h Sunset Alert (Dec 15, 2026)**: `Gemini 4 Argon` retires Dec 15 and auto-routes to `Gemini 4 Carbon ($4/$20)`. Compare drop-in savings with `Gemini 4 Hydrogen ($1.5/$7.5, -62.5%)`, `Qwen4 Max ($1.425/$4.275, -74%)` & `MiniMax M4 ($0.8/$3.1)` across 8 locales (EN/DE/FR/IT/ES/SE 25% Moms/NL 21% BTW/ZH): [Argon 72h Migration Calculator](https://2eu55.github.io/ai-api-relay-monitor/gemini4-argon-72h-sunset-migration-2026-en.html) | [中文版](https://2eu55.github.io/ai-api-relay-monitor/gemini4-argon-72h-sunset-migration-2026-zh.html)
 - **New Launch (2026-12-11)**: `GPT-6.3 Astra ($8/$40, 1.05M ctx, $0.40 cache)` vs `Claude Opus/Sonnet 5.5` & `Gemini 4 Neon`: [GPT-6.3 Astra Guide](https://2eu55.github.io/ai-api-relay-monitor/gpt63-astra-vs-claude55-gemini4-neon-2026-en.html) | [中文实测](https://2eu55.github.io/ai-api-relay-monitor/gpt63-astra-vs-claude55-gemini4-neon-2026-zh.html)
 - **中转站真伪降智检测（Thinking Signature 验真 / 鹈鹕测试 / 776 站每日在线率 46.5%）**：独立监测全网 776 家 AI API 中转站（今日 361 家在线、415 家失联），提供零上传 `thinking.signature` 与 10% vs 30% Prompt Cache 验真指南：[中文防跑路验真指南](https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-zh.html) | [EN Audit](https://2eu55.github.io/ai-api-relay-monitor/llm-relay-anti-nerf-signature-audit-2026-en.html) | [主站实时绿灯](https://jvlangai.com/alive)
+
+
+<!-- wave52-detector-zh -->
+### 2026-12-12 09:50 最新上线：CISPA 模型掉包 30 秒零上传盲测 + 防黑卡指南
+- 零上传防掺水盲测器（无需 API Key）：[https://jvlangai.com/tools/fake-model-detector-prompts](https://jvlangai.com/tools/fake-model-detector-prompts)
+- 中文实测专题（GPT-6.3 Astra / Gemini 4 / WildCard 防黑卡直充 微信 2EU5）：[zh-cispa-fake-model-detector-wildcard-gpt-recharge-2026-12-12.html](https://2eu55.github.io/ai-api-relay-monitor/zh-cispa-fake-model-detector-wildcard-gpt-recharge-2026-12-12.html)
+- EEA 英/德/法 EUR+VAT 专题：[eu-cispa-llm-proxy-verification-gemini-4-gpt-6-3-gdpr-vat-2026-12-12.html](https://2eu55.github.io/ai-api-relay-monitor/eu-cispa-llm-proxy-verification-gemini-4-gpt-6-3-gdpr-vat-2026-12-12.html)
