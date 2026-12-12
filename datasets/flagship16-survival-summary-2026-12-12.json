@@ -1,0 +1,150 @@
+{
+  "schema": "https://schema.org/Dataset",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updatedAt": "2026-12-12T04:46:00Z",
+  "source": "https://jvlangai.com/alive",
+  "telemetrySummary": {
+    "totalMonitoredRelays": 776,
+    "onlineRelays": 356,
+    "survivalRatePct": 45.9,
+    "offlineOrWarningRelays": 420,
+    "note": "Macro telemetry summary only. Always verify live green lights before top-up at https://jvlangai.com/alive"
+  },
+  "flagshipOfficialPricingUsdPer1M": [
+    {
+      "model": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "inputUsdPer1M": 8,
+      "outputUsdPer1M": 40,
+      "contextWindow": "1.05M",
+      "compareUrl": "https://jvlangai.com/models/gpt-6-3-astra"
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "inputUsdPer1M": 8,
+      "outputUsdPer1M": 40,
+      "contextWindow": "1.05M",
+      "compareUrl": "https://jvlangai.com/models/gpt-6-2-astra"
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "inputUsdPer1M": 2,
+      "outputUsdPer1M": 10,
+      "contextWindow": "1.05M",
+      "compareUrl": "https://jvlangai.com/models/gpt-6-2-sol"
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "vendor": "Google",
+      "inputUsdPer1M": 4,
+      "outputUsdPer1M": 20,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/gemini-4-argon"
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "vendor": "Google",
+      "inputUsdPer1M": 3,
+      "outputUsdPer1M": 15,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/gemini-4-neon"
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "inputUsdPer1M": 4,
+      "outputUsdPer1M": 20,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/gemini-4-carbon"
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "inputUsdPer1M": 1.5,
+      "outputUsdPer1M": 7.5,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/gemini-4-hydrogen"
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "inputUsdPer1M": 4,
+      "outputUsdPer1M": 20,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/claude-opus-5-5"
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "vendor": "Anthropic",
+      "inputUsdPer1M": 2,
+      "outputUsdPer1M": 10,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/claude-sonnet-5-5"
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "inputUsdPer1M": 8,
+      "outputUsdPer1M": 40,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/claude-fable-5-2"
+    },
+    {
+      "model": "Claude Mythos 5.2",
+      "vendor": "Anthropic",
+      "inputUsdPer1M": 8,
+      "outputUsdPer1M": 40,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/claude-mythos-5-2"
+    },
+    {
+      "model": "GLM 5.4",
+      "vendor": "Zhipu",
+      "inputUsdPer1M": 1.4,
+      "outputUsdPer1M": 4.4,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/glm-5-4"
+    },
+    {
+      "model": "MiniMax M4",
+      "vendor": "MiniMax",
+      "inputUsdPer1M": 0.8,
+      "outputUsdPer1M": 3.1,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/minimax-m4"
+    },
+    {
+      "model": "Qwen4 Max",
+      "vendor": "Qwen",
+      "inputUsdPer1M": 1.425,
+      "outputUsdPer1M": 4.275,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/qwen4-max"
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek",
+      "inputUsdPer1M": 0.05,
+      "outputUsdPer1M": 0.48,
+      "contextWindow": "1M",
+      "compareUrl": "https://jvlangai.com/models/deepseek-v4-1-flash"
+    },
+    {
+      "model": "Grok 4.7",
+      "vendor": "xAI",
+      "inputUsdPer1M": 2,
+      "outputUsdPer1M": 6,
+      "contextWindow": "500K",
+      "compareUrl": "https://jvlangai.com/models/grok-4-7"
+    }
+  ],
+  "toolsAndDualTrack": {
+    "configGenerator": "https://jvlangai.com/tools/config-generator",
+    "cacheRoiCalc": "https://jvlangai.com/tools/cache-roi-calc",
+    "relayRateAuditor": "https://jvlangai.com/tools/relay-rate-auditor",
+    "flagshipCompareGuide": "https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison",
+    "turnkeyAccounts": "https://jvlangai.com/gpt-recharge"
+  }
+}
