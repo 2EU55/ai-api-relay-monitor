@@ -1,0 +1,17 @@
+slug,name,vendor,released,active_relay_count,official_input_usd_per_1m,official_output_usd_per_1m,official_input_eur_de_vat19,official_output_eur_de_vat19,model_page_url
+gpt-6-3-astra,"GPT-6.3 Astra",OpenAI,2026-12-11,2,8,40,8.7584,43.792,https://jvlangai.com/models/gpt-6-3-astra
+gpt-6-2-astra,"GPT-6.2 Astra",OpenAI,2026-11-17,91,8,40,8.7584,43.792,https://jvlangai.com/models/gpt-6-2-astra
+gpt-6-2-sol,"GPT-6.2 Sol",OpenAI,2026-11-17,88,2,10,2.1896,10.948,https://jvlangai.com/models/gpt-6-2-sol
+gemini-4-argon,"Gemini 4 Argon",Google,2026-10-13,175,4,20,4.3792,21.896,https://jvlangai.com/models/gemini-4-argon
+gemini-4-carbon,"Gemini 4 Carbon",Google,2026-11-10,128,4,20,4.3792,21.896,https://jvlangai.com/models/gemini-4-carbon
+gemini-4-neon,"Gemini 4 Neon",Google,2026-11-18,117,3,15,3.2844,16.422,https://jvlangai.com/models/gemini-4-neon
+gemini-4-hydrogen,"Gemini 4 Hydrogen",Google,2026-11-12,125,1.5,7.5,1.6422,8.211,https://jvlangai.com/models/gemini-4-hydrogen
+claude-opus-5-5,"Claude Opus 5.5",Anthropic,2026-09-22,255,4,20,4.3792,21.896,https://jvlangai.com/models/claude-opus-5-5
+claude-sonnet-5-5,"Claude Sonnet 5.5",Anthropic,2026-09-28,225,2,10,2.1896,10.948,https://jvlangai.com/models/claude-sonnet-5-5
+claude-fable-5-2,"Claude Fable 5.2",Anthropic,2026-11-09,132,8,40,8.7584,43.792,https://jvlangai.com/models/claude-fable-5-2
+claude-mythos-5-2,"Claude Mythos 5.2",Anthropic,2026-11-09,3,8,40,8.7584,43.792,https://jvlangai.com/models/claude-mythos-5-2
+glm-5-4,"GLM 5.4",Zhipu,2026-12-02,57,1.4,4.4,1.5327,4.8171,https://jvlangai.com/models/glm-5-4
+minimax-m4,"MiniMax M4",MiniMax,2026-12-03,47,0.8,3.1,0.8758,3.3939,https://jvlangai.com/models/minimax-m4
+qwen4-max,"Qwen4 Max",Qwen,2026-11-16,36,1.425,4.275,1.5601,4.6803,https://jvlangai.com/models/qwen4-max
+kimi-k3-1-pro,"Kimi K3.1 Pro",Moonshot,2026-10-23,62,0.253,8.1,0.277,8.8679,https://jvlangai.com/models/kimi-k3-1-pro
+deepseek-v4-pro,"DeepSeek V4 Pro",DeepSeek,2026-04-24,160,0.3601,1.5086,0.3942,1.6516,https://jvlangai.com/models/deepseek-v4-pro
