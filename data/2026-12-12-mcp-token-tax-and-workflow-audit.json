@@ -1,0 +1,156 @@
+{
+  "dataset": "jvlangai-mcp-token-tax-and-workflow-audit-2026-12-12",
+  "license": "CC-BY-4.0",
+  "generatedAt": "2026-12-12T02:20:00Z",
+  "source": "https://jvlangai.com/alive",
+  "macroTelemetry": {
+    "trackedRelays": 776,
+    "onlineRelays": 356,
+    "uptimePercent": 45.9,
+    "cleanedQuotes": 94846,
+    "upstreamModels": 318
+  },
+  "mcpSchemaOverheadBenchmarks": [
+    {
+      "mcpServerCount": 3,
+      "typicalStack": "GitHub + Filesystem + Postgres",
+      "schemaTokensPerTurn": 32000,
+      "uncachedMonthlyMultiplier": "1.8x",
+      "with85PctCacheSavings": "58%"
+    },
+    {
+      "mcpServerCount": 5,
+      "typicalStack": "GitHub + Playwright + Figma + Notion + Postgres",
+      "schemaTokensPerTurn": 62000,
+      "uncachedMonthlyMultiplier": "2.7x",
+      "with85PctCacheSavings": "68%"
+    },
+    {
+      "mcpServerCount": 8,
+      "typicalStack": "GitHub + Playwright + Figma + Notion + Postgres + Sentry + Linear + Filesystem",
+      "schemaTokensPerTurn": 95000,
+      "uncachedMonthlyMultiplier": "3.9x",
+      "with85PctCacheSavings": "78%"
+    }
+  ],
+  "flagshipOfficialPricingUsdPer1M": [
+    {
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "released": "2026-12-11",
+      "inputUsd": 8,
+      "outputUsd": 40,
+      "note": ">272K tier doubles to $16/$60; 2 live relays"
+    },
+    {
+      "slug": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "released": "2026-11-17",
+      "inputUsd": 8,
+      "outputUsd": 40,
+      "note": "90+ live relays"
+    },
+    {
+      "slug": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "released": "2026-11-17",
+      "inputUsd": 2,
+      "outputUsd": 10,
+      "note": "High-throughput workflow tier"
+    },
+    {
+      "slug": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "released": "2026-11-18",
+      "inputUsd": 3,
+      "outputUsd": 15,
+      "note": "Primary replacement for Argon EOL"
+    },
+    {
+      "slug": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "released": "2026-11-10",
+      "inputUsd": 4,
+      "outputUsd": 20,
+      "note": "Direct parity replacement for Argon"
+    },
+    {
+      "slug": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "released": "2026-11-12",
+      "inputUsd": 1.5,
+      "outputUsd": 7.5,
+      "note": "Budget fast routing tier"
+    },
+    {
+      "slug": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "released": "2026-10-13",
+      "inputUsd": 4,
+      "outputUsd": 20,
+      "note": "Retiring 2026-12-15 (72h countdown)"
+    },
+    {
+      "slug": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "released": "2026-09-22",
+      "inputUsd": 4,
+      "outputUsd": 20,
+      "note": "248 live relays; verify 85% cache passthrough"
+    },
+    {
+      "slug": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "released": "2026-09-28",
+      "inputUsd": 2,
+      "outputUsd": 10,
+      "note": "Coding Agent mainstream tier"
+    },
+    {
+      "slug": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "released": "2026-11-09",
+      "inputUsd": 8,
+      "outputUsd": 40,
+      "note": "Long-form reasoning flagship"
+    },
+    {
+      "slug": "glm-5-4",
+      "name": "GLM 5.4",
+      "released": "2026-12-02",
+      "inputUsd": 1.4,
+      "outputUsd": 4.4,
+      "note": "Dec 2026 CN flagship"
+    },
+    {
+      "slug": "minimax-m4",
+      "name": "MiniMax M4",
+      "released": "2026-12-03",
+      "inputUsd": 0.8,
+      "outputUsd": 3.1,
+      "note": "Dec 2026 CN budget flagship"
+    },
+    {
+      "slug": "qwen4-max",
+      "name": "Qwen4 Max",
+      "released": "2026-11-16",
+      "inputUsd": 1.425,
+      "outputUsd": 4.275,
+      "note": "Enterprise compliance via Aliyun Bailian"
+    },
+    {
+      "slug": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "released": "2026-04-24",
+      "inputUsd": 0.3905,
+      "outputUsd": 1.5791,
+      "note": "Ultra-low-cost reasoning tier"
+    }
+  ],
+  "zeroUploadTools": {
+    "mcpTokenTaxCalc": "https://jvlangai.com/tools/mcp-token-tax-calc",
+    "workflowRelayConfig": "https://jvlangai.com/tools/workflow-relay-config",
+    "fakeModelDetector": "https://jvlangai.com/tools/fake-model-detector-prompts",
+    "liveUptimeBoard": "https://jvlangai.com/alive"
+  }
+}
