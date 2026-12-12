@@ -1,39 +1,47 @@
-# AI API Relay Uptime Monitor & 2026 Flagship Pricing Benchmark (2026-12-12 Cleaned Audit)
+# AI API Relay Uptime Monitor, Cost Calculator & Workflow Troubleshooting (2026-12-12)
 
-> **40-word takeaway**: On **2026-12-12**, automated probes show only **356 of 776** third-party LLM relays are online (**45.9%**). After purging **3,487** abnormal multiplier rows across **318** OpenRouter-synced models, **95,881** verified quotes remain—with **GPT-6.3 Astra** official `$8/$40` vs cleaned floor `$4/$20`. Always check live green uptime at **[jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-06)** before funding any relay.
+> **[中文版 README](./README.md)** · **[Client Setup & 401/404 Guide (ZH)](./docs/client-setup-guide.md)** · **[Live Uptime `/alive`](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)** · **[Balance Calculator](https://jvlangai.com/guides/api-cost?utm_source=github&utm_medium=readme&utm_campaign=g1030-20#calculator)** · **[Rate & Multiplier Auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)** · **[Workflow `/v1` Fixer](https://jvlangai.com/tools/workflow-relay-config?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)**
 
-[![Daily Monitor](https://img.shields.io/badge/Monitored-776%20Providers-blue?style=flat-square)](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-06)
-[![Alive](https://img.shields.io/badge/Online-356%20(45.9%25)-brightgreen?style=flat-square)](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-06)
-[![Cleaned Quotes](https://img.shields.io/badge/Cleaned%20Quotes-95%2C881-orange?style=flat-square)](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github&utm_campaign=g1030-06)
-[![Remote MCP](https://img.shields.io/badge/Remote%20MCP-Read--Only%20Live-purple?style=flat-square)](https://jvlangai.com/mcp)
+[![Monitored](https://img.shields.io/badge/Monitored-776%20Providers-blue?style=flat-square)](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)
+[![Stable Online](https://img.shields.io/badge/Stable%20Online-356%20(45.9%25)-brightgreen?style=flat-square)](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)
+[![Recent Down](https://img.shields.io/badge/Recent%20Down-7-yellow?style=flat-square)](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)
+[![Continuous Offline](https://img.shields.io/badge/Continuous%20Offline-410-red?style=flat-square)](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)
+[![Insufficient Evidence](https://img.shields.io/badge/Insufficient%20Evidence-3-lightgrey?style=flat-square)](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)
 
-> **[中文版 README](./README.md)** | **[🔥 Live Uptime /alive (356/776)](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-06)** | **[EU GDPR/VAT Audit (EN/DE/FR)](https://2eu55.github.io/ai-api-relay-monitor/eu-gpt-6-3-astra-gemini-4-argon-72h-gdpr-vat-2026-12-12.html)** | **[FX & Multiplier Auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_campaign=g1030-06)** | **[40 Turnkey Plans (/gpt-recharge · WeChat 2EU5)](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-06)**
+> **Scope & Safety Boundary**: Automated daily checks powered by **[jvlangai.com](https://jvlangai.com/?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)** only verify public website reachability and public `/api/pricing` feeds. **Website reachability does NOT guarantee live API call success, model authenticity, or fund safety.** A single probe failure does not prove a provider has shut down. In-site USD credit quotes (`USD_CREDIT`) without verified top-up FX rates are not directly comparable to official USD discounts. Sponsored slots are physically separated from organic listings and explicitly labeled.
 
-## 2026-12-12 Latest Flagship Models (Official USD vs Cleaned Live Quotes)
+## 1. 2026-12-12 Live 4-Bucket Uptime Breakdown (`alive.json`)
 
-| Model | Released | Official Input / Output (per 1M) | Cleaned Quotes | Live Audit Link |
-| :--- | :---: | :---: | :---: | :--- |
-| **GPT-6.3 Astra** | 2026-12-11 | `$8.00 / $40.00` | 2 (`$4/$20` floor) | [Compare GPT-6.3 Astra →](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github&utm_campaign=g1030-06) |
-| **GPT-6.2 Astra** | 2026-11-17 | `$8.00 / $40.00` | 422 | [Compare GPT-6.2 Astra →](https://jvlangai.com/models/gpt-6-2-astra?utm_source=github&utm_campaign=g1030-06) |
-| **GPT-6.2 Sol** | 2026-11-17 | `$2.00 / $10.00` | 419 | [Compare GPT-6.2 Sol →](https://jvlangai.com/models/gpt-6-2-sol?utm_source=github&utm_campaign=g1030-06) |
-| **Gemini 4 Neon** | 2026-11-18 | `$3.00 / $15.00` | 366 | [Compare Gemini 4 Neon →](https://jvlangai.com/models/gemini-4-neon?utm_source=github&utm_campaign=g1030-06) |
-| **Gemini 4 Hydrogen** | 2026-11-12 | `$1.50 / $7.50` | 440 | [Compare Gemini 4 Hydrogen →](https://jvlangai.com/models/gemini-4-hydrogen?utm_source=github&utm_campaign=g1030-06) |
-| **Gemini 4 Argon (72h Sunset 12/15)** | 2026-10-13 | `$4.00 / $20.00` | 577 | [Migrate Gemini 4 Argon →](https://jvlangai.com/models/gemini-4-argon?utm_source=github&utm_campaign=g1030-06) |
-| **Gemini 3.8 Flash (20d to Jan 1 2x Hike)** | 2026-09-02 | `$0.825 / $4.125` | 690 | [Hike & 403 Decouple Guide →](https://jvlangai.com/guides/gemini-3-8-flash-price-hike-claude-403-decouple?utm_source=github&utm_campaign=g1030-06) |
-| **Claude Opus 5.5** | 2026-09-22 | `$4.00 / $20.00` | 1,463 | [Compare Claude Opus 5.5 →](https://jvlangai.com/models/claude-opus-5-5?utm_source=github&utm_campaign=g1030-06) |
-| **Claude Sonnet 5.5** | 2026-09-28 | `$2.00 / $10.00` | 1,210 | [Compare Claude Sonnet 5.5 →](https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github&utm_campaign=g1030-06) |
-| **GLM 5.4 / MiniMax M4 / Qwen4 Max** | 2026-11~12 | `$0.80–$1.425` in | 273 | [All 318 Models →](https://jvlangai.com/models?utm_source=github&utm_campaign=g1030-06) |
+Source: [`https://jvlangai.com/assets/v2/data/alive.json`](https://jvlangai.com/assets/v2/data/alive.json) (`day: 2026-12-12`, `776` tracked relays):
 
-## Zero-Install Open Tools & CC-BY-4.0 Datasets
+| Bucket | Count | Share | Meaning | Live Lookup |
+| :--- | :---: | :---: | :--- | :--- |
+| **Stable Online (`s`)** | **356** | **45.9%** | Public homepage reachable in recent probe window (not an API inference test) | [Browse Stable →](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20) |
+| **Recent Down (`r`)** | **7** | **0.9%** | 1–2 failed probe days in recent window; pause large top-ups and re-check | [Browse Recent Down →](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20) |
+| **Continuous Offline (`w`)** | **410** | **52.8%** | Repeatedly unreachable; hidden from price comparison tables | [Browse Offline Warnings →](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20) |
+| **Insufficient Evidence (`u`)** | **3** | **0.4%** | Not yet probed (`obs = 0`); neither online nor offline | [Browse Insufficient →](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20#alive-insufficient) |
 
-- **Read-Only Remote MCP**: `https://jvlangai.com/mcp` (Cursor / Claude Code / Windsurf / Zed) · Manifest: `https://jvlangai.com/.well-known/mcp/server.json`
-- **MIT Open-Source CLI**: [github.com/2EU55/jvlang-relay-cli](https://github.com/2EU55/jvlang-relay-cli)
-- **CC-BY-4.0 Cleaned 18-Flagship Dataset (2026-12-12)**: [JSON](./data/cleaned-flagship-18-models-2026-12-12.json) | [CSV](./data/cleaned-flagship-18-models-2026-12-12.csv)
-- **Zero-Backend FX & Multiplier Auditor**: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_campaign=g1030-06)
-- **Turnkey Accounts (40 Plans, Zero Billing Friction)**: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-06) (WeChat: `2EU5`)
+### Zero-Dependency CLI Check
 
+Run [`scripts/check-alive.mjs`](./scripts/check-alive.mjs) (Node.js 18+, no install, no API key required):
 
-<!-- wave52-detector-zh -->
-### 2026-12-12 Update: Zero-Upload CISPA Model Tampering Detector & EEA EUR+VAT Audit
-- Zero-upload model tampering prompt suite (no API key required): [https://jvlangai.com/tools/fake-model-detector-prompts](https://jvlangai.com/tools/fake-model-detector-prompts)
-- EEA (EN/DE/FR) EUR+VAT Benchmark (GPT-6.3 Astra, Gemini 4, Claude Opus 5.5): [eu-cispa-llm-proxy-verification-gemini-4-gpt-6-3-gdpr-vat-2026-12-12.html](https://2eu55.github.io/ai-api-relay-monitor/eu-cispa-llm-proxy-verification-gemini-4-gpt-6-3-gdpr-vat-2026-12-12.html)
+```bash
+node scripts/check-alive.mjs
+node scripts/check-alive.mjs kfcv50.link
+```
+
+## 2. Direct Browser Tools (No Login · Local Calculation)
+
+- **Pre-Top-Up Status Check**: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)
+- **Effective Balance Calculator** (e.g., paying 80 for 100 credit units = 4.00 per 5 units vs paying 100 for 160 units = 3.125 per 5 units, virtual example): [jvlangai.com/guides/api-cost#calculator](https://jvlangai.com/guides/api-cost?utm_source=github&utm_medium=readme&utm_campaign=g1030-20#calculator)
+- **FX & Group Multiplier Auditor**: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)
+- **n8n / Dify / Open WebUI `/v1/v1` 404 Fixer**: [jvlangai.com/tools/workflow-relay-config](https://jvlangai.com/tools/workflow-relay-config?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)
+- **All 633 Tracked Models & Official Reference Prices**: [jvlangai.com/models](https://jvlangai.com/models?utm_source=github&utm_medium=readme&utm_campaign=g1030-20) (incl. `gemini-4-argon` 2026-12-15 deprecation notice and `gemini-3-8-flash` 2026-12-31 intro-pricing notice)
+
+## 3. Open Ecosystem & Contact
+
+- **Read-Only Remote MCP**: `https://jvlangai.com/mcp` · Manifest: `https://jvlangai.com/.well-known/mcp/server.json`
+- **Open-Source CLI**: [github.com/2EU55/jvlang-relay-cli](https://github.com/2EU55/jvlang-relay-cli)
+- **Submit / Correct a Relay (Free)**: [jvlangai.com/submit](https://jvlangai.com/submit?utm_source=github&utm_medium=readme&utm_campaign=g1030-20)
+- **Turnkey Accounts / Direct Contact**: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_medium=readme&utm_campaign=g1030-20) · WeChat ID: `Fi1oveafs` (3rd char is digit `1`, nickname `2EU5`)
+- **Attribution Note**: Links use allowlisted `utm_campaign=g1030-20` (non-exclusive) for aggregate visit metrics only; no personal data or API keys are collected.
