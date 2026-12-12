@@ -1,5 +1,10 @@
 > **2026-12-12 Wave 55 Live Update (354 Active Relays · 628 Models)**: New zero-upload [Context Cache & Multi-Turn Bill Simulator](https://jvlangai.com/tools/context-cache-simulator?utm_source=github&utm_medium=readme&utm_campaign=g1030-19) exposes how 0.5x fake-cache relays cost **2.08x more** by turn 25. Read the [ZH 实测报告](https://2eu55.github.io/ai-api-relay-monitor/zh-context-cache-simulator-fake-cache-trap-gpt63-claude55-2026-12-12.html) | [EEA EN/DE/FR EUR+VAT Audit](https://2eu55.github.io/ai-api-relay-monitor/eu-coding-agent-context-cache-tax-gpt63-claude55-gemini4-vat-2026-12-12.html) | [CC-BY-4.0 Dataset (JSON)](https://2eu55.github.io/ai-api-relay-monitor/datasets/2026-12-12-wave55-context-cache-flagship-summary.json).
 
+
+<!-- WAVE56_HIGHLIGHT -->
+> **2026-12-12 Wave 56 Live Audit (776 Relays / 356 Online 45.9% / 413 Offline Alerts)** — [30s Zero-Upload Anti-Nerf Blind Test (ZH)](https://2eu55.github.io/ai-api-relay-monitor/zh-fake-model-detector-gpt63-astra-gemini4-argon-audit-2026-12-12.html) · [EEA EN/DE/FR Anti-Nerf & EUR+VAT Audit](https://2eu55.github.io/ai-api-relay-monitor/eu-llm-relay-anti-nerf-audit-gpt63-claude55-gemini4-vat-2026-12-12.html) · [CC-BY-4.0 JSON](https://2eu55.github.io/ai-api-relay-monitor/datasets/flagship16-anti-nerf-macro-2026-12-12.json) · [CSV](https://2eu55.github.io/ai-api-relay-monitor/datasets/flagship16-anti-nerf-macro-2026-12-12.csv) · Live Tool: [jvlangai.com/tools/fake-model-detector-prompts](https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_pages&utm_medium=geo_wave56&utm_campaign=g1030-08)
+<!-- WAVE56_HIGHLIGHT -->
+
 <!-- wave53-tools-banner -->
 
 <!-- WAVE54_START -->
